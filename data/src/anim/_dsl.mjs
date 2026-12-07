@@ -13,9 +13,10 @@ export const braco = (lado, o) => Object.fromEntries(Object.entries(o).map(([k, 
 export const outro = l => (l === 'L' ? 'R' : 'L');
 
 /** coloca o pé no chão em (para dentro, para frente) metros a partir do quadril */
+export const comprimento = (b = 0) => Math.sqrt(0.44 ** 2 + 0.43 ** 2 + 2 * 0.44 * 0.43 * Math.cos(b * RAD)) + 0.005;
 export function pe(lado, dentro, frente, r = 0, extra = {}) {
   const dist = Math.hypot(dentro, frente);
-  const h = Math.asin(Math.min(1, dist / PERNA)) / RAD;
+  const h = Math.asin(Math.min(1, dist / comprimento(extra.b || 0))) / RAD; // plié encurta a perna
   const d = dist < 1e-6 ? 0 : Math.atan2(-dentro, frente) / RAD;
   return perna(lado, { d, h, r, k: 0, b: 0, p: 0, ...extra });
 }

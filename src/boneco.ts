@@ -8,7 +8,8 @@
        h = altura (0 = perna para baixo, 90 = horizontal), r = en dehors (rotação externa),
        k = flexão do joelho, b = plié (dobra equilibrada: coxa, joelho e tornozelo), p = ponta do pé (+) / flex (−).
    - Braços aL…, aR…: d, h (0 baixo, 90 horizontal, 180 em cima), r (rotação), e = cotovelo.
-   - Tronco: tf (frente +, cambré −), tl (lateral p/ esquerda +), tt (torção p/ esquerda +), pt (encaixe/contração da pelve).
+   - Tronco: tf (frente +, cambré −), tl (lateral p/ esquerda +), tt (torção p/ esquerda +), pt (encaixe/contração da pelve),
+       cs/cf (deslize das costelas p/ esquerda/frente, cm). Cabeça: hs/hp (deslize, cm). Ombros: oL/oR (sobem, cm).
    - Cabeça: hf (inclina p/ frente), hl (lateral), ht (vira p/ esquerda).
    - Corpo: yaw (giro, + = anti-horário visto de cima → para a esquerda), pit (corpo inteiro p/ frente), rol (p/ esquerda),
        air (altura do salto, m), tx/tz (deslocamento, m), jh (jazz hands 0–1).
@@ -71,11 +72,12 @@ function cinematica(p: Params): Esqueleto {
   const M1 = m(B, rx(-g(p, 'pt')), rx(tf * 0.4), rz(-tl * 0.4), ry(tt * 0.4));
   const cintura = ap(M1, [0, LOMBAR, 0]);
   const M2 = m(M1, rx(tf * 0.6), rz(-tl * 0.6), ry(tt * 0.6));
-  const pescoco = add(cintura, ap(M2, [0, TORAX, 0]));
+  // cs/cf: deslize das costelas (cm, isolamento), em relação à pelve
+  const pescoco = add(add(cintura, ap(M2, [0, TORAX, 0])), ap(B, [g(p, 'cs') / 100, 0, g(p, 'cf') / 100]));
   const braco = (lado: 'L' | 'R') => {
     const q = (k: string) => g(p, 'a' + lado + k);
     const sx = lado === 'L' ? 1 : -1;
-    const ombro = add(pescoco, ap(M2, [sx * OMBRO, -0.035, 0]));
+    const ombro = add(pescoco, ap(M2, [sx * OMBRO, -0.035 + g(p, 'o' + lado) / 100, 0])); // oL/oR: ombro sobe (cm)
     const Mc = m(ry(q('d')), rx(-q('h')), ry(q('r') - q('d')));
     const Ma = lado === 'L' ? mul(M2, Mc) : m(M2, S, Mc, S);
     const cot = add(ombro, ap(Ma, [0, -BRACO, 0]));
@@ -89,7 +91,7 @@ function cinematica(p: Params): Esqueleto {
     raiz, quadril: [L.quad, R.quad], joelho: [L.joelho, R.joelho], tornozelo: [L.torn, R.torn],
     calcanhar: [L.calc, R.calc], meia: [L.meia, R.meia], ponta: [L.ponta, R.ponta],
     cintura, pescoco, ombro: [aL.ombro, aR.ombro], cotovelo: [aL.cot, aR.cot], punho: [aL.punho, aR.punho], mao: [aL.mao, aR.mao],
-    cabeca: add(pescoco, ap(Mh, [0, 0.165, 0])), frenteCabeca: ap(Mh, [0, 0, 1]), cimaCabeca: ap(Mh, [0, 1, 0]),
+    cabeca: add(add(pescoco, ap(Mh, [0, 0.165, 0])), ap(M2, [g(p, 'hs') / 100, 0, g(p, 'hp') / 100])), /* hs/hp: deslize da cabeça (cm) */ frenteCabeca: ap(Mh, [0, 0, 1]), cimaCabeca: ap(Mh, [0, 1, 0]),
     eixoCintura: ap(M1, [1, 0, 0]), eixoOmbro: ap(M2, [1, 0, 0]), corpo: B, jh: g(p, 'jh')
   };
 }
@@ -116,6 +118,12 @@ function mover(e: Esqueleto, d: V): Esqueleto {
 
 const ancora = (e: Esqueleto, a: string): V =>
   a === 'L' ? e.meia[0] : a === 'R' ? e.meia[1] : a === 'M' ? lerpV(e.meia[0], e.meia[1], 0.5) : e.raiz;
+
+let _alturaEmPe = 0;
+function alturaEmPe(): number {
+  if (!_alturaEmPe) { let mn = Infinity; for (const [v, r] of todosPontos(cinematica({}))) mn = Math.min(mn, v[1] - r); _alturaEmPe = -mn; }
+  return _alturaEmPe;
+}
 
 const suave = (u: number) => u * u * (3 - 2 * u);
 
@@ -168,8 +176,11 @@ export class Linha {
     const a = ancora(e, this.apoios[i]);
     const C = this.offsets[i];
     // fix: pose sustentada (ex.: pelo parceiro no pas de deux) — não procura o chão
-    const y = g(p, 'fix') > 0.5 ? 0.95 : -min;
-    e = mover(e, [C[0] - a[0] + g(p, 'tx'), y + g(p, 'air'), C[2] - a[2] + g(p, 'tz')]);
+    let y = g(p, 'fix') > 0.5 ? 0.95 : -min;
+    // no ar, o quadril nunca fica abaixo da altura em pé (saltos com pernas abertas/dobradas)
+    const air = g(p, 'air');
+    if (air > 0 && g(p, 'fix') <= 0.5) y += Math.min(1, air / 0.15) * Math.max(0, alturaEmPe() - y);
+    e = mover(e, [C[0] - a[0] + g(p, 'tx'), y + air, C[2] - a[2] + g(p, 'tz')]);
     let fase = -1;
     for (let j = 0; j <= i; j++) if (this.anim.kf[j].f != null) fase = this.anim.kf[j].f!;
     return { ...e, fase };
@@ -301,7 +312,7 @@ export function enquadrar(l: Linha, cam: Camera): { x: number; y: number; w: num
     if (i === 0) centro = [e.raiz[0], 0, e.raiz[2]];
     for (const [v, r] of todosPontos(e)) {
       const q = proj(cam, v);
-      x0 = Math.min(x0, q[0] - r - 0.08); x1 = Math.max(x1, q[0] + r + 0.08);
+      x0 = Math.min(x0, q[0] - r - 0.2); x1 = Math.max(x1, q[0] + r + 0.2);
       y0 = Math.min(y0, q[1] - r - 0.1); y1 = Math.max(y1, q[1] + r);
     }
   }
