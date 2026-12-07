@@ -436,11 +436,11 @@ export default {
   /* ---------- Pontas ---------- */
   'sous-sus': A({ bpm: 70, cam: 30, kf: [
     [0, $(P5, BAS, { ap: 'M', tz: 0, f: 0 })], [1, $(plie(55, 'L', 'R'), bracos(1))],
-    [1.6, $(pe('R', 0.17, 0.03, R0, { p: PONTA }), pe('L', 0.17, -0.03, R0, { p: PONTA }), bracos(5), { tz: 0.08, f: 1 })], [3, {}],
+    [1.6, $(pe('R', 0.11, 0.03, R0, { p: PONTA }), pe('L', 0.11, -0.03, R0, { p: PONTA }), bracos(5), { tz: 0.08, f: 1 })], [3, {}],
     [3.6, $(P5, plie(55, 'L', 'R'), bracos(1), { f: 2 })], [4.4, $(plie(0, 'L', 'R'), BAS, { tz: 0.08 })], [5, { tz: 0 }]] }),
   'pas-de-bourree-couru': A({ bpm: 120, cam: 0, kf: [
-    [0, $(pe('R', 0.17, 0.03, R0), pe('L', 0.17, -0.03, R0), bracos(2), { ap: 'M', tx: 0, f: 0 })], [1, $(relevePe(PONTA, 'L', 'R'), bracos('ds'), { f: 1 })],
-    ...Array.from({ length: 8 }, (_, i) => [1.5 + i * 0.5, { ...perna(i % 2 ? 'L' : 'R', { k: 18 }), ...perna(i % 2 ? 'R' : 'L', { k: 0 }), tx: -0.07 * (i + 1) }]),
+    [0, $(pe('R', 0.11, 0.03, R0), pe('L', 0.11, -0.03, R0), bracos(2), { ap: 'M', tx: 0, f: 0 })], [1, $(relevePe(PONTA, 'L', 'R'), bracos('ds'), { f: 1 })],
+    ...Array.from({ length: 8 }, (_, i) => [1.5 + i * 0.5, { ...perna(i % 2 ? 'L' : 'R', { k: 7 }), ...perna(i % 2 ? 'R' : 'L', { k: 0 }), tx: -0.07 * (i + 1) }]),
     [6, $(perna('L', { k: 0 }), perna('R', { k: 0 }), { tx: -0.6, f: 2 })], [7, $(relevePe(0, 'L', 'R'), plie(45, 'L', 'R'), bracos(2))], [8, $(plie(0, 'L', 'R'), { tx: 0 })]] }),
   'releve-pointes': A({ bpm: 60, barra: 1, cam: 55, kf: [
     [0, $(P1, BR(2), { f: 0 })], [1, plie(55, 'L', 'R')], [2, $(plie(0, 'L', 'R'), relevePe(PONTA, 'L', 'R'), { f: 1 })], [3, {}],

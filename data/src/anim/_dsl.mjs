@@ -40,7 +40,7 @@ export function posicao(n, frente = 'R', r = EN_DEHORS) {
 /** posições de braços (escola francesa/RAD) */
 const B = {
   bas: { d: 10, h: 12, r: -50, e: 26 },
-  1: { d: 12, h: 62, r: -78, e: 48 },
+  1: { d: 8, h: 60, r: -85, e: 72 },
   2: { d: 78, h: 72, r: -25, e: 14 },
   5: { d: 14, h: 158, r: -70, e: 42 },
   ds: { d: 70, h: 45, r: -15, e: 10 },      // demi-seconde

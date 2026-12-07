@@ -1,4 +1,4 @@
-// Monta public/data/<modalidade>.json a partir de data/src/*.mjs + data/videos.json
+// Monta public/data/<modalidade>.json a partir de data/src/*.mjs + data/src/anim/*.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 import url from 'node:url';
@@ -8,9 +8,6 @@ const srcDir = path.join(raiz, 'data/src');
 const out = path.join(raiz, 'public/data');
 fs.mkdirSync(out, { recursive: true });
 
-const videos = JSON.parse(fs.readFileSync(path.join(raiz, 'data/videos.json'), 'utf8'));
-// Revisão visual humana/IA: só é publicado o vídeo com veredito 'ok'. Sem veredito → não publica.
-const auditoria = JSON.parse(fs.readFileSync(path.join(raiz, 'data/auditoria-visual.json'), 'utf8'));
 
 const FONTES = {
   bale: {
@@ -44,25 +41,15 @@ for (const id of Object.keys(META)) {
   const arquivos = fs.readdirSync(srcDir).filter(f => f.startsWith(id === 'bale' ? 'bale' : id) && f.endsWith('.mjs')).sort();
   let passos = [];
   for (const f of arquivos) passos = passos.concat((await import(url.pathToFileURL(path.join(srcDir, f)))).default);
-  for (const p of passos) {
-    const v = videos[`${id}/${p.id}`];
-    const a = auditoria[`${id}/${p.id}`];
-    let yt = v ? (({ escola, ...r }) => r)(v) : null;
-    if (v?.escola) p.video_escola = v.escola;
-    if (a?.yt) yt = { yt: a.yt, titulo: a.titulo, canal: a.canal };
-    if (yt?.yt) {
-      yt.status = a?.v === 'ok' ? 'ok' : 'pendente';
-      yt.verificacao = a ? `visual-quadros: ${a.v} — ${a.nota}` : 'aguardando revisão visual';
-      delete yt.dur;
-      p.video = yt;
-    } else p.video = null;
-  }
+  // Os vídeos do YouTube (data/videos.json + data/auditoria-visual.json) são só referência
+  // interna para conferir as animações (revisao.html?ref=1); não vão para o app publicado.
+  for (const p of passos) { delete p.video; delete p.video_escola; }
   const animPath = path.join(srcDir, 'anim', id + '.mjs');
   const anims = fs.existsSync(animPath) ? (await import(url.pathToFileURL(animPath) + '?v=' + Date.now())).default : {};
   for (const p of passos) if (anims[p.id]) p.anim = anims[p.id];
   const doc = { id, ...META[id], fontes: FONTES[id], passos };
   fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify(doc));
   total += passos.length;
-  console.log(`${id}: ${passos.length} passos (${passos.filter(p => p.video?.status === 'ok').length} com vídeo aprovado, ${passos.filter(p => p.anim).length} animados)`);
+  console.log(`${id}: ${passos.length} passos (${passos.filter(p => p.anim).length} animados)`);
 }
 console.log('total', total);

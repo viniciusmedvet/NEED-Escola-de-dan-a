@@ -233,7 +233,7 @@ export function desenhar(e: Esqueleto, fig: Figurino, cam: Camera, extras: { bar
 
   // chão: sombra
   const chao = P([e.raiz[0], 0, e.raiz[2]]);
-  const alt = Math.max(0, Math.min(...e.meia.map(v => v[1]), ...e.calcanhar.map(v => v[1])));
+  const alt = Math.min(1.1, Math.max(0, Math.min(...e.meia.map(v => v[1]), ...e.calcanhar.map(v => v[1]))));
   const fundo: string[] = [];
   fundo.push(`<ellipse cx="${chao[0].toFixed(3)}" cy="${chao[1].toFixed(3)}" rx="${(0.28 - alt * 0.2).toFixed(3)}" ry="${((0.28 - alt * 0.2) * Math.sin(cam.el * RAD) + 0.01).toFixed(3)}" fill="#1e241b" opacity="${(0.16 - alt * 0.12).toFixed(3)}"/>`);
   if (extras.barra) {
@@ -303,7 +303,8 @@ export function desenhar(e: Esqueleto, fig: Figurino, cam: Camera, extras: { bar
 export const VISTAS = { frente: 0, tres: 35, lado: 90 } as const;
 
 /** limites do quadro para a animação inteira (enquadramento estável) */
-export function enquadrar(l: Linha, cam: Camera): { x: number; y: number; w: number; h: number; centro: V } {
+export interface Enquadramento { x: number; y: number; w: number; h: number; centro: V; seguir?: { min: number; max: number; x0: number; x1: number } }
+export function enquadrar(l: Linha, cam: Camera): Enquadramento {
   let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
   const passos = 40;
   let centro: V = [0, 0, 0];
@@ -321,9 +322,35 @@ export function enquadrar(l: Linha, cam: Camera): { x: number; y: number; w: num
   // tamanho mínimo, para a figura não "crescer" em passos parados
   const W = Math.max(x1 - x0, 1.9), H = Math.max(y1 - y0, 2.05);
   const cx = (x0 + x1) / 2;
-  const lado = Math.max(W, H);
   // o chão fica sempre na base do quadro (poses baixas não "flutuam" no meio)
+  if (W > H * 1.25 && !l.anim.barra) {
+    // passo com deslocamento: em vez de encolher a figura para caber o trajeto todo,
+    // a câmera acompanha o bailarino (e o chão ganha marcas para mostrar o avanço)
+    const lado = Math.max(H, 2.2);
+    return { x: cx - lado / 2, y: y1 - lado, w: lado, h: lado, centro, seguir: { min: x0, max: x1 - lado, x0, x1 } };
+  }
+  const lado = Math.max(W, H);
   return { x: cx - lado / 2, y: y1 - lado, w: lado, h: lado, centro };
+}
+
+/** posição horizontal do quadro que acompanha a figura (passos com deslocamento) */
+export function quadroEm(q: Enquadramento, e: Esqueleto, cam: Camera): Enquadramento {
+  if (!q.seguir) return q;
+  const rx = proj(cam, e.raiz)[0];
+  const x = Math.min(q.seguir.max, Math.max(q.seguir.min, rx - q.w / 2));
+  return { ...q, x };
+}
+
+/** marcas no chão a cada 50 cm, para o aluno perceber o deslocamento quando a câmera acompanha */
+export function marcasChao(q: Enquadramento, cam: Camera): string {
+  if (!q.seguir) return '';
+  let out = '';
+  for (let wx = -6; wx <= 6; wx += 0.5) for (let wz = -6; wz <= 6; wz += 0.5) {
+    const a = proj(cam, [wx, 0, wz]);
+    if (a[0] < q.x - 0.1 || a[0] > q.x + q.w + 0.1 || a[1] < q.y + q.h * 0.72 || a[1] > q.y + q.h) continue;
+    out += `<ellipse cx="${a[0].toFixed(3)}" cy="${a[1].toFixed(3)}" rx="0.03" ry="${(0.03 * Math.sin(cam.el * RAD) + 0.004).toFixed(3)}" fill="#1e241b" opacity="0.22"/>`;
+  }
+  return out;
 }
 
 /** player: anima no <svg>, avisa contagem e fase */
@@ -334,7 +361,7 @@ export class Boneco {
   private raf = 0;
   private vel = 1;
   private cam: Camera = { yaw: VISTAS.tres, el: 14 };
-  private quadro!: ReturnType<typeof enquadrar>;
+  private quadro!: Enquadramento;
   tocando = false;
   /** false: toca uma vez e para no fim (configuração "repetir") */
   repetir = true;
@@ -350,8 +377,6 @@ export class Boneco {
   setVista(yaw: number) {
     this.cam = { yaw, el: 14 };
     this.quadro = enquadrar(this.l, this.cam);
-    const q = this.quadro;
-    this.svg.setAttribute('viewBox', `${q.x.toFixed(3)} ${q.y.toFixed(3)} ${q.w.toFixed(3)} ${q.h.toFixed(3)}`);
     this.render();
   }
   setVel(v: number) { this.vel = v; }
@@ -379,7 +404,9 @@ export class Boneco {
   pause() { this.tocando = false; cancelAnimationFrame(this.raf); }
   render() {
     const e = this.l.pose(this.t);
-    this.svg.innerHTML = desenhar(e, this.fig, this.cam, { barra: !!this.l.anim.barra, centro: this.quadro.centro });
+    const q = quadroEm(this.quadro, e, this.cam);
+    this.svg.setAttribute('viewBox', `${q.x.toFixed(3)} ${q.y.toFixed(3)} ${q.w.toFixed(3)} ${q.h.toFixed(3)}`);
+    this.svg.innerHTML = marcasChao(q, this.cam) + desenhar(e, this.fig, this.cam, { barra: !!this.l.anim.barra, centro: this.quadro.centro });
     if (this.aviso) {
       const n = Math.floor(this.t) + 1;
       this.aviso(this.t % 1 >= 0.5 ? `${n} e` : String(n), e.fase);

@@ -49,11 +49,10 @@ const nomeExib = (p: Passo) => config.idioma === 'pt' && p.pt ? `${p.pt}` : p.no
 const subExib = (p: Passo) => config.idioma === 'pt' && p.pt ? p.nome : (p.pt || '');
 
 function item(p: Passo, m: ModalidadeId): string {
-  const temVideo = !!(p.video_escola || (p.video?.yt && p.video.status !== 'pendente'));
   return `<li><a class="passo-item" href="#/passo/${m}/${p.id}">
     <span class="dot ${m}"></span>
     <span class="nome"><b>${esc(nomeExib(p))}</b><small>${esc(subExib(p))}</small></span>
-    <span class="meta">${temVideo ? '▶' : ''}<em class="nivel">${esc(p.nivel)}</em></span>
+    <span class="meta">${p.anim ? '▶' : ''}<em class="nivel">${esc(p.nivel)}</em></span>
   </a></li>`;
 }
 
@@ -192,7 +191,7 @@ function telaConfig(): void {
   <form class="config" id="cfg">
     <label>Tema<select name="tema">${opt('claro', config.tema, 'Claro (cores da escola)')}${opt('escuro', config.tema, 'Escuro')}${opt('espetaculo', config.tema, 'Espetáculo (roxo NEED)')}${opt('sistema', config.tema, 'Igual ao celular')}</select></label>
     <label>Tamanho do texto<input type="range" name="fonte" min="14" max="22" step="1" value="${config.fonte}" /></label>
-    <label>Velocidade inicial da demonstração e do vídeo<select name="velocidade">${['0.5', '0.75', '1'].map(v => opt(v, String(config.velocidade), v + 'x')).join('')}</select></label>
+    <label>Velocidade inicial da demonstração<select name="velocidade">${['0.5', '0.75', '1'].map(v => opt(v, String(config.velocidade), v + 'x')).join('')}</select></label>
     <label class="linha"><input type="checkbox" name="repetir" ${config.repetir ? 'checked' : ''} /> Repetir o passo automaticamente</label>
     <label>Nome dos passos<select name="idioma">${opt('original', config.idioma, 'Original (francês / inglês)')}${opt('pt', config.idioma, 'Tradução em português primeiro')}</select></label>
     <label>Abrir o app em<select name="inicial">${opt('', config.inicial, 'Início')}${MODS.map(m => opt(m.id, config.inicial, m.nome)).join('')}</select></label>

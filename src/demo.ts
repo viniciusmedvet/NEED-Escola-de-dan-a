@@ -1,19 +1,18 @@
 import type { ModalidadeId, Passo } from './types';
 import { Boneco, VISTAS, type Figurino } from './boneco';
 import { config } from './settings';
-import { htmlPlayer, ligarPlayer } from './player';
 
 /* Demonstração principal do passo: professor(a) esquemático(a) animado(a) em SVG.
    Gratuito, leve (os quadros-chave vêm no JSON da modalidade) e funciona offline.
-   O vídeo real do YouTube fica como opção ("Ver vídeo real"), só quando verificado. */
+   Os vídeos do YouTube servem apenas de referência interna para conferir o movimento
+   (ver revisao.html); o aluno aprende só pela animação + descrição por fases. */
 
 const esc = (s = '') => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const VELS = [0.25, 0.5, 0.75, 1];
 const ANGULOS: [string, number][] = [['Frente', VISTAS.frente], ['3/4', VISTAS.tres], ['Lado', VISTAS.lado]];
 
 export function htmlDemo(p: Passo, professor: string): string {
-  const temVideo = !!p.video_escola || (p.video?.yt && p.video.status === 'ok');
-  if (!p.anim) return htmlPlayer(p);
+  if (!p.anim) return `<div class="demo-vazia"><b>Demonstração em preparação</b><p>Siga a explicação por fases abaixo.</p></div>`;
   const velIni = VELS.includes(config.velocidade) ? config.velocidade : 1;
   const camIni = p.anim.cam ?? VISTAS.tres;
   // ângulo inicial: o botão mais próximo do ângulo pensado para o passo
@@ -23,8 +22,9 @@ export function htmlDemo(p: Passo, professor: string): string {
     <div class="demo-palco" role="button" tabindex="0" aria-label="Tocar ou pausar a demonstração">
       <svg class="demo-svg" role="img" aria-label="${esc(professor)} demonstrando ${esc(p.nome)}" preserveAspectRatio="xMidYMid meet"></svg>
       <span class="demo-conta" aria-hidden="true">1</span>
-      <span class="demo-fase" aria-live="polite"></span>
+      <span class="demo-fase"></span>
     </div>
+    <p class="demo-legenda" aria-live="polite"></p>
     <div class="demo-ctrl">
       <button class="demo-play" type="button" aria-label="Pausar">${ICON_PAUSA}</button>
       <div class="seg" role="group" aria-label="Velocidade">
@@ -34,9 +34,8 @@ export function htmlDemo(p: Passo, professor: string): string {
         ${ANGULOS.map(([n, y]) => `<button type="button" data-cam="${y}" class="${y === angIni ? 'on' : ''}" aria-pressed="${y === angIni}">${n}</button>`).join('')}
       </div>
     </div>
-    <p class="demo-nota">Demonstração esquemática em contagens musicais. Ajuste a velocidade e o ângulo para estudar cada fase.</p>
-  </section>
-  ${temVideo ? `<details class="video-real"><summary>Ver vídeo real${p.video_escola ? ' da escola' : ' (YouTube)'}</summary>${htmlPlayer(p)}</details>` : ''}`;
+    <p class="demo-nota">Demonstração esquemática em contagens musicais, conferida com vídeos de referência e com a descrição técnica do passo. Use ¼x e os ângulos para estudar cada fase.</p>
+  </section>`;
 }
 
 const ICON_PLAY = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>';
@@ -44,13 +43,12 @@ const ICON_PAUSA = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden=
 
 /** liga a demonstração; devolve uma função que encerra (para ao sair da tela) */
 export function ligarDemo(raiz: HTMLElement, p: Passo, mid: ModalidadeId): () => void {
-  const detalhes = raiz.querySelector<HTMLDetailsElement>('details.video-real');
-  if (detalhes) detalhes.addEventListener('toggle', () => { if (detalhes.open) ligarPlayer(detalhes); }, { once: true });
   const svg = raiz.querySelector<SVGSVGElement>('.demo-svg');
-  if (!svg || !p.anim) { ligarPlayer(raiz); return () => {}; }
+  if (!svg || !p.anim) return () => {};
 
   const conta = raiz.querySelector<HTMLElement>('.demo-conta')!;
   const faseEl = raiz.querySelector<HTMLElement>('.demo-fase')!;
+  const legenda = raiz.querySelector<HTMLElement>('.demo-legenda')!;
   const playBtn = raiz.querySelector<HTMLButtonElement>('.demo-play')!;
   const itens = [...raiz.querySelectorAll<HTMLElement>('ol.fases > li')];
   let faseAtual = -2;
@@ -59,7 +57,9 @@ export function ligarDemo(raiz: HTMLElement, p: Passo, mid: ModalidadeId): () =>
     if (f !== faseAtual) {
       faseAtual = f;
       itens.forEach((li, i) => li.classList.toggle('agora', i === f));
-      faseEl.textContent = p.fases?.[f]?.t ?? '';
+      const fa = p.fases?.[f];
+      faseEl.textContent = fa?.t ?? '';
+      legenda.innerHTML = fa ? `<b>${esc(fa.t)}:</b> ${esc(fa.txt)}` : '';
     }
   });
   const camBtn = raiz.querySelector<HTMLElement>('.demo-ctrl [data-cam].on');

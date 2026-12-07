@@ -4,15 +4,6 @@ export type ModalidadeId = 'bale' | 'jazz' | 'contemporaneo';
 
 export interface Fase { t: string; txt: string }
 
-export interface VideoYT {
-  yt: string;          // id do vídeo no YouTube
-  ini?: number;        // segundo inicial do trecho do passo
-  fim?: number;        // segundo final
-  canal?: string;
-  titulo?: string;
-  status?: 'ok' | 'duvidoso' | 'pendente';
-}
-
 export interface Passo {
   id: string;
   nome: string;
@@ -27,8 +18,6 @@ export interface Passo {
   erros?: string[];     // erros comuns
   dif?: string;         // como diferenciar de passos parecidos
   fontes?: string[];    // chaves de Modalidade.fontes
-  video?: VideoYT | null;
-  video_escola?: string | null; // URL de vídeo próprio da escola (prioridade)
   anim?: Anim;          // demonstração animada do professor (quadros-chave)
 }
 
