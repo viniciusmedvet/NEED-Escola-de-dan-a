@@ -2,6 +2,23 @@
 
 Cada versão tem uma tag git (`need-vX.Y.Z`). Para voltar a uma versão: `git checkout need-v0.1.0 -- need/`.
 
+## v0.4.0 — só a professora animada ensina + auditoria permanente
+- **YouTube fora do app.** O app não carrega nada do YouTube. Os vídeos viraram gabarito interno, usado junto com a descrição técnica para conferir e corrigir as animações.
+- **Legenda didática sincronizada:** a tela do passo mostra "Fase: explicação" acompanhando o movimento.
+- **Câmera que acompanha** os passos com deslocamento (pas couru, grand jeté, coupé jeté) e chão pontilhado para mostrar o avanço.
+- **Comparação animação × vídeo de referência × fases**, passo a passo, nas três modalidades. Correções:
+  - primeira posição de braços;
+  - pés colados no sous-sus e no bourrée couru;
+  - tombé (pé de apoio flutuava);
+  - fish dive (atravessava o chão);
+  - knee drop (joelho além do limite);
+  - pirouette à la seconde;
+  - chest pop e isolamento de costelas;
+  - contração e release sentados (quase não apareciam);
+  - ângulos de câmera de shimmy, Suzie Q, espiral e twist, para o movimento ficar visível.
+- 48 explicações de fase reescritas com mais detalhe didático.
+- **Auditoria permanente** (`npm run auditar`, dentro do build e no CI `need-auditoria.yml`): confere se cada passo é real, completo, com animação compatível com a descrição e física plausível, e se a conferência humana carimbada (por hash) ainda vale. Resultado: 234 passos, 0 ❌, todos conferidos. Os avisos restantes são de conteúdo (pontos técnicos, erros comuns e segunda fonte).
+
 ## v0.3.0 — professores animados (gratuitos, sem Kling)
 - **Todos os 234 passos têm demonstração animada completa**: 123 de balé, 60 de jazz e 51 de contemporâneo. Um professor esquemático em 3D, desenhado em SVG no próprio aparelho, executa o passo inteiro, fase por fase, com o figurino da modalidade. Não há custo nem provedor pago, e funciona offline.
 - O movimento é descrito por quadros-chave em contagens musicais (`data/src/anim/*.mjs`), com uma pequena linguagem (`_dsl.mjs`): posições de pés e braços, en dehors e paralelo, plié, relevé, giros com spot, saltos, isolamentos (cabeça, ombros, costelas e quadril) e trabalho de chão.

@@ -13,7 +13,7 @@ export default [
 
   P('jazz-plie', 'Plié de jazz (paralelo)', 'dobrar', '', 'I', 'Posições e base',
     'Flexão dos joelhos com os pés paralelos (ou en dehors), muito usada como base: o jazz é dançado com os joelhos "vivos" e o corpo próximo do chão.',
-    ['Preparação: pés paralelos.', 'Execução: dobre os joelhos para a frente sobre os dedos, mantendo os calcanhares no chão e o tronco vertical.', 'Finalização: estique sem travar.'],
+    ['Preparação: pés paralelos na largura do quadril, tronco vertical.', 'Execução: dobre os joelhos para a frente sobre os dedos, mantendo os calcanhares no chão e o tronco vertical.', 'Finalização: estique sem travar.'],
     ['Peso distribuído; quadril encaixado.'],
     ['Inclinar o tronco à frente.'],
     { sin: ['plie paralelo', 'jazz plie', 'second position plie', 'plié em segunda'], f: F }),
@@ -27,7 +27,7 @@ export default [
 
   P('jazz-bracos', 'Posições de braços do jazz (jazz arms)', '', '', 'I', 'Posições e base',
     'Braços do jazz: em geral esticados e enérgicos, com cotovelos firmes e mãos espalmadas ou em "faca". Posições comuns: segunda baixa (diagonal para baixo), segunda (lateral), "V" alto, "T" e braços dobrados em "jazz third".',
-    ['Preparação: ombros baixos.', 'Execução: estenda os braços com energia até a ponta dos dedos, na posição indicada.', 'Finalização: mude de posição com precisão, sem "bambolear".'],
+    ['Preparação: ombros baixos e braços soltos ao lado do corpo.', 'Execução: estenda os braços com energia até a ponta dos dedos, na posição indicada.', 'Finalização: mude de posição com precisão, sem "bambolear".'],
     ['Braços com intenção e direção clara.'],
     ['Braços moles.'],
     { sin: ['jazz arms', 'braços jazz'], f: F }),
@@ -62,7 +62,7 @@ export default [
 
   P('hip-roll', 'Hip roll (círculo de quadril)', 'rolamento do quadril', '', 'I', 'Isolamentos',
     'Círculo completo e contínuo do quadril, passando pelos lados, pela frente e por trás.',
-    ['Preparação: joelhos soltos.', 'Execução: desenhe um círculo com o quadril (lado, frente, lado, trás).', 'Finalização: inverta o sentido.'],
+    ['Preparação: pés paralelos, joelhos soltos e mãos na cintura.', 'Execução: desenhe um círculo com o quadril (lado, frente, lado, trás).', 'Finalização: inverta o sentido.'],
     [], ['Fazer "quadrado" em vez de círculo.'],
     { sin: ['hip roll', 'hip circle', 'círculo de quadril'], f: F }),
 
@@ -75,7 +75,7 @@ export default [
 
   P('chest-pop', 'Chest pop / contração de peito', 'estouro do peito', '', 'M', 'Isolamentos',
     'Movimento rápido e acentuado do peito para a frente (pop) e de volta (contração), usado no ritmo da música.',
-    ['Preparação: ombros relaxados.', 'Execução: projete o esterno para a frente com um acento rápido.', 'Finalização: recolha o peito arredondando levemente as costas.'],
+    ['Preparação: em pé, joelhos soltos e ombros relaxados.', 'Execução: projete o esterno para a frente com um acento rápido.', 'Finalização: recolha o peito arredondando levemente as costas.'],
     [], ['Mexer os ombros em vez do peito.'],
     { sin: ['chest pop', 'chest contraction'], f: F }),
 
@@ -101,7 +101,7 @@ export default [
 
   P('jazz-run', 'Jazz run', 'corrida de jazz', 'djés rân', 'I', 'Deslocamentos',
     'Corrida leve em plié, com os pés "deslizando" e o corpo baixo, usada para atravessar o palco ou preparar saltos.',
-    ['Preparação: plié.', 'Execução: corra com passos rápidos mantendo os joelhos dobrados.', 'Finalização: termine em plié ou no impulso de um salto.'],
+    ['Preparação: pés paralelos em plié, tronco levemente à frente.', 'Execução: corra com passos rápidos mantendo os joelhos dobrados.', 'Finalização: termine em plié ou no impulso de um salto.'],
     [], [],
     { sin: ['jazz run', 'corrida'], f: F }),
 
@@ -134,33 +134,33 @@ export default [
     { sin: ['kick ball change', 'kickball change'], f: F }),
 
   P('step-ball-change', 'Step ball change', 'passo, bola, troca', '', 'I', 'Deslocamentos',
-    'Um passo seguido de ball change.',
+    'Combinação de um passo com um ball change: pisa-se com um pé (1), troca-se rapidamente o peso para a meia-ponta do outro pé atrás (e) e volta-se ao primeiro pé (2).',
     ['Preparação: peso em uma perna.', 'Execução: dê um passo (1), pise na meia-ponta com o outro pé atrás (e).', 'Finalização: volte o peso para o primeiro pé (2).'],
     [], [],
     { sin: ['step ball change'], f: G }),
 
   P('jazz-square', 'Jazz square (jazz box)', 'quadrado do jazz', 'djés skuér', 'I', 'Deslocamentos',
     'Quatro passos que desenham um quadrado no chão: cruza à frente, passo atrás, passo ao lado, passo à frente.',
-    ['Preparação: pés paralelos.', 'Execução: cruze o pé direito à frente do esquerdo (1), pise atrás com o esquerdo (2), pise para o lado com o direito (3).', 'Finalização: pise à frente com o esquerdo (4) e recomece.'],
+    ['Preparação: pés paralelos, peso nos dois pés, joelhos soltos.', 'Execução: cruze o pé direito à frente do esquerdo (1), pise atrás com o esquerdo (2), pise para o lado com o direito (3).', 'Finalização: pise à frente com o esquerdo (4) e recomece.'],
     ['Quadril e ombros acompanham com estilo.'],
     ['Esquecer o cruzamento inicial.'],
     { sin: ['jazz square', 'jazz box', 'box step'], f: G }),
 
   P('grapevine', 'Grapevine (vine)', 'videira', 'grêipvain', 'I', 'Deslocamentos',
     'Passo lateral com cruzamentos: passo ao lado, cruza atrás, passo ao lado, cruza à frente (ou junta).',
-    ['Preparação: pés paralelos.', 'Execução: passo para a direita (1), cruza o esquerdo atrás (2), passo para a direita (3).', 'Finalização: cruze à frente ou junte (4).'],
+    ['Preparação: pés paralelos, peso nos dois pés, olhar para a frente.', 'Execução: passo para a direita (1), cruza o esquerdo atrás (2), passo para a direita (3).', 'Finalização: cruze à frente ou junte (4).'],
     [], [],
     { sin: ['grapevine', 'vine', 'videira'], f: ['wiki-moves'] }),
 
   P('triplet-jazz', 'Triplet (jazz)', 'tercina', '', 'I', 'Deslocamentos',
     'Três passos em valsa (baixo, alto, alto): o primeiro em plié e os dois seguintes na meia-ponta, deslocando-se.',
-    ['Preparação: em pé.', 'Execução: passo em plié (1), passo na meia-ponta (2), passo na meia-ponta (3).', 'Finalização: repita com a outra perna.'],
+    ['Preparação: em pé, pés paralelos, peso pronto para avançar.', 'Execução: passo em plié (1), passo na meia-ponta (2), passo na meia-ponta (3).', 'Finalização: repita com a outra perna.'],
     ['Ondulação "baixo-alto-alto".'], [],
     { sin: ['triplet', 'triplets', 'step triplet', 'tercina'], f: F }),
 
   P('pivot-turn', 'Pivot turn', 'giro pivô', 'pívot târn', 'I', 'Giros',
     'Meia-volta sobre as duas meias-pontas: passo à frente, giro de meia volta em direção ao pé de trás e transferência do peso.',
-    ['Preparação: pés paralelos.', 'Execução: dê um passo à frente e, nas meias-pontas, gire meia-volta para o lado do pé de trás.', 'Finalização: transfira o peso para o pé que ficou à frente.'],
+    ['Preparação: pés paralelos, peso centrado, braços prontos.', 'Execução: dê um passo à frente e, nas meias-pontas, gire meia-volta para o lado do pé de trás.', 'Finalização: transfira o peso para o pé que ficou à frente.'],
     [], ['Apoiar os calcanhares durante o giro.'],
     { sin: ['pivot turn', 'pivot'], f: F }),
 
@@ -180,7 +180,7 @@ export default [
 
   P('pencil-turn', 'Pencil turn', 'giro lápis', 'pênsol târn', 'M', 'Giros',
     'Giro em que as duas pernas ficam esticadas e unidas como um lápis: o pé de trabalho fica colado ao tornozelo ou à canela da perna de apoio, corpo totalmente vertical.',
-    ['Preparação: quarta posição em plié.', 'Execução: suba à meia-ponta trazendo a perna de trabalho esticada e colada à de apoio, e gire.', 'Finalização: desça em plié.'],
+    ['Preparação: quarta posição em plié.', 'Execução: suba à meia-ponta trazendo a perna de trabalho esticada e colada à de apoio, e gire.', 'Finalização: desça em plié com controle, pés juntos e eixo vertical.'],
     ['Pernas esticadas e unidas.'],
     ['Abrir as pernas.'],
     { sin: ['pencil turn'], f: F }),
@@ -205,7 +205,7 @@ export default [
 
   P('barrel-turn', 'Barrel turn', 'giro do barril', 'bérrol târn', 'A', 'Giros',
     'Giro em que o tronco se inclina para a frente e os braços circulam abertos, como se o corpo rolasse ao redor de um barril, com passos ou com salto.',
-    ['Preparação: passo em plié.', 'Execução: incline o tronco à frente e gire com os braços abertos.', 'Finalização: termine em pé ou em plié.'],
+    ['Preparação: dê um passo em plié com o tronco inclinado à frente.', 'Execução: incline o tronco à frente e gire com os braços abertos.', 'Finalização: termine em pé ou em plié.'],
     [], [],
     { sin: ['barrel turn', 'barrel roll'], f: F }),
 
@@ -218,7 +218,7 @@ export default [
 
   P('attitude-turn-jazz', 'Attitude turn (jazz)', 'giro em attitude', '', 'A', 'Giros',
     'Giro com a perna em attitude atrás ou à frente, frequentemente em paralelo e com tronco inclinado.',
-    ['Preparação: quarta posição em plié.', 'Execução: suba levando a perna à attitude e gire.', 'Finalização: termine em plié.'],
+    ['Preparação: quarta posição em plié.', 'Execução: suba levando a perna à attitude e gire.', 'Finalização: desça a perna e termine em plié, com controle.'],
     [], [],
     { sin: ['attitude turn'], f: F }),
 
@@ -245,7 +245,7 @@ export default [
 
   P('hitch-kick', 'Hitch kick', 'chute com troca', 'rítch kik', 'M', 'Chutes e extensões',
     'Salto em que uma perna chuta para cima e, no ar, a outra perna também chuta (como uma tesoura), aterrissando na primeira.',
-    ['Preparação: passo em plié.', 'Execução: chute a primeira perna, salte e chute a segunda enquanto a primeira desce.', 'Finalização: aterrisse na primeira perna.'],
+    ['Preparação: dê um passo em plié para pegar impulso.', 'Execução: chute a primeira perna, salte e chute a segunda enquanto a primeira desce.', 'Finalização: aterrisse na primeira perna.'],
     [], [],
     { sin: ['hitch kick', 'scissor kick'], f: F }),
 
@@ -258,7 +258,7 @@ export default [
 
   P('jazz-split', 'Jazz split', 'espacate de jazz', '', 'M', 'Chutes e extensões',
     'Espacate no chão em que a perna de trás fica dobrada (joelho no chão) e a da frente esticada; transição comum para o chão em coreografias.',
-    ['Preparação: em pé.', 'Execução: deslize para o chão com a perna da frente esticada e a de trás dobrada.', 'Finalização: tronco ereto ou inclinado sobre a perna da frente.'],
+    ['Preparação: em pé, uma perna à frente, braços prontos para apoiar a descida.', 'Execução: deslize para o chão com a perna da frente esticada e a de trás dobrada.', 'Finalização: tronco ereto ou inclinado sobre a perna da frente.'],
     [], [],
     { sin: ['jazz split'], f: F }),
 
@@ -271,7 +271,7 @@ export default [
 
   P('jazz-lunge', 'Lunge (afundo)', 'afundo', 'lândj', 'I', 'Chutes e extensões',
     'Uma perna dobrada à frente e a outra esticada atrás, peso no meio ou à frente; muito usada como pose e transição.',
-    ['Preparação: em pé.', 'Execução: dê um passo amplo à frente dobrando o joelho, perna de trás esticada.', 'Finalização: tronco ereto ou inclinado, conforme a coreografia.'],
+    ['Preparação: em pé, pés paralelos, tronco vertical.', 'Execução: dê um passo amplo à frente dobrando o joelho, perna de trás esticada.', 'Finalização: tronco ereto ou inclinado, conforme a coreografia.'],
     ['Joelho da frente sobre o tornozelo.'],
     ['Joelho passando da ponta do pé.'],
     { sin: ['lunge', 'afundo', 'fente'], f: F }),
@@ -291,7 +291,7 @@ export default [
 
   P('switch-leap', 'Switch leap', 'salto com troca', 'suítch lip', 'A', 'Saltos',
     'Grande salto em que a perna da frente faz um battement e, no ar, troca de posição com a de trás (passando pelo centro), abrindo o espacate com a outra perna à frente.',
-    ['Preparação: chassé.', 'Execução: lance a primeira perna à frente, salte e troque as pernas no ar.', 'Finalização: abra o espacate e aterrisse na perna da frente.'],
+    ['Preparação: chassé à frente para ganhar impulso, terminando em plié.', 'Execução: lance a primeira perna à frente, salte e troque as pernas no ar.', 'Finalização: abra o espacate e aterrisse na perna da frente.'],
     [], [],
     { sin: ['switch leap', 'switch'], f: F }),
 
@@ -304,7 +304,7 @@ export default [
 
   P('c-jump', 'C-jump', 'salto em C', 'si djâmp', 'M', 'Saltos',
     'Salto em que o corpo forma uma letra "C" no ar: as pernas dobram para trás e o tronco arqueia, com a cabeça para trás.',
-    ['Preparação: plié.', 'Execução: salte arqueando as costas e dobrando as pernas para trás.', 'Finalização: aterrisse em plié.'],
+    ['Preparação: plié com os pés paralelos, braços prontos para subir.', 'Execução: salte arqueando as costas e dobrando as pernas para trás.', 'Finalização: aterrisse em plié.'],
     [], [],
     { sin: ['c jump', 'salto c'], f: F }),
 
@@ -316,7 +316,7 @@ export default [
 
   P('tour-jete-jazz', 'Tour jeté (jazz)', 'jeté com giro', 'tur jêtê', 'A', 'Saltos',
     'Salto com meia volta no ar trocando as pernas em tesoura, como o grand jeté en tournant do balé.',
-    ['Preparação: chassé.', 'Execução: lance a perna, salte, gire e troque as pernas.', 'Finalização: aterrisse em arabesque.'],
+    ['Preparação: chassé para ganhar impulso, terminando em plié.', 'Execução: lance a perna, salte, gire e troque as pernas.', 'Finalização: aterrisse em arabesque.'],
     [], [],
     { sin: ['tour jete', 'tour jeté'], dif: 'Mesma mecânica do grand jeté en tournant do balé.', f: F }),
 
@@ -342,19 +342,19 @@ export default [
 
   P('suzie-q', 'Suzie Q', '', 'súzi kiú', 'M', 'Estilo e clássicos',
     'Passo lateral do jazz/swing em que os pés alternam calcanhar e ponta, torcendo para se deslocar de lado, com mãos juntas à frente.',
-    ['Preparação: pés juntos.', 'Execução: vire as pontas e depois os calcanhares, deslizando para o lado.', 'Finalização: continue com ritmo.'],
+    ['Preparação: pés juntos e joelhos levemente dobrados.', 'Execução: vire as pontas e depois os calcanhares, deslizando para o lado.', 'Finalização: continue com ritmo.'],
     [], [],
     { sin: ['suzie q', 'suzy q'], f: ['wiki-moves'] }),
 
   P('cakewalk', 'Cakewalk', '', 'kêikuók', 'I', 'Estilo e clássicos',
     'Andar exagerado e elegante, com o tronco inclinado para trás e chutes altos, de origem afro-americana do século XIX — uma das raízes do jazz.',
-    ['Preparação: tronco inclinado levemente para trás.', 'Execução: ande com passos altos e chutes, de forma orgulhosa e teatral.', 'Finalização: termine com pose.'],
+    ['Preparação: tronco inclinado levemente para trás.', 'Execução: ande com passos altos e chutes, de forma orgulhosa e teatral.', 'Finalização: termine em pose, tronco inclinado para trás e braços abertos.'],
     [], [],
     { sin: ['cakewalk', 'cake walk'], f: ['wiki-jazz'] }),
 
   P('knee-slide', 'Knee slide', 'deslize de joelhos', 'ní slaid', 'M', 'Estilo e clássicos',
     'Deslize no chão sobre as canelas/joelhos, com o tronco inclinado para trás, geralmente após uma corrida. Exige joelheiras ou chão adequado.',
-    ['Preparação: corrida curta.', 'Execução: desça sobre as canelas e deslize, inclinando o tronco para trás.', 'Finalização: pare com pose.'],
+    ['Preparação: corrida curta para ganhar velocidade.', 'Execução: desça sobre as canelas e deslize, inclinando o tronco para trás.', 'Finalização: pare deslizando sobre as canelas e termine em pose.'],
     ['Usar proteção e só sob orientação.'],
     ['Cair direto sobre a patela.'],
     { sin: ['knee slide', 'slide de joelho'], f: F }),
@@ -381,7 +381,7 @@ export default [
 
   P('coupe-turn', 'Coupé turn', 'giro em coupé', 'cupê târn', 'M', 'Giros',
     'Pirueta com o pé de trabalho em coupé (no tornozelo) em vez de passé, comum em combinações rápidas de jazz.',
-    ['Preparação: quarta posição em plié.', 'Execução: suba à meia-ponta com o pé de trabalho no tornozelo e gire.', 'Finalização: desça em plié.'],
+    ['Preparação: quarta posição em plié.', 'Execução: suba à meia-ponta com o pé de trabalho no tornozelo e gire.', 'Finalização: desça em plié com controle, fechando o pé de trabalho.'],
     [], [],
     { sin: ['coupe turn', 'coupé turn'], f: F }),
 

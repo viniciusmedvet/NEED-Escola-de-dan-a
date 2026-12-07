@@ -151,7 +151,7 @@ export default {
     [3, $(noAr('R', 180, 165, 40), { tf: 80, hf: -25, f: 1 })], [4, { f: 2 }], [6, $(noAr('R', 180, 90, 40), { tf: 10, hf: 0 })],
     [7, tendu('R', 180)], [8, $(fechaR5t, BAS, { tf: 0 })]] }),
   'attitude': A({ bpm: 60, cam: 60, kf: [
-    [0, $(I5, { ap: 'L', f: 0 })], [1, cdp('R', 't')], [3, $(attitude('R', 't'), bracos(2, 5), { tf: 6, ht: 25, f: 1 })], [5, { f: 2 }],
+    [0, $(I5, { ap: 'L', f: 0 })], [1, cdp('R', 't')], [2, $(retire('R'), bracos(1, 1))], [3, $(attitude('R', 't'), bracos(2, 5), { tf: 6, ht: 25, f: 1 })], [5, { f: 2 }],
     [6, cdp('R', 't')], [7, $(fechaR5t, BAS, { tf: 0, ht: 0 })]] }),
   'a-la-seconde': A({ bpm: 60, cam: 0, kf: [
     [0, $(I5, { ap: 'L', f: 0 })], [1, $(bracos(2), tendu('R', 90))], [3, $(noAr('R', 90, 90), { f: 1 })], [5, { f: 2 }], [6, tendu('R', 90)], [7, $(fechaR5, BAS)]] }),
@@ -200,8 +200,9 @@ export default {
   'pirouette-a-la-seconde': A({ bpm: 60, cam: 20, kf: [
     [0, $(P(4, 'L'), bracos(1, 2), { ap: 'M', yaw: 0, f: 0 })], [1, plie(50, 'L', 'R')],
     [1.6, $(plie(0, 'L', 'R'), rel('L'), noAr('R', 90, 90), bracos(2), { ap: 'L', f: 1 })],
-    ...giro(1.6, 1.6, 0, -360), [3.8, $(perna('L', { p: 0, b: 40 }), fechaR5t, perna('R', { b: 40 }), { ap: 'M', f: 2 })],
-    [4.6, plie(0, 'L', 'R')], [5.2, $(P(4, 'L'), bracos(1, 2), { yaw: 0 })]] }),
+    ...giro(1.6, 1.6, 0, -360), [3.5, $(retire('R'), bracos(1), { yaw: -360, f: 2 })], ...giro(3.5, 0.9, -360, -360),
+    [5.0, $(perna('L', { p: 0, b: 40 }), fechaR5t, perna('R', { b: 40 }), bracos(1, 2), { ap: 'M' })],
+    [5.8, plie(0, 'L', 'R')], [6.4, $(P(4, 'L'), bracos(1, 2), { yaw: 0 })]] }),
   'pirouette-en-attitude': A({ bpm: 60, cam: 30, kf: [
     [0, $(P(4, 'L'), bracos(1, 2), { ap: 'M', yaw: 0, f: 0 })], [1, plie(50, 'L', 'R')],
     [1.6, $(plie(0, 'L', 'R'), rel('L'), attitude('R', 't'), bracos(2, 5), { ap: 'L', f: 1 })],
@@ -281,8 +282,8 @@ export default {
     [0, $(P5, BAS, { ap: 'M', f: 0 })], [1, $(plie(55, 'L', 'R'), bracos(1))], [1.6, $(P(2), rel('L', 'R'), bracos(2), { f: 1 })], [2.6, {}],
     [3.2, $(P5, plie(55, 'L', 'R'), BAS, { f: 2 })], [4, plie(0, 'L', 'R')]] }),
   'soubresaut': A({ bpm: 70, cam: 75, kf: [
-    [0, $(P5, bracos(1), { ap: 'M', tz: 0, f: 0 })], [1, plie(60, 'L', 'R')], [1.5, $(pe('R', 0.16, 0.04, R0, { p: 85 }), pe('L', 0.16, -0.04, R0, { p: 85 }), salto(0.26), { tz: 0.1, tf: 8, f: 1 })],
-    [2, $(P5, plie(60, 'L', 'R'), chao, { tz: 0.2, tf: 0, f: 2 })], [3, $(plie(0, 'L', 'R'), { tz: 0.2 })]] }),
+    [0, $(P5, bracos(1), { ap: 'M', tz: 0, f: 0 })], [1, plie(60, 'L', 'R')], [1.5, $(pe('R', 0.16, 0.04, R0, { p: 85 }), pe('L', 0.16, -0.04, R0, { p: 85 }), salto(0.26), { tz: 0.1, tf: -13, hf: -8, f: 1 })],
+    [2, $(P5, plie(60, 'L', 'R'), chao, { tz: 0.2, tf: 0, hf: 0, f: 2 })], [3, $(plie(0, 'L', 'R'), { tz: 0.2 })]] }),
   'assemble': A({ bpm: 70, cam: 0, kf: [
     [0, $(P(5, 'L'), BAS, { ap: 'L', f: 0 })], [1, $(plie(55, 'L', 'R'), bracos(1))], [1.4, $(noAr('R', 90, 45), bracos(2), { f: 1 })],
     [1.7, $(perna('L', { b: 0, p: 85 }), salto(0.24))], [1.9, $(P5, relevePe(85, 'L', 'R'), salto(0.26))], [2.3, $(P5, plie(55, 'L', 'R'), BAS, chao, { ap: 'M', f: 2 })],
@@ -412,7 +413,7 @@ export default {
     [3.4, $(fechaR5, perna('L', { b: 0 }))]] }),
   'tombe': A({ bpm: 60, cam: 70, kf: [
     [0, $(P5, bracos(1), { ap: 'L', tz: 0, f: 0 })], [1, $(rel('L'), noAr('R', 0, 45), bracos(5, 'arab'))],
-    [2, $(pe('R', 0.06, 0.0, R0, { b: 55, p: 0 }), pe('L', 0.06, -0.38, R0, { p: 40 }), bracos(2, 'arab'), { ap: 'R', tf: 10, f: 1 })],
+    [2, $(pe('R', 0.06, 0.0, R0, { b: 55, p: 0 }), pe('L', 0.06, -0.6, R0, { p: 40 }), bracos(2, 'arab'), { ap: 'R', tf: 10, f: 1 })],
     [3, $(perna('L', { d: 180, h: 30, r: R0, k: 0, b: 0, p: 85 }), { f: 2 })], [4, $(pe('L', 0.105, -0.05, R0), perna('R', { b: 0 }), BAS, { tf: 0, ap: 'M' })], [5, { ap: 'L' }]] }),
   'failli': A({ bpm: 70, cam: 0, kf: [
     [0, $(P5, BAS, { ap: 'M', yaw: 40, f: 0 })], [1, $(plie(55, 'L', 'R'), bracos(1))],
@@ -460,7 +461,7 @@ export default {
   /* ---------- Grandes saltos ---------- */
   'grand-pas-de-chat': A({ bpm: 60, cam: 80, kf: [
     [0, $(P5, bracos(1), { ap: 'L', tz: 0, f: 0 })], [1, $(perna('L', { b: 55 }), tendu('R', 0))],
-    [1.5, $(perna('R', { d: 0, h: 80, r: R0, k: 70, b: 0, p: 80 }), bracos(5, 2), { f: 1 })],
+    [1.5, $(perna('R', { d: 0, h: 80, r: R0, k: 115, b: 0, p: 80 }), bracos(5, 2), { f: 1 })],
     [1.8, $(noAr('R', 0, 85), perna('L', { d: 180, h: 70, r: R0, k: 60, b: 0, p: 80 }), salto(0.45), { tz: 0.35 })],
     [2.3, $(pe('R', 0.03, 0, R0, { b: 55 }), noAr('L', 180, 45), bracos('arab', 2), chao, { ap: 'R', tz: 0.55, f: 2 })],
     [3.3, $(pe('L', 0.105, -0.05, R0), perna('R', { b: 0 }), BAS, { ap: 'M' })], [4, { tz: 0, ap: 'L' }]] }),
@@ -500,8 +501,8 @@ export default {
     [3.4, $(pe('L', 0.105, -0.05, R0, { p: 0 }), perna('R', { b: 0 }), BAS, { ap: 'M' })], [4, { tz: 0, ap: 'L' }]] }),
   'fish-dive': A({ bpm: 50, cam: 85, kf: [
     [0, $(P5, bracos(2), { ap: 'L', fix: 0, f: 0 })], [1, $(attitude('R', 'f'), bracos(5), { f: 1 })],
-    [2.5, $(perna('R', { d: 0, h: 70, r: 20, k: 110, p: 80 }), noAr('L', 180, 40, 20), bracos(2), { fix: 1, pit: 55, tf: -30, hf: -25, air: -0.1 })],
-    [4, { f: 2 }], [5, $(P5, bracos(2), { fix: 0, pit: 0, tf: 0, hf: 0, air: 0 })], [6, BAS]] }),
+    [2.5, $(perna('R', { d: 0, h: 70, r: 20, k: 110, p: 80 }), noAr('L', 180, 75, 20), bracos(2), { fix: 1, pit: 55, tf: -30, hf: -25 })],
+    [4, { f: 2 }], [5, $(P5, bracos(2), { fix: 0, pit: 0, tf: 0, hf: 0 })], [6, BAS]] }),
   'revoltade': A({ bpm: 60, cam: 30, kf: [
     [0, $(P5, bracos(2), { ap: 'L', yaw: 0, f: 0 })], [1, $(perna('L', { b: 55 }), noAr('R', 0, 90), bracos(5), { f: 1 })],
     [1.5, $(perna('L', { b: 0, p: 85 }), noAr('L', 30, 80), salto(0.5), { yaw: -180, e: 'l' })], [1.9, $(noAr('R', 0, 40), noAr('L', 180, 80), salto(0.4), { yaw: -330, e: 'l' })],

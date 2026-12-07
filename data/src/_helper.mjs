@@ -20,7 +20,5 @@ export function P(id, nome, pt, pron, nivel, cat, desc, fases = [], tecnica = []
     tecnica, erros,
     ...(extra.dif ? { dif: extra.dif } : {}),
     fontes: extra.f || [],
-    video: null,
-    video_escola: null
   };
 }

@@ -1,0 +1,1707 @@
+{
+ "bale/a-la-quatrieme": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "1ed6ebdf81b8",
+  "ref": "OEDMw56DS6c"
+ },
+ "bale/a-la-seconde": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "fa39fbb974f8",
+  "ref": null
+ },
+ "bale/arabesque": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "47c7d5d18491",
+  "ref": "SmRrfm1ihGg"
+ },
+ "bale/arabesque-penchee": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f372dcf16f03",
+  "ref": "HUFKbBiaix0"
+ },
+ "bale/assemble": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "65c0da7311e2",
+  "ref": "XEFnR0iEtvs"
+ },
+ "bale/attitude": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "d98ca5b70520",
+  "ref": "Msmrf_rr-eA"
+ },
+ "bale/balance": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "cd02c72e38cb",
+  "ref": null
+ },
+ "bale/balancoire": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "a2cb71c2a4ac",
+  "ref": null
+ },
+ "bale/ballonne": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "0020af14c5d3",
+  "ref": "X-L1wdqJeCg"
+ },
+ "bale/ballotte": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "efd2b6e0a88a",
+  "ref": "2UzqQHBaR28"
+ },
+ "bale/battement-degage": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "ba2b43d86735",
+  "ref": "Jp1-hZ8f6nI"
+ },
+ "bale/battement-fondu": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "55a252b99e0d",
+  "ref": "QbbHWGBZi9M"
+ },
+ "bale/battement-frappe": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "00eb206eb3b7",
+  "ref": "s-UwDT6nGlQ"
+ },
+ "bale/battement-releve-lent": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "b2a42e6b5e25",
+  "ref": null
+ },
+ "bale/battement-soutenu": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "7b99a0c98564",
+  "ref": "FBTRiVI_g1M"
+ },
+ "bale/battement-tendu": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "b4929aabae8b",
+  "ref": "MH9CDTkA6bM"
+ },
+ "bale/bras-bas": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f0fadbb90558",
+  "ref": "N1_g_Me5CGI"
+ },
+ "bale/brise": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "ef07aef9cc56",
+  "ref": "wiTFIQhMPHc"
+ },
+ "bale/brise-vole": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "051d5637ca5c",
+  "ref": "dLSiRW_2E-M"
+ },
+ "bale/cabriole": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "8425a277ecc2",
+  "ref": null
+ },
+ "bale/cambre": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3ad93918c90d",
+  "ref": "_OQOx7qiEMM"
+ },
+ "bale/chaines": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2a690b0159c0",
+  "ref": null
+ },
+ "bale/changement": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "e343c4e09fcb",
+  "ref": "4Wx27zdfbIE"
+ },
+ "bale/chasse": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "6a82368c57fd",
+  "ref": null
+ },
+ "bale/coupe": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "61f4c75aa00b",
+  "ref": "eroyJeQsxNU"
+ },
+ "bale/coupe-jete-en-tournant": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "57d2ea00267a",
+  "ref": null
+ },
+ "bale/croise": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2ad7e487d0a2",
+  "ref": "dWGwzs1EVNY"
+ },
+ "bale/demi-plie": {
+  "isentar": {
+   "giro": "a descrição só cita que o plié é base de giros; o passo em si não gira"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "80d12d5f8afb",
+  "ref": "ab5vIhTHFOI"
+ },
+ "bale/demi-pointe": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "9ca1bb612a13",
+  "ref": "I6V7WE68lSM"
+ },
+ "bale/detourne": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "38abe33665dd",
+  "ref": "G6wL1gtzCDg"
+ },
+ "bale/developpe": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f85a9fd830c4",
+  "ref": "m4A6PLeGIB4"
+ },
+ "bale/double-frappe": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "221176472d82",
+  "ref": "yCDXHkFaIRE"
+ },
+ "bale/ecarte": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "ea38c1d92c1c",
+  "ref": "RGzbXwrtyuA"
+ },
+ "bale/echappe-pointes": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "6efe2a1e8f66",
+  "ref": "RbVESYrbsEY"
+ },
+ "bale/echappe-releve": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3c7695fc56fd",
+  "ref": "7nVIVC8OvnE"
+ },
+ "bale/echappe-saute": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "d3aa609e1fb5",
+  "ref": null
+ },
+ "bale/efface": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "10e311709461",
+  "ref": "j9hfd522HOI"
+ },
+ "bale/eleve": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "ddc5004aa16a",
+  "ref": "0CbzD412Eak"
+ },
+ "bale/emboite": {
+  "isentar": {
+   "giro": "versão en tournant é variação opcional; a demonstração mostra o emboîté básico"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "d4ac8b8dfdf5",
+  "ref": "ceY3pw4bsJs"
+ },
+ "bale/en-dedans": {
+  "isentar": {
+   "giro": "verbete de direção (para fora/para dentro); a demonstração mostra o rond de jambe na direção, não um giro"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f338a3eba9e8",
+  "ref": null
+ },
+ "bale/en-dehors": {
+  "isentar": {
+   "giro": "verbete de direção (para fora/para dentro); a demonstração mostra o rond de jambe na direção, não um giro"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "c17164997c8e",
+  "ref": null
+ },
+ "bale/en-face": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2bd84da21d11",
+  "ref": "RGzbXwrtyuA"
+ },
+ "bale/entrechat-quatre": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "fdb212a68c1e",
+  "ref": "D8GqvkDVx-s"
+ },
+ "bale/entrechat-six": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "5f34755d3fe0",
+  "ref": "hOJluKO375s"
+ },
+ "bale/entrechat-trois": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "9f708442ad58",
+  "ref": null
+ },
+ "bale/enveloppe": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "abcba5d83cae",
+  "ref": null
+ },
+ "bale/epaulement": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "5734d7aad3f0",
+  "ref": null
+ },
+ "bale/failli": {
+  "isentar": {
+   "giro": "o corpo muda de croisé para effacé (troca de direção), não faz um giro completo"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "46ad0ab2adc8",
+  "ref": null
+ },
+ "bale/fish-dive": {
+  "isentar": {
+   "salto": "o salto é da parceira levantada pelo parceiro (pas de deux); a demonstração mostra a pose final"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "de57b6efcc12",
+  "ref": null
+ },
+ "bale/flic-flac": {
+  "isentar": {
+   "giro": "versão en tournant é variação; a demonstração mostra o flic-flac básico"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "da5219a0caae",
+  "ref": null
+ },
+ "bale/fouette-a-la-seconde": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "b7074f1297ea",
+  "ref": null
+ },
+ "bale/fouette-adagio": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "c89c6540f3be",
+  "ref": null
+ },
+ "bale/fouette-en-tournant": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "9e6ba96d51a2",
+  "ref": null
+ },
+ "bale/gargouillade": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "1802b539fdc7",
+  "ref": null
+ },
+ "bale/glissade": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "42019ca1f904",
+  "ref": "cV4orGehav4"
+ },
+ "bale/grand-assemble-en-tournant": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3be36d4380f1",
+  "ref": null
+ },
+ "bale/grand-battement": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "0e346d61e625",
+  "ref": "BVM8AP3luyI"
+ },
+ "bale/grand-battement-en-cloche": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "0667c544688a",
+  "ref": null
+ },
+ "bale/grand-ecart": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f7fb26ab59c8",
+  "ref": null
+ },
+ "bale/grand-jete": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "112feeb13775",
+  "ref": null
+ },
+ "bale/grand-jete-en-tournant": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "832a3fa9d6ae",
+  "ref": null
+ },
+ "bale/grand-pas-de-chat": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "363f87764eba",
+  "ref": null
+ },
+ "bale/grand-plie": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2e464ad41e1e",
+  "ref": "t7-tBz-1qog"
+ },
+ "bale/grand-rond-de-jambe": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "9834a13ade34",
+  "ref": "nD8C5hJsMrk"
+ },
+ "bale/jete": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "5e51bf1e1e6a",
+  "ref": "X9zdAmuS2ao"
+ },
+ "bale/jete-battu": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "028cf78eb6c4",
+  "ref": "CbpQPBwPp_M"
+ },
+ "bale/manege": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3f427fd108da",
+  "ref": "hPzBFN1u0bs"
+ },
+ "bale/pas-couru": {
+  "isentar": {
+   "salto": "a descrição cita o salto seguinte como finalização; o passo em si corre no chão"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "9bc4cc777b14",
+  "ref": null
+ },
+ "bale/pas-de-basque": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "cabd0796ab82",
+  "ref": null
+ },
+ "bale/pas-de-bourree": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "826f37d57cf0",
+  "ref": "1hdHc1hJAWU"
+ },
+ "bale/pas-de-bourree-couru": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "8032edeee232",
+  "ref": "EX4y-YNlybE"
+ },
+ "bale/pas-de-chat": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "b6ff816a8244",
+  "ref": "asVcPR3ldPw"
+ },
+ "bale/pas-de-valse": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2fe0e6eb088d",
+  "ref": "mo97XdNoMY0"
+ },
+ "bale/pas-marche": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "69ed759da43a",
+  "ref": "Dm6JVEybJOM"
+ },
+ "bale/petit-battement": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "004a3623e621",
+  "ref": null
+ },
+ "bale/pique-arabesque": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "9f4c5c098105",
+  "ref": null
+ },
+ "bale/pique-en-dehors": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "156947ad717a",
+  "ref": "pmqXN42FKyI"
+ },
+ "bale/pique-turn-en-dedans": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "6a4e4d68cb21",
+  "ref": "uoKMJOJaD2Q"
+ },
+ "bale/pirouette-a-la-seconde": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3512109db4d4",
+  "ref": "3ZkhmoULgNQ"
+ },
+ "bale/pirouette-en-arabesque": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3076ac14c3a3",
+  "ref": "E9EVPDiW4uM"
+ },
+ "bale/pirouette-en-attitude": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "88fd4cfc1614",
+  "ref": "m3-XX8yY_Vo"
+ },
+ "bale/pirouette-en-dedans": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2ab4bf51aa93",
+  "ref": "MagAbyJWfuQ"
+ },
+ "bale/pirouette-en-dehors": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "c25ac522c320",
+  "ref": "NZHVNWvmQdI"
+ },
+ "bale/port-de-bras": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "6d60cfab1017",
+  "ref": null
+ },
+ "bale/pose": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "bfd3cc77771c",
+  "ref": null
+ },
+ "bale/primeira-posicao": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "096f0720b304",
+  "ref": "1fSa3ESmA1s"
+ },
+ "bale/primeira-posicao-bracos": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f81f432e435e",
+  "ref": "S5HwZJQ8NuA"
+ },
+ "bale/promenade": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "76d08afde26a",
+  "ref": "AqdW861pT6Y"
+ },
+ "bale/quarta-posicao": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "fc0961ed2100",
+  "ref": "1fSa3ESmA1s"
+ },
+ "bale/quarta-posicao-bracos": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "b79aacab85cb",
+  "ref": "S5HwZJQ8NuA"
+ },
+ "bale/quinta-posicao": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "abd4e9aa8465",
+  "ref": "1fSa3ESmA1s"
+ },
+ "bale/quinta-posicao-bracos": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f1198258e315",
+  "ref": "S5HwZJQ8NuA"
+ },
+ "bale/releve": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "d66679c7f78c",
+  "ref": "dim7AaoQrC8"
+ },
+ "bale/releve-pointes": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "55585ffebc2e",
+  "ref": "qm99n9Gfk8Y"
+ },
+ "bale/renverse": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "08bd56df72e3",
+  "ref": "AvBg5nCw-6E"
+ },
+ "bale/retire": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "ebd4e7e6de47",
+  "ref": "nvUnHeG_mc0"
+ },
+ "bale/reverence": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "24869326d8b2",
+  "ref": "o1eV2Mgc_BI"
+ },
+ "bale/revoltade": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "75de72cca77b",
+  "ref": null
+ },
+ "bale/rond-de-jambe-a-terre": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "a23c04c222df",
+  "ref": null
+ },
+ "bale/rond-de-jambe-en-l-air": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "25d44914b562",
+  "ref": "v_s81EA_7I8"
+ },
+ "bale/royale": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "604f6bb8fa3f",
+  "ref": null
+ },
+ "bale/saut-de-basque": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "55f031a7802a",
+  "ref": null
+ },
+ "bale/saut-de-chat": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "38f09a304bdb",
+  "ref": null
+ },
+ "bale/saute": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "a50e8ccc7704",
+  "ref": "A0dAF_zDS8I"
+ },
+ "bale/segunda-posicao": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "29ee67fef22d",
+  "ref": "1fSa3ESmA1s"
+ },
+ "bale/segunda-posicao-bracos": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "42f33e87e7c4",
+  "ref": "S5HwZJQ8NuA"
+ },
+ "bale/sexta-posicao": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "8d0ded94aa63",
+  "ref": null
+ },
+ "bale/sissonne-fermee": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "95ec2e240080",
+  "ref": "fsRvjXbhJdE"
+ },
+ "bale/sissonne-ouverte": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "e85f832a34a1",
+  "ref": "C4IFBxVSSJg"
+ },
+ "bale/sissonne-simple": {
+  "isentar": {
+   "retiré": "retiré aparece como uma das poses possíveis; a demonstração usa cou-de-pied, também citado"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "156451a2e241",
+  "ref": "xEdSQkwQ_bE"
+ },
+ "bale/sissonne-tombee": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "e70b13cb585c",
+  "ref": "ALvPZ-6EGp4"
+ },
+ "bale/soubresaut": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2eb0dabe98c2",
+  "ref": "X5AveUPMC58"
+ },
+ "bale/sous-sus": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "c02fe98c4d65",
+  "ref": "SnU50WhCXPA"
+ },
+ "bale/soutenu-en-tournant": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "df807d00cdeb",
+  "ref": "uAX02daNrq4"
+ },
+ "bale/sur-le-cou-de-pied": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "dd25a4347a41",
+  "ref": "p8RwUsUBZsE"
+ },
+ "bale/temps-de-cuisse": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "91aa681e1c48",
+  "ref": null
+ },
+ "bale/temps-leve": {
+  "isentar": {
+   "retiré": "retiré aparece como uma das poses possíveis; a demonstração usa cou-de-pied, também citado"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "871c793f01f3",
+  "ref": null
+ },
+ "bale/temps-leve-arabesque": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "fe8864f57453",
+  "ref": null
+ },
+ "bale/temps-lie": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "409df517e71d",
+  "ref": "-0jaS5RBmoI"
+ },
+ "bale/terceira-posicao": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "8881ecc4ce5b",
+  "ref": "1fSa3ESmA1s"
+ },
+ "bale/terceira-posicao-bracos": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3787d6ac0b39",
+  "ref": "S5HwZJQ8NuA"
+ },
+ "bale/tombe": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "a77617cda5c8",
+  "ref": null
+ },
+ "bale/tour-en-l-air": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "33cc6a4d9a52",
+  "ref": "PQ1F30T2QuE"
+ },
+ "contemporaneo/arch": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "0ed308385745",
+  "ref": null
+ },
+ "contemporaneo/body-wave": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "1e4695b8e190",
+  "ref": null
+ },
+ "contemporaneo/bounces": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "cbc2e19a658b",
+  "ref": null
+ },
+ "contemporaneo/breathings": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "6f7eeb54303f",
+  "ref": null
+ },
+ "contemporaneo/cartwheel-contemp": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2441d5d7bd49",
+  "ref": null
+ },
+ "contemporaneo/coccyx-balance": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "7a831db793ba",
+  "ref": "fJuZkvMHJfY"
+ },
+ "contemporaneo/coffee-grinder": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "164c77c1cb71",
+  "ref": "4HJ5DX_HaSM"
+ },
+ "contemporaneo/collapse": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "58decc0acc4a",
+  "ref": null
+ },
+ "contemporaneo/contraction": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "205001dde87f",
+  "ref": null
+ },
+ "contemporaneo/curve": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "60268c434bcc",
+  "ref": null
+ },
+ "contemporaneo/deep-lunge": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "ac8048c34792",
+  "ref": null
+ },
+ "contemporaneo/drop-swing": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "af8ac7187af4",
+  "ref": "nxD-ls7_0g0"
+ },
+ "contemporaneo/fall-recovery": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "0303ef1e3a81",
+  "ref": null
+ },
+ "contemporaneo/flat-back": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "8e9ed3d2db66",
+  "ref": "--b3AfBeRzM"
+ },
+ "contemporaneo/floor-roll": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "6c1827a1db1b",
+  "ref": "RVEtdPvbQe8"
+ },
+ "contemporaneo/floor-slide": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "6e2302719c75",
+  "ref": "oAJGY_Kk8lU"
+ },
+ "contemporaneo/fortification": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "6f4fe6a69cd0",
+  "ref": "JXFdJqkTVGI"
+ },
+ "contemporaneo/forward-fall": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "0e8ef6e2059d",
+  "ref": null
+ },
+ "contemporaneo/graham-fall": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "7bcc374f209a",
+  "ref": null
+ },
+ "contemporaneo/graham-fourth": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "0c9cf1c68e58",
+  "ref": null
+ },
+ "contemporaneo/head-tail": {
+  "isentar": {
+   "chão": "'deitada/baixo/base/quatro apoios' descreve forma ou opção; o passo é feito em pé"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2c4523cf655e",
+  "ref": null
+ },
+ "contemporaneo/hinge-contemp": {
+  "isentar": {
+   "relevé": "demonstração feita na versão de joelhos, também prevista na descrição",
+   "plié": "demonstração feita na versão de joelhos, também prevista na descrição"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "57267117e105",
+  "ref": null
+ },
+ "contemporaneo/inversao": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "a2c17cba80b5",
+  "ref": null
+ },
+ "contemporaneo/knee-drop": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "60074c28780f",
+  "ref": null
+ },
+ "contemporaneo/lateral-t": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "45b3ea19ca65",
+  "ref": "t-Th8shR0bg",
+  "isentar": {
+   "chão": "'letra T deitada' descreve a forma do corpo; o passo é feito em pé"
+  }
+ },
+ "contemporaneo/off-balance": {
+  "isentar": {
+   "giro": "o giro é opcional na definição; a demonstração mostra o desequilíbrio controlado"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "29e24b9da7bc",
+  "ref": "2lgtUJlI_RE"
+ },
+ "contemporaneo/parallel-turn-contemp": {
+  "isentar": {
+   "inclinação": "tronco inclinado é variação citada; a demonstração mostra a versão básica com tronco vertical"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "d88569f5b7a9",
+  "ref": null
+ },
+ "contemporaneo/pendulum": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "9be07d607f8a",
+  "ref": null
+ },
+ "contemporaneo/peso-contato": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "efb251b821d2",
+  "ref": null
+ },
+ "contemporaneo/pleadings": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "90873de0eb22",
+  "ref": null
+ },
+ "contemporaneo/prances": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "5d7b75b22108",
+  "ref": null
+ },
+ "contemporaneo/rebound": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "aba33ff525fd",
+  "ref": null
+ },
+ "contemporaneo/release": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "b8f71c43b5b3",
+  "ref": "B6khbMaghyY"
+ },
+ "contemporaneo/roll-down": {
+  "isentar": {
+   "chão": "'deitada/baixo/base/quatro apoios' descreve forma ou opção; o passo é feito em pé"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "05198a4f846d",
+  "ref": "oYW5fqp1F7M"
+ },
+ "contemporaneo/roll-up": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "9cbb18bd2daa",
+  "ref": null
+ },
+ "contemporaneo/sautes-paralelos": {
+  "isentar": {
+   "chão": "'deitada/baixo/base/quatro apoios' descreve forma ou opção; o passo é feito em pé"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "17c6bb8f232f",
+  "ref": null
+ },
+ "contemporaneo/shoulder-roll": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "64440f5cf537",
+  "ref": "Cu0wW062AIk"
+ },
+ "contemporaneo/shoulder-stand": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3950b680853e",
+  "ref": "VA3GeoNypeY"
+ },
+ "contemporaneo/side-fall": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2ca80992cfe1",
+  "ref": null
+ },
+ "contemporaneo/spiral-fall": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "a4b80fc74a5c",
+  "ref": null
+ },
+ "contemporaneo/spiral-graham": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "1d12cdb8e806",
+  "ref": "E8p9Fpyv4ng"
+ },
+ "contemporaneo/spiral-turn": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "05bf18ef8272",
+  "ref": null
+ },
+ "contemporaneo/successional": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "346f4e1d9c6e",
+  "ref": null
+ },
+ "contemporaneo/suspension": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "699b892118c3",
+  "ref": null
+ },
+ "contemporaneo/swing": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "49c8e13bd78b",
+  "ref": null
+ },
+ "contemporaneo/tilt": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "e52d3b0de4e4",
+  "ref": "JJDwKpZ1HwQ"
+ },
+ "contemporaneo/tilt-jump": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "38df7ef55f85",
+  "ref": "29Mg9hlPx9U"
+ },
+ "contemporaneo/triplet-contemp": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "1df790da2eb1",
+  "ref": "FZ69sSZqMjg"
+ },
+ "contemporaneo/twist": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "28d5faca8566",
+  "ref": null
+ },
+ "contemporaneo/weight-shift": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2d935e47d12b",
+  "ref": null
+ },
+ "contemporaneo/x-roll": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "060381620fc0",
+  "ref": null
+ },
+ "jazz/a-la-seconde-turn-jazz": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "8302ca37ab55",
+  "ref": "yrourPUL6Bc"
+ },
+ "jazz/attitude-turn-jazz": {
+  "isentar": {
+   "inclinação": "tronco inclinado é variação citada; a demonstração mostra a versão básica com tronco vertical"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f217225c2276",
+  "ref": "Bqs7zrVoR-I"
+ },
+ "jazz/axel-turn": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "58e1f07dbe29",
+  "ref": "A0FXlfD6BHU"
+ },
+ "jazz/ball-change": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "acfc07b44a4c",
+  "ref": "kklPHWBatoQ"
+ },
+ "jazz/barrel-turn": {
+  "isentar": {
+   "salto": "a versão com salto é opcional; a demonstração faz o barrel turn com passos"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "ad71a0f33a2c",
+  "ref": "yg_B90GFE8w"
+ },
+ "jazz/body-roll": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "4453754f9bd3",
+  "ref": null
+ },
+ "jazz/c-jump": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "cd5cfc2419c7",
+  "ref": "TMUoAYz0lYU"
+ },
+ "jazz/cakewalk": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "17f066374914",
+  "ref": null
+ },
+ "jazz/calypso": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "d94bb55ff336",
+  "ref": null
+ },
+ "jazz/catch-step": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "79510ab6b4e1",
+  "ref": "JPZylPfiEzo"
+ },
+ "jazz/charleston": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "85ee25c7cbc2",
+  "ref": "W_g8rZHJEEY"
+ },
+ "jazz/chest-pop": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "221f253ed74d",
+  "ref": null
+ },
+ "jazz/contracao-jazz": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "c3a9cdf1b737",
+  "ref": "hIlEb4gkIs4"
+ },
+ "jazz/coupe-turn": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "ca48a468883b",
+  "ref": "EJunxtnGtB8"
+ },
+ "jazz/fall-off-the-log": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2594f426ea7b",
+  "ref": "BEeIGksjKVA"
+ },
+ "jazz/fan-kick": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "c25e51082ee5",
+  "ref": "uv4rtUf1CRA"
+ },
+ "jazz/flick-kick": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f2ea6545f932",
+  "ref": "KIsZFN0FoWA"
+ },
+ "jazz/fosse-walk": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "708636b93e12",
+  "ref": null
+ },
+ "jazz/fouette-jazz": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "dba4a84e765b",
+  "ref": null
+ },
+ "jazz/grapevine": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "518d03376fbb",
+  "ref": "eladyb2pLt4"
+ },
+ "jazz/hinge": {
+  "isentar": {
+   "plié": "versão em pé sobre as meias-pontas; o joelho dobra com o calcanhar alto (não é plié com pé no chão)"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f848d027e3ff",
+  "ref": null
+ },
+ "jazz/hip-roll": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "0bb6afdbbac8",
+  "ref": null
+ },
+ "jazz/hitch-kick": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "5bea33f76fe8",
+  "ref": "YvmV51CUKkI"
+ },
+ "jazz/illusion-turn": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "4334f0abef3e",
+  "ref": "DXVKquE9Ka0"
+ },
+ "jazz/isolamento-cabeca": {
+  "isentar": {
+   "giro": "meias voltas da cabeça (isolamento), o corpo não deve girar"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3a0aee2fb023",
+  "ref": null
+ },
+ "jazz/isolamento-costelas": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "c8871deb8b3d",
+  "ref": "hhRE7UH5dsQ"
+ },
+ "jazz/isolamento-ombros": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "6bc759adda68",
+  "ref": "KX2uw7TAFcM"
+ },
+ "jazz/isolamento-quadril": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "2ea242d9b010",
+  "ref": "siuJoSkbvjA"
+ },
+ "jazz/jazz-bracos": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "efb13b6bf71c",
+  "ref": null
+ },
+ "jazz/jazz-chaine": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "452312ffcbb4",
+  "ref": null
+ },
+ "jazz/jazz-chasse": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3025eb4eeccb",
+  "ref": "HjOd-2g508k"
+ },
+ "jazz/jazz-fall": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "8b400c755f07",
+  "ref": null
+ },
+ "jazz/jazz-hands": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "840b368cc00e",
+  "ref": "wwCUE9BAU6M"
+ },
+ "jazz/jazz-kick": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "0ccdbd30ca9f",
+  "ref": null
+ },
+ "jazz/jazz-leap": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "12055724836d",
+  "ref": null
+ },
+ "jazz/jazz-lunge": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "1425769688c0",
+  "ref": null
+ },
+ "jazz/jazz-paralela": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3aeabaaa3592",
+  "ref": null
+ },
+ "jazz/jazz-pas-de-bourree": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "4f5a81530dc5",
+  "ref": "qwu5yb00KwU"
+ },
+ "jazz/jazz-pirouette": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "bf9e067afdd2",
+  "ref": "Ea3-JaGP5yI"
+ },
+ "jazz/jazz-plie": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "629842c06508",
+  "ref": null
+ },
+ "jazz/jazz-run": {
+  "isentar": {
+   "salto": "a descrição cita o salto seguinte como finalização; o passo em si corre no chão"
+  },
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "07e87bd2a8d7",
+  "ref": "SANAkskNeM8"
+ },
+ "jazz/jazz-split": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "df5e93421859",
+  "ref": null
+ },
+ "jazz/jazz-square": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "3736a0a8a9d7",
+  "ref": "-KXxInW3RbU"
+ },
+ "jazz/jazz-walk": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "b1d00f9ac16a",
+  "ref": "yONQJFdvE8Q"
+ },
+ "jazz/kick-ball-change": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "6a1385f27ed5",
+  "ref": "67gL3e4ngXE"
+ },
+ "jazz/knee-slide": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "c697e38174ed",
+  "ref": null
+ },
+ "jazz/layout": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "7737fec295fc",
+  "ref": null
+ },
+ "jazz/paddle-turn": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "fe0408e741ff",
+  "ref": null
+ },
+ "jazz/pencil-turn": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "ed1ef26c8ca1",
+  "ref": "Jn0558PHSvw"
+ },
+ "jazz/pivot-turn": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "e49612f2f773",
+  "ref": "5CxMKEx6bZo"
+ },
+ "jazz/shimmy": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "336df5d467ff",
+  "ref": "-iMwrNuXikA"
+ },
+ "jazz/shorty-george": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "03bda3d15fbd",
+  "ref": "fAcBBxrpx-4"
+ },
+ "jazz/sissonne-jazz": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "af607d1023ca",
+  "ref": "mPssqAm6pvI"
+ },
+ "jazz/stag-leap": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "caf1dda508f3",
+  "ref": null
+ },
+ "jazz/step-ball-change": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "0b09caf84977",
+  "ref": "erFqCWxtwTo"
+ },
+ "jazz/suzie-q": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "f0863b77c850",
+  "ref": "0rUlUYuEGSU"
+ },
+ "jazz/switch-leap": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "50eee67246ee",
+  "ref": "M5SOoBMZzwM"
+ },
+ "jazz/toe-touch": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "aca38b41070f",
+  "ref": "imo6VcYhybk"
+ },
+ "jazz/tour-jete-jazz": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "94709f43ef37",
+  "ref": "U0AWFx1ycV0"
+ },
+ "jazz/triplet-jazz": {
+  "v": "ok",
+  "data": "2026-12-07",
+  "por": "revisão visual (quadros de referência + fases)",
+  "hash": "d7d5bb5a0c7f",
+  "ref": null
+ }
+}

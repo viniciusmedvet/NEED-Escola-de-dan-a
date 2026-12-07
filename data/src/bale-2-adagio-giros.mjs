@@ -117,7 +117,7 @@ export default [
 
   P('pirouette-en-arabesque', 'Pirouette en arabesque', 'pirueta em arabesque', 'piruét ã arabésk', 'A', 'Giros',
     'Giro sobre uma perna com a outra estendida em arabesque, sem perder a linha.',
-    ['Preparação: quarta posição.', 'Execução: suba à meia-ponta já em arabesque e gire en dedans (geralmente).', 'Finalização: termine em arabesque ou em fondu.'],
+    ['Preparação: quarta posição em demi-plié, braços abertos preparando o impulso.', 'Execução: suba à meia-ponta já em arabesque e gire en dedans (geralmente).', 'Finalização: termine em arabesque ou em fondu.'],
     ['Costas fortes e linha horizontal.'],
     ['Dobrar a perna de trás.'],
     { sin: ['arabesque turn'], f: ['grant'] }),
@@ -159,7 +159,7 @@ export default [
 
   P('detourne', 'Détourné / demi-détourné', 'desviado', 'dêturnê', 'I', 'Giros',
     'Giro na meia-ponta sobre as duas pernas em direção ao pé de trás, terminando com o outro pé à frente (meia-volta no demi-détourné, volta inteira no détourné).',
-    ['Preparação: quinta posição.', 'Execução: suba à meia-ponta e gire para o lado do pé de trás.', 'Finalização: desça em quinta com o pé que estava atrás agora à frente.'],
+    ['Preparação: quinta posição, pernas esticadas, braços em bras bas ou segunda.', 'Execução: suba à meia-ponta e gire para o lado do pé de trás.', 'Finalização: desça em quinta com o pé que estava atrás agora à frente.'],
     [], ['Pernas separadas durante o giro.'],
     { sin: ['detourne', 'demi-detourne'], dif: 'Semelhante ao soutenu en tournant, que começa com a abertura da perna.', f: ['wiki', 'grant'] }),
 

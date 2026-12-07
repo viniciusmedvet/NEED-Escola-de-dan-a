@@ -43,7 +43,7 @@ export default [
 
   P('graham-fourth', 'Quarta posição sentada (Graham)', 'sitting fourth', '', 'M', 'Técnica Graham',
     'Posição sentada típica de Graham: uma perna dobrada à frente e a outra dobrada para trás, base para espirais e contrações.',
-    ['Preparação: sente-se de lado.', 'Execução: dobre a perna da frente com o joelho apontando para a frente e a de trás com o pé para trás.', 'Finalização: coluna alta, quadril o mais nivelado possível.'],
+    ['Preparação: sente-se no chão de lado, pernas dobradas na quarta da técnica Graham.', 'Execução: dobre a perna da frente com o joelho apontando para a frente e a de trás com o pé para trás.', 'Finalização: coluna alta, quadril o mais nivelado possível.'],
     [], [],
     { sin: ['sitting fourth', 'graham fourth', 'quarta sentada'], f: G }),
 
@@ -62,7 +62,7 @@ export default [
 
   P('prances', 'Prances (Graham)', 'saltitos', 'prénsis', 'I', 'Técnica Graham',
     'Exercício de travessia em que os pés trocam rapidamente pela meia-ponta, com os joelhos subindo alternadamente, como um cavalo empinando.',
-    ['Preparação: em pé, paralelo.', 'Execução: troque os pés rapidamente passando pela meia-ponta e esticando a ponta no ar.', 'Finalização: desloque-se pela sala mantendo o ritmo.'],
+    ['Preparação: em pé, pés paralelos, joelhos soltos.', 'Execução: troque os pés rapidamente passando pela meia-ponta e esticando a ponta no ar.', 'Finalização: desloque-se pela sala mantendo o ritmo.'],
     [], [],
     { sin: ['prances'], f: G }),
 
@@ -101,7 +101,7 @@ export default [
 
   P('successional', 'Movimento sucessivo (successional)', 'sucessão', '', 'M', 'Técnica Limón',
     'Movimento que percorre o corpo parte por parte, como uma onda (por exemplo, da cabeça aos pés ou do centro às mãos).',
-    ['Preparação: corpo relaxado.', 'Execução: inicie o movimento em uma parte e deixe-o passar para a seguinte, em sequência.', 'Finalização: termine na extremidade (mãos ou pés).'],
+    ['Preparação: em pé, corpo relaxado e coluna alongada.', 'Execução: inicie o movimento em uma parte e deixe-o passar para a seguinte, em sequência.', 'Finalização: termine na extremidade (mãos ou pés).'],
     [], ['Mover tudo de uma vez.'],
     { sin: ['successional movement', 'sucessivo', 'wave', 'onda'], f: L }),
 
@@ -115,7 +115,7 @@ export default [
 
   P('arch', 'Arch (Cunningham)', 'arco', '', 'M', 'Técnica Cunningham',
     'Extensão da parte superior da coluna para cima e para trás, com o peito projetado, mantendo o abdômen ativo.',
-    ['Preparação: em pé, upright.', 'Execução: estenda a parte de cima das costas para cima e levemente para trás.', 'Finalização: volte à vertical.'],
+    ['Preparação: em pé, coluna vertical (upright), pés paralelos.', 'Execução: estenda a parte de cima das costas para cima e levemente para trás.', 'Finalização: volte à vertical vértebra por vértebra.'],
     [], ['Arquear a lombar.'],
     { sin: ['arch', 'arco'], f: C }),
 
@@ -128,7 +128,7 @@ export default [
 
   P('twist', 'Twist (Cunningham)', 'torção', '', 'I', 'Técnica Cunningham',
     'Rotação da coluna ao redor do eixo vertical, com o quadril de frente.',
-    ['Preparação: em pé, upright.', 'Execução: gire o tronco para um lado, mantendo o quadril fixo.', 'Finalização: volte ao centro.'],
+    ['Preparação: em pé, coluna vertical (upright), quadril de frente.', 'Execução: gire o tronco para um lado, mantendo o quadril fixo.', 'Finalização: desfaça a torção e volte o tronco ao centro.'],
     [], [],
     { sin: ['twist', 'torção'], dif: 'Semelhante à espiral de Graham, mas com a coluna reta.', f: C }),
 
@@ -162,13 +162,13 @@ export default [
 
   P('fortification', 'Fortification (Horton)', 'fortificação', '', 'A', 'Técnica Horton',
     'Série de exercícios de Lester Horton que combina flat backs, laterais e equilíbrios para fortalecer o corpo.',
-    ['Preparação: em pé, paralelo.', 'Execução: alterne flat back, lateral e deep lunge, com braços definidos.', 'Finalização: termine na vertical.'],
+    ['Preparação: em pé, pés paralelos, braços para cima.', 'Execução: alterne flat back, lateral e deep lunge, com braços definidos.', 'Finalização: termine na vertical.'],
     [], [],
     { sin: ['fortification', 'fortificação'], f: H }),
 
   P('deep-lunge', 'Deep lunge', 'afundo profundo', '', 'I', 'Técnica Horton',
     'Afundo amplo com a perna da frente bem dobrada e a de trás esticada, tronco ereto ou inclinado, alongando o quadril.',
-    ['Preparação: em pé.', 'Execução: dê um passo largo e dobre profundamente o joelho da frente.', 'Finalização: tronco ereto e calcanhar de trás no chão (ou elevado).'],
+    ['Preparação: em pé, pés paralelos, tronco vertical.', 'Execução: dê um passo largo e dobre profundamente o joelho da frente.', 'Finalização: tronco ereto e calcanhar de trás no chão (ou elevado).'],
     [], [],
     { sin: ['deep lunge', 'afundo'], f: H }),
 
@@ -194,7 +194,7 @@ export default [
 
   P('collapse', 'Collapse (colapso)', 'colapso', '', 'M', 'Coluna e qualidades',
     'O corpo "desmonta" de repente, perdendo a sustentação muscular de forma controlada (joelhos e tronco cedem juntos), e depois se reorganiza.',
-    ['Preparação: em pé.', 'Execução: solte a tensão de uma vez, deixando joelhos e tronco cederem em direção ao chão.', 'Finalização: recupere-se e volte a subir.'],
+    ['Preparação: em pé, corpo sustentado e alongado.', 'Execução: solte a tensão de uma vez, deixando joelhos e tronco cederem em direção ao chão.', 'Finalização: recupere-se e volte a subir.'],
     ['Soltura, mas com segurança nos joelhos.'],
     [],
     { sin: ['collapse', 'colapso', 'melt'], f: B }),
@@ -208,32 +208,32 @@ export default [
 
   P('off-balance', 'Off-balance (fora do eixo)', 'fora do eixo', '', 'A', 'Coluna e qualidades',
     'Movimento ou giro que acontece com o corpo propositalmente fora do eixo vertical, explorando o desequilíbrio.',
-    ['Preparação: em pé.', 'Execução: incline o eixo do corpo e permita que o movimento continue fora do equilíbrio.', 'Finalização: recupere o eixo com segurança.'],
+    ['Preparação: em pé, eixo vertical, peso nos dois pés.', 'Execução: incline o eixo do corpo e permita que o movimento continue fora do equilíbrio.', 'Finalização: recupere o eixo com segurança.'],
     [], [],
     { sin: ['off balance', 'off-axis', 'fora do eixo'], f: B }),
 
   // ---------------- GIROS E SALTOS CONTEMPORÂNEOS ----------------
   P('parallel-turn-contemp', 'Giro paralelo (contemporâneo)', 'parallel turn', '', 'M', 'Giros e saltos',
     'Pirueta com as pernas em paralelo e passé paralelo, comum no contemporâneo, muitas vezes com variações de tronco (espiral, tilt).',
-    ['Preparação: quarta posição paralela em plié.', 'Execução: suba à meia-ponta com passé paralelo e gire.', 'Finalização: desça em plié.'],
+    ['Preparação: quarta posição paralela em plié.', 'Execução: suba à meia-ponta com passé paralelo e gire.', 'Finalização: desça em plié paralelo, com controle.'],
     [], [],
     { sin: ['parallel turn', 'giro paralelo'], f: B }),
 
   P('spiral-turn', 'Spiral turn', 'giro em espiral', '', 'A', 'Giros e saltos',
     'Giro em que o tronco espiralado conduz o movimento, frequentemente descendo em direção ao chão.',
-    ['Preparação: plié.', 'Execução: inicie a espiral no tronco e deixe-a levar o corpo ao giro.', 'Finalização: termine em plié ou descendo ao chão.'],
+    ['Preparação: plié paralelo, tronco pronto para torcer.', 'Execução: inicie a espiral no tronco e deixe-a levar o corpo ao giro.', 'Finalização: termine em plié ou descendo ao chão.'],
     [], [],
     { sin: ['spiral turn', 'giro espiral'], f: B }),
 
   P('tilt-jump', 'Tilt jump (salto inclinado)', 'salto tilt', '', 'A', 'Giros e saltos',
     'Salto em que o tronco inclina para o lado e uma perna sobe lateralmente, formando uma linha diagonal no ar.',
-    ['Preparação: passo em plié.', 'Execução: salte inclinando o tronco e subindo a perna lateralmente.', 'Finalização: aterrisse na perna de impulso.'],
+    ['Preparação: dê um passo em plié para pegar impulso.', 'Execução: salte inclinando o tronco e subindo a perna lateralmente.', 'Finalização: aterrisse na perna de impulso.'],
     [], [],
     { sin: ['tilt jump', 'tilt leap'], f: B }),
 
   P('sautes-paralelos', 'Saltos em paralelo', 'jumps in parallel', '', 'I', 'Giros e saltos',
     'Saltos verticais com os pés paralelos, aterrissando em plié com rolamento do pé, base do treino de saltos no contemporâneo.',
-    ['Preparação: plié paralelo.', 'Execução: salte esticando pernas e pés.', 'Finalização: aterrisse rolando pela ponta, meio do pé e calcanhar, em plié.'],
+    ['Preparação: pés paralelos em plié, calcanhares no chão.', 'Execução: salte esticando pernas e pés.', 'Finalização: aterrisse rolando pela ponta, meio do pé e calcanhar, em plié.'],
     [], [],
     { sin: ['parallel jump', 'saltos paralelos'], f: B }),
 
@@ -253,26 +253,26 @@ export default [
 
   P('spiral-fall', 'Spiral fall (queda em espiral)', 'queda em espiral', '', 'M', 'Trabalho de chão',
     'Queda para o chão em que o corpo espirala, distribuindo o peso pela lateral da perna, quadril e costas.',
-    ['Preparação: em pé.', 'Execução: espirale o tronco e desça dobrando os joelhos, apoiando a lateral da perna e o quadril.', 'Finalização: termine deitado e pronto para subir.'],
+    ['Preparação: em pé, pés paralelos, braços soltos.', 'Execução: espirale o tronco e desça dobrando os joelhos, apoiando a lateral da perna e o quadril.', 'Finalização: termine deitado e pronto para subir.'],
     [], [],
     { sin: ['spiral fall', 'queda em espiral'], f: B }),
 
   P('side-fall', 'Queda lateral', 'side fall', '', 'M', 'Trabalho de chão',
     'Queda para o lado em que a perna desliza e o corpo desce em sequência (coxa, quadril, costela, braço).',
-    ['Preparação: em pé.', 'Execução: deslize a perna para o lado e desça o corpo lateralmente em sequência.', 'Finalização: termine deitado de lado.'],
+    ['Preparação: em pé, pés paralelos, peso numa perna.', 'Execução: deslize a perna para o lado e desça o corpo lateralmente em sequência.', 'Finalização: termine deitado de lado.'],
     [], [],
     { sin: ['side fall', 'queda lateral'], f: B }),
 
   P('forward-fall', 'Queda para a frente', 'forward fall', '', 'A', 'Trabalho de chão',
     'Queda para a frente amortecida pelas mãos e braços, descendo em sequência até o chão (como uma flexão controlada).',
-    ['Preparação: em pé.', 'Execução: incline-se à frente, apoie as mãos e desça o corpo em sequência.', 'Finalização: termine deitado de bruços.'],
+    ['Preparação: em pé, pés paralelos, braços prontos para amortecer.', 'Execução: incline-se à frente, apoie as mãos e desça o corpo em sequência.', 'Finalização: termine deitado de bruços.'],
     ['Cotovelos levemente dobrados ao apoiar.'],
     ['Travar os cotovelos.'],
     { sin: ['forward fall', 'queda frente'], f: B }),
 
   P('knee-drop', 'Knee drop / descida de joelhos', '', '', 'M', 'Trabalho de chão',
     'Descida controlada até os joelhos, com o peso amortecido pelas coxas, sem impacto nos joelhos.',
-    ['Preparação: em pé.', 'Execução: dobre os joelhos e desça devagar até tocar o chão com a canela, depois os joelhos.', 'Finalização: fique ajoelhado.'],
+    ['Preparação: em pé, pés paralelos, abdômen ativo.', 'Execução: dobre os joelhos e desça devagar até tocar o chão com a canela, depois os joelhos.', 'Finalização: fique ajoelhado com o tronco ereto; para subir, faça o caminho inverso.'],
     [], ['Cair com impacto nas patelas.'],
     { sin: ['knee drop'], f: B }),
 
@@ -299,7 +299,7 @@ export default [
   // ---------------- ADIÇÕES DA AUDITORIA ----------------
   P('triplet-contemp', 'Triplet (contemporâneo)', 'tercina', '', 'I', 'Giros e saltos',
     'Deslocamento em três passos (baixo-alto-alto) em compasso ternário, base das travessias de dança moderna (Graham, Limón).',
-    ['Preparação: em pé, paralelo.', 'Execução: passo em plié (1), dois passos na meia-ponta (2, 3), avançando.', 'Finalização: repita alternando a perna, com ondulação contínua.'],
+    ['Preparação: em pé, pés paralelos, pronto para o primeiro passo em plié.', 'Execução: passo em plié (1), dois passos na meia-ponta (2, 3), avançando.', 'Finalização: repita alternando a perna, com ondulação contínua.'],
     ['Ondulação "baixo-alto-alto".'], [],
     { sin: ['triplet', 'triplets'], f: L }),
 

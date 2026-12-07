@@ -130,7 +130,7 @@ export default [
 
   P('brise-vole', 'Brisé volé', 'brisé voado', 'brizê volê', 'A', 'Pequenos saltos',
     'Série de brisés em que o dançarino aterrissa em uma perna só, alternando a perna batida para a frente e para trás, como se "voasse".',
-    ['Preparação: demi-plié.', 'Execução: salte batendo as pernas e aterrisse em uma perna, com a outra estendida à frente.', 'Finalização: repita batendo para trás.'],
+    ['Preparação: demi-plié em quinta, peso centrado, pronto para impulsionar.', 'Execução: salte batendo as pernas e aterrisse em uma perna, com a outra estendida à frente.', 'Finalização: repita batendo para trás.'],
     [], [],
     { sin: ['brise vole'], f: ['abt'] }),
 
@@ -196,7 +196,7 @@ export default [
 
   P('pas-de-bourree-couru', 'Pas de bourrée couru (bourrée)', 'bourrée corrido', 'pá dê burrê curü', 'M', 'Pontas',
     'Série de passinhos muito pequenos e rápidos na ponta ou meia-ponta, em quinta ou primeira posição, dando a impressão de que o bailarino desliza pelo palco.',
-    ['Preparação: suba em sous-sus.', 'Execução: dê passinhos rápidos com os pés quase colados, deslocando-se.', 'Finalização: termine em quinta ou em pose.'],
+    ['Preparação: suba em sous-sus, pés colados em quinta na meia-ponta ou ponta.', 'Execução: dê passinhos rápidos com os pés quase colados, deslocando-se.', 'Finalização: termine em quinta ou em pose.'],
     ['Joelhos levemente soltos, corpo estável.'],
     ['Passos grandes e visíveis.'],
     { sin: ['bourree', 'bourrée suivi', 'pas couru sur les pointes', 'couru'], f: F }),
@@ -210,7 +210,7 @@ export default [
 
   P('pas-de-valse', 'Pas de valse', 'passo de valsa', 'pá dê váls', 'I', 'Pequenos saltos',
     'Passo de valsa em 3/4 que viaja: um passo para a frente em plié seguido de dois passinhos na meia-ponta, com balanço do corpo e dos braços.',
-    ['Preparação: demi-plié.', 'Execução: dê um passo para a frente em plié (1), dois passos na meia-ponta (2 e 3).', 'Finalização: repita com a outra perna.'],
+    ['Preparação: demi-plié em quinta, braços em segunda preparando o balanço.', 'Execução: dê um passo para a frente em plié (1), dois passos na meia-ponta (2 e 3).', 'Finalização: repita com a outra perna.'],
     [], [],
     { sin: ['pas de valse', 'valsa', 'waltz step'], f: ['wiki'] }),
 
@@ -242,7 +242,7 @@ export default [
 
   P('temps-de-cuisse', 'Temps de cuisse', 'tempo de coxa', 'tã dê cüís', 'M', 'Pequenos saltos',
     'Combinação de um pequeno battement com sissonne: a perna de trabalho abre e fecha em quinta em demi-plié e imediatamente se faz uma sissonne fermée.',
-    ['Preparação: quinta posição.', 'Execução: abra a perna levemente e feche-a em quinta em demi-plié.', 'Finalização: faça uma sissonne fermée para o lado.'],
+    ['Preparação: quinta posição em demi-plié, tronco firme.', 'Execução: abra a perna levemente e feche-a em quinta em demi-plié.', 'Finalização: faça uma sissonne fermée para o lado.'],
     [], [],
     { sin: ['temps de cuisse'], f: ['grant'] }),
 
@@ -320,7 +320,7 @@ export default [
 
   P('pas-couru', 'Pas couru', 'passo corrido', 'pá curü', 'I', 'Grandes saltos',
     'Corrida curta e rápida, com passos pequenos, usada como preparação para grandes saltos.',
-    ['Preparação: em pose de saída.', 'Execução: corra com passos leves, pela ponta do pé, mantendo a postura.', 'Finalização: finalize no impulso do grande salto.'],
+    ['Preparação: em pose de saída, peso na perna de trás e braços abertos.', 'Execução: corra com passos leves, pela ponta do pé, mantendo a postura.', 'Finalização: finalize no impulso do grande salto.'],
     [], ['Correr pesado, com o calcanhar.'],
     { sin: ['pas couru', 'corrida', 'couru'], f: ['abt'] }),
 

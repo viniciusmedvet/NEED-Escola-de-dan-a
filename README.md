@@ -1,12 +1,13 @@
 # NEED – Passos de Dança
 
-App (PWA) da **Nadia Essada Escola de Dança** (Londrina/PR) para consulta de passos de **Balé Clássico, Jazz e Dança Contemporânea** pelo nome, com **demonstração animada do professor da modalidade** (gerada no aparelho, gratuita e offline), explicação didática por fases e, quando verificado, o vídeo real de referência.
+App (PWA) da **Nadia Essada Escola de Dança** (Londrina/PR) para consulta de passos de **Balé Clássico, Jazz e Dança Contemporânea** pelo nome, com **demonstração animada do professor da modalidade** (gerada no aparelho, gratuita e offline), explicação didática por fases e legenda sincronizada com o movimento. O app não mostra vídeos do YouTube: os vídeos servem só como **gabarito interno** para conferir as animações.
 
 ## Rodar
 ```bash
 cd need
 npm install
-npm run data      # monta public/data/*.json a partir de data/src + data/videos.json
+npm run data      # monta public/data/*.json a partir de data/src (fichas + animações)
+npm run auditar   # auditoria dos 234 passos (roda também dentro do build e no CI)
 npm run dev       # desenvolvimento
 npm run build     # produção (pasta dist/)
 ```
@@ -15,18 +16,37 @@ npm run build     # produção (pasta dist/)
 | O quê | Arquivo |
 |---|---|
 | Passos e fichas técnicas | `data/src/*.mjs` (helper `P(...)` em `_helper.mjs`) |
-| Vídeos de cada passo | `data/videos.json` — chave `modalidade/id` → `{ yt, ini, fim, canal, titulo, status }` |
-| Vídeo próprio da escola | `data/videos.json` → campo `escola` com a URL do MP4 (tem prioridade sobre o YouTube) |
+| Animações | `data/src/anim/*.mjs` |
+| Vídeos de referência (internos, não publicados) | `data/videos.json` + vereditos em `data/auditoria-visual.json` |
+| Carimbos da conferência das animações | `data/auditoria-animacoes.json` |
 | Cores e fontes | `src/styles/tokens.css` |
 | Professores | `public/professores/*.svg` |
 
-Vídeos com `status` diferente de `ok` aparecem como "Vídeo em breve" — nunca publicamos um vídeo não auditado.
 
 ## Animações dos passos
 - Cada passo tem uma animação em `data/src/anim/<modalidade>.mjs`: quadros-chave em contagens musicais, escritos com a mini-linguagem de `data/src/anim/_dsl.mjs`. O campo `f` marca a fase da ficha (0 preparação, 1 execução, 2 finalização).
 - O motor é `src/boneco.ts`: um esqueleto 3D desenhado em SVG, com figurino por modalidade.
 - Para revisar, rode `npm run dev` e abra `/revisao.html?mod=bale&ids=plie,assemble&n=8`. A página mostra os quadros de cada passo e só existe em desenvolvimento.
+- Para comparar com o gabarito: `/revisao.html?ref=1&so=todos&mod=jazz&ids=chasse,shimmy` mostra, lado a lado, os quadros da animação, os quadros públicos do vídeo de referência e o texto das fases.
 - `npm run data` junta as animações aos JSON publicados.
 
-## Auditoria
-Relatórios em `audit/` (cobertura do catálogo e checagem dos vídeos).
+## Auditoria permanente (`npm run auditar`)
+Roda a cada `npm run build` e a cada push/PR (`.github/workflows/need-auditoria.yml`). Qualquer ❌ barra o build. O relatório fica em `audit/passos.md`.
+
+Para cada passo, confere:
+1. **É real:** o nome consta dos glossários de referência, há fontes citadas (2 ou mais é o ideal) e não há nome repetido.
+2. **Está completo:** descrição, no mínimo 3 fases com explicação suficiente, pontos técnicos e erros comuns.
+3. **A animação bate com a descrição:** regras por palavra-chave do texto, medidas na pose a cada 0,05 contagem. Exemplos: "salte" exige sair do chão, "relevé" exige calcanhar alto, "plié" exige joelho dobrado, "retiré" exige pé na altura do joelho, "gire" exige rotação, além de chão, braços em quinta, mãos na cintura e segunda posição. Também exige que toda fase escrita apareça na animação.
+4. **Física plausível:** nada abaixo do chão, joelho dentro do limite humano, altura dos pés compatível e nenhum valor inválido.
+5. **Conferência humana carimbada:** guarda quem conferiu, quando e o *hash* da animação + fases. Se a animação ou o texto mudarem, o passo volta para "reconferir".
+
+Comandos:
+```bash
+npm run auditar -- --avisos                                     # lista também os avisos
+npm run auditar -- --aprovar jazz/chasse --por "Prof. Fulana"   # carimba após conferir
+npm run auditar -- --corrigir jazz/chasse --nota "braços errados"  # reprova (vira ❌)
+npm run auditar -- --isentar bale/en-dehors:giro --motivo "verbete de direção, não é giro"
+```
+Uma isenção só vale para a regra citada, exige motivo e fica registrada em `data/auditoria-animacoes.json`.
+
+Outros relatórios em `audit/`: cobertura do catálogo e vídeos de referência.

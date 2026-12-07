@@ -29,7 +29,7 @@ const QUARTA_G = $(perna('R', { d: 15, h: 92, r: 105, k: 125, b: 0, p: 30 }), pe
 const JOELHOS_UP = ambas({ d: 0, h: 125, r: 0, k: 125, b: 0, p: 20 });
 const AJOELHADO = ambas({ d: 0, h: 0, r: 0, k: 90, b: 0, p: 85 });
 const ESTICADAS = ambas({ d: 0, h: 0, r: 0, k: 0, b: 0, p: 30 });
-const CONTRACAO = { tf: 24, pt: 22, hf: 18 };
+const CONTRACAO = { tf: 40, pt: 14, hf: 24 };
 const LIBERA = { tf: 0, pt: 0, hf: 0 };
 function afundo(l, F, b, x = {}) {
   const Lf = comprimento(b), hF = Math.asin(Math.min(1, F / Lf));
@@ -49,9 +49,9 @@ export default {
     [0, $(ZERO, BORBOLETA, bracos({ d: 10, h: 70, r: 0, e: 35 }), CONTRACAO, { ap: 'P', f: 0 })], [1, {}],
     [3, $(LIBERA, { tf: 0, f: 1 })], [4, $(bracos({ d: 60, h: 80, r: 0, e: 10 }), { tf: -6, hf: -10, f: 2 })], [5.5, {}],
     [7, $(bracos({ d: 10, h: 70, r: 0, e: 35 }), CONTRACAO)]] }),
-  'spiral-graham': A({ bpm: 60, cam: 20, kf: [
+  'spiral-graham': A({ bpm: 60, cam: -40, kf: [
     [0, $(ZERO, QUARTA_G, bracos({ d: 60, h: 60, r: 0, e: 15 }), { ap: 'P', f: 0 })], [1, {}],
-    [3, $(bracos({ d: 40, h: 75, r: 0, e: 15 }, { d: 100, h: 75, r: 0, e: 15 }), { tt: 45, ht: 15, tf: -4, f: 1 })], [4.5, {}],
+    [3, $(bracos({ d: 40, h: 75, r: 0, e: 15 }, { d: 100, h: 75, r: 0, e: 15 }), { tt: 55, ht: 20, tf: -4, f: 1 })], [4.5, {}],
     [6, $(bracos({ d: 60, h: 60, r: 0, e: 15 }), { tt: 0, ht: 0, tf: 0, f: 2 })], [7, {}]] }),
   'bounces': A({ bpm: 80, cam: 75, kf: [
     [0, $(ZERO, BORBOLETA, bracos({ d: 30, h: 58, r: 0, e: 30 }), { ap: 'P', f: 0 })], [1, {}],
@@ -122,7 +122,7 @@ export default {
   'tilt': A({ bpm: 60, cam: 0, kf: [
     [0, $(I, J2, { ap: 'L', f: 0 })], [1, {}],
     [3, $(noAr('R', 90, 80, 0, { p: 60 }), perna('L', { d: 90, h: 32 }), { rol: 32, tl: 8, hl: 5, f: 1 })], [4.5, {}], [6, $(pp('R', 0, 0), pp('L', 0, 0), { rol: 0, tl: 0, hl: 0, f: 2 })], [7, {}]] }),
-  'twist': A({ bpm: 60, cam: 0, kf: [
+  'twist': A({ bpm: 60, cam: -40, kf: [
     [0, $(I, J2, { f: 0 })], [1, {}], [2.5, { tt: 50, ht: 15, f: 1 }], [3.5, {}], [5, { tt: 0, ht: 0, f: 2 }], [6.5, { tt: -50, ht: -15 }], [7.5, {}], [9, { tt: 0, ht: 0 }]] }),
   'flat-back': A({ bpm: 60, cam: 80, kf: [
     [0, $(I, CIMA, { f: 0 })], [1, {}], [3, $(pl(8), { pit: 90, f: 1 }, perna('L', { d: 0, h: 90, r: 0 }), perna('R', { d: 0, h: 90, r: 0 }))],
@@ -260,7 +260,8 @@ export default {
   'knee-drop': A({ bpm: 60, cam: 75, kf: [
     [0, $(I, J2, { ap: 'M', f: 0 })], [1, {}],
     [2.2, $(pl(100), relevePe(MEIA, 'L', 'R'), { tf: -8, f: 1 })], [3.4, $(ambas({ d: 0, h: 8, r: 0, k: 100, b: 0, p: 70 }), { tf: -12 })],
-    [4.4, $(AJOELHADO, { tf: 0, f: 2 })], [5.5, {}], [7, $(pl(90), relevePe(MEIA, 'L', 'R'))], [8.2, $(PAR, BX)]] }),
+    [4.4, $(AJOELHADO, { tf: 0, f: 2 })], [5.5, {}], [6.4, $(ambas({ d: 0, h: 8, r: 0, k: 100, b: 0, p: 70 }), { tf: -12 })],
+    [7.3, $(ambas({ d: 0, h: 0, r: 0, k: 0, b: 90, p: MEIA }), { tf: -6 })], [8.4, $(PAR, BX, { tf: 0 })]] }),
   'shoulder-stand': A({ bpm: 50, cam: 80, kf: [
     [0, $(ZERO, ESTICADAS, BX, { pit: -90, ap: 'P', f: 0 })], [1, {}],
     [2.5, $(ambas({ d: 0, h: 90, r: 0, k: 0, b: 0, p: 70 }), FR, { f: 1 })],
@@ -269,7 +270,8 @@ export default {
   'coffee-grinder': A({ bpm: 80, cam: 20, kf: [
     [0, $(ZERO, perna('L', { d: 0, h: 85, r: 0, k: 130, b: 0, p: 20 }), perna('R', { d: 0, h: 85, r: 0, k: 130, b: 0, p: 20 }), bracoN('R', { d: 90, h: 0, r: 0, e: 0 }), bracoN('L', 'jazz2'), { pit: 30, tl: 10, ap: 'P', f: 0 })], [1, {}],
     [1.6, $(noAr('L', 90, 80, 0, { p: 60 }), { f: 1 })],
-    ...[1, 2, 3, 4].map(i => [1.6 + i * 0.6, { yaw: -90 * i, e: 'l' }]),
+    // a perna estendida varre o chão em círculo; a outra perna e a mão saltam por cima dela
+    ...[1, 2, 3, 4].flatMap(i => [[1.3 + i * 0.6, { yaw: -90 * i + 45, air: i % 2 ? 0.07 : 0, e: 'l' }], [1.6 + i * 0.6, { yaw: -90 * i, air: 0, e: 'l' }]]),
     [4.6, $(perna('L', { d: 0, h: 85, r: 0, k: 130, b: 0, p: 20 }), { yaw: -360, f: 2 })], [5.6, {}]] }),
   'peso-contato': A({ bpm: 50, cam: 80, kf: [
     [0, $(I, SOLTO, { ap: 'M', f: 0 })], [1, {}],
