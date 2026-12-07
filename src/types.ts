@@ -1,3 +1,5 @@
+import type { Anim } from './boneco';
+
 export type ModalidadeId = 'bale' | 'jazz' | 'contemporaneo';
 
 export interface Fase { t: string; txt: string }
@@ -27,6 +29,7 @@ export interface Passo {
   fontes?: string[];    // chaves de Modalidade.fontes
   video?: VideoYT | null;
   video_escola?: string | null; // URL de vídeo próprio da escola (prioridade)
+  anim?: Anim;          // demonstração animada do professor (quadros-chave)
 }
 
 export interface Modalidade {

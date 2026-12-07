@@ -320,9 +320,10 @@ export function enquadrar(l: Linha, cam: Camera): { x: number; y: number; w: num
   if (l.anim.barra) { const q = proj(cam, [centro[0] + 0.5, 1, centro[2]]); x1 = Math.max(x1, q[0] + 0.2); x0 = Math.min(x0, q[0] - 0.2); }
   // tamanho mínimo, para a figura não "crescer" em passos parados
   const W = Math.max(x1 - x0, 1.9), H = Math.max(y1 - y0, 2.05);
-  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
-  const lado = Math.max(W, H * 1.0);
-  return { x: cx - lado / 2, y: cy - Math.max(H, lado) / 2, w: lado, h: Math.max(H, lado), centro };
+  const cx = (x0 + x1) / 2;
+  const lado = Math.max(W, H);
+  // o chão fica sempre na base do quadro (poses baixas não "flutuam" no meio)
+  return { x: cx - lado / 2, y: y1 - lado, w: lado, h: lado, centro };
 }
 
 /** player: anima no <svg>, avisa contagem e fase */
@@ -335,6 +336,9 @@ export class Boneco {
   private cam: Camera = { yaw: VISTAS.tres, el: 14 };
   private quadro!: ReturnType<typeof enquadrar>;
   tocando = false;
+  /** false: toca uma vez e para no fim (configuração "repetir") */
+  repetir = true;
+  aoTerminar?: () => void;
   private svg: SVGSVGElement;
   private fig: Figurino;
   private aviso?: (contagem: string, fase: number) => void;
@@ -352,14 +356,21 @@ export class Boneco {
   }
   setVel(v: number) { this.vel = v; }
   seek(t: number) { this.t = ((t % this.l.anim.dur) + this.l.anim.dur) % this.l.anim.dur; this.render(); }
+  get duracao() { return this.l.anim.dur; }
+  get tempo() { return this.t; }
   play() {
     if (this.tocando) return;
+    if (!this.repetir && this.t >= this.l.anim.dur - 0.01) this.t = 0;
     this.tocando = true;
     this.ult = performance.now();
     const loop = (agora: number) => {
       const dt = Math.min(0.1, (agora - this.ult) / 1000);
       this.ult = agora;
-      this.t = (this.t + dt * this.vel * (this.l.anim.bpm / 60)) % this.l.anim.dur;
+      const nt = this.t + dt * this.vel * (this.l.anim.bpm / 60);
+      if (nt >= this.l.anim.dur && !this.repetir) {
+        this.t = this.l.anim.dur - 1e-3; this.render(); this.pause(); this.aoTerminar?.(); return;
+      }
+      this.t = nt % this.l.anim.dur;
       this.render();
       if (this.tocando) this.raf = requestAnimationFrame(loop);
     };

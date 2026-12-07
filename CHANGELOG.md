@@ -2,6 +2,20 @@
 
 Cada versão tem uma tag git (`need-vX.Y.Z`). Para voltar a uma versão: `git checkout need-v0.1.0 -- need/`.
 
+## v0.3.0 — professores animados (gratuitos, sem Kling)
+- **Todos os 234 passos têm demonstração animada completa**: 123 de balé, 60 de jazz e 51 de contemporâneo. Um professor esquemático em 3D, desenhado em SVG no próprio aparelho, executa o passo inteiro, fase por fase, com o figurino da modalidade. Não há custo nem provedor pago, e funciona offline.
+- O movimento é descrito por quadros-chave em contagens musicais (`data/src/anim/*.mjs`), com uma pequena linguagem (`_dsl.mjs`): posições de pés e braços, en dehors e paralelo, plié, relevé, giros com spot, saltos, isolamentos (cabeça, ombros, costelas e quadril) e trabalho de chão.
+- O motor (`src/boneco.ts`) usa cinemática direta, mantém o pé de apoio plantado ao trocar o peso, apoia o corpo no chão e, nos saltos, eleva o quadril de forma realista.
+- **Tela do passo:**
+  - a animação é a demonstração principal;
+  - controles de tocar/pausar, velocidade (¼, ½, ¾ e 1x) e ângulo (frente, 3/4 e lado);
+  - contagem musical;
+  - a fase atual fica destacada no "Passo a passo".
+- O vídeo real do YouTube (só os verificados) ficou como opção em "Ver vídeo real".
+- **Leveza:** os dados completos das três modalidades (textos e animações dos 234 passos) somam cerca de 79 KB (gzip). A animação pausa quando sai da tela ou quando a aba fica oculta, e respeita "reduzir movimento".
+- **Revisão:** cada passo foi conferido quadro a quadro com a ficha técnica (`revisao.html`, que só roda em desenvolvimento).
+- **Removido:** o plano de produção Higgsfield/Kling (`audit/higgsfield`, `scripts/higgsfield-pack.mjs`), já que agora tudo é feito de forma gratuita.
+
 ## v0.2.0 — auditoria visual dos vídeos
 - **Só vídeos conferidos visualmente são publicados.** Cada vídeo do YouTube foi revisado pelos quadros automáticos (~25/50/75% do vídeo) e comparado com a ficha técnica do passo. Os vereditos ficam em `data/auditoria-visual.json` e o relatório em `audit/videos.md`.
   - ✅ 134 vídeos publicados: balé 80/123, jazz 37/60, contemporâneo 17/51.
@@ -9,7 +23,6 @@ Cada versão tem uma tag git (`need-vX.Y.Z`). Para voltar a uma versão: `git ch
   - Substituições: as posições de pés e de braços passaram a usar o glossário oficial do Royal Ballet, e o pirouette à la seconde também.
 - O player agora só toca vídeos com status `ok`.
 - `npm run validate`: confere se o vídeo foi revisado, se continua no ar e incorporável, e se não há vídeos repetidos.
-- `audit/higgsfield/README.md`: plano de produção dos professores animados (Kling), com custos, piloto e controle de qualidade. Está bloqueado por falta de créditos.
 - Removidas as ferramentas que não funcionavam neste ambiente (storyboard e assistir).
 
 ## v0.1.1 — logo oficial da escola

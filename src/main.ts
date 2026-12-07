@@ -3,7 +3,7 @@ import './styles/app.css';
 import Fuse from 'fuse.js';
 import type { Modalidade, ModalidadeId, Passo } from './types';
 import { config, salvar, aplicar, alternarFavorito, registrarRecente, limparDados } from './settings';
-import { htmlPlayer, ligarPlayer } from './player';
+import { htmlDemo, ligarDemo } from './demo';
 import { registerSW } from 'virtual:pwa-register';
 
 registerSW({ immediate: true });
@@ -133,6 +133,7 @@ async function telaModalidade(id: ModalidadeId): Promise<void> {
   render();
 }
 
+let pararDemo: () => void = () => {};
 async function telaPasso(mid: ModalidadeId, pid: string): Promise<void> {
   marcarTab(mid);
   const m = await carregar(mid);
@@ -154,7 +155,7 @@ async function telaPasso(mid: ModalidadeId, pid: string): Promise<void> {
       </div>
       <button class="icon-btn fav ${fav ? 'on' : ''}" id="fav" aria-pressed="${fav}" aria-label="Favoritar">★</button>
     </header>
-    ${htmlPlayer(p)}
+    ${htmlDemo(p, m.professor.nome)}
     <section class="bloco fala"><h2>${esc(m.professor.nome)} explica</h2><p>${esc(p.desc)}</p></section>
     ${p.fases?.length ? `<section class="bloco"><h2>Passo a passo</h2><ol class="fases">${p.fases.map(f => `<li><b>${esc(f.t)}</b><span>${esc(f.txt)}</span></li>`).join('')}</ol></section>` : ''}
     ${lista('Pontos técnicos', p.tecnica)}
@@ -164,7 +165,7 @@ async function telaPasso(mid: ModalidadeId, pid: string): Promise<void> {
     ${p.fontes?.length ? `<p class="fontes">Fontes: ${p.fontes.map(k => m.fontes[k] ? `<a href="${esc(m.fontes[k].url)}" target="_blank" rel="noopener">${esc(m.fontes[k].titulo)}</a>` : '').filter(Boolean).join(' · ')}</p>` : ''}
     <button class="btn-sec" id="compartilhar">Compartilhar passo</button>
   </article>`;
-  ligarPlayer(app);
+  pararDemo = ligarDemo(app, p, mid);
   app.querySelector('#fav')!.addEventListener('click', e => {
     const on = alternarFavorito(`${mid}/${pid}`);
     const b = e.currentTarget as HTMLElement; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on));
@@ -191,7 +192,7 @@ function telaConfig(): void {
   <form class="config" id="cfg">
     <label>Tema<select name="tema">${opt('claro', config.tema, 'Claro (cores da escola)')}${opt('escuro', config.tema, 'Escuro')}${opt('espetaculo', config.tema, 'Espetáculo (roxo NEED)')}${opt('sistema', config.tema, 'Igual ao celular')}</select></label>
     <label>Tamanho do texto<input type="range" name="fonte" min="14" max="22" step="1" value="${config.fonte}" /></label>
-    <label>Velocidade inicial do vídeo<select name="velocidade">${['0.5', '0.75', '1'].map(v => opt(v, String(config.velocidade), v + 'x')).join('')}</select></label>
+    <label>Velocidade inicial da demonstração e do vídeo<select name="velocidade">${['0.5', '0.75', '1'].map(v => opt(v, String(config.velocidade), v + 'x')).join('')}</select></label>
     <label class="linha"><input type="checkbox" name="repetir" ${config.repetir ? 'checked' : ''} /> Repetir o passo automaticamente</label>
     <label>Nome dos passos<select name="idioma">${opt('original', config.idioma, 'Original (francês / inglês)')}${opt('pt', config.idioma, 'Tradução em português primeiro')}</select></label>
     <label>Abrir o app em<select name="inicial">${opt('', config.inicial, 'Início')}${MODS.map(m => opt(m.id, config.inicial, m.nome)).join('')}</select></label>
@@ -234,6 +235,7 @@ async function rota(): Promise<void> {
   const h = location.hash.replace(/^#\/?/, '').split('/');
   if (primeira && !h[0] && config.inicial) { primeira = false; location.hash = `#/${config.inicial}`; return; }
   primeira = false;
+  pararDemo(); pararDemo = () => {};
   window.scrollTo(0, 0);
   if (h[0] === 'passo' && h[1] && h[2]) await telaPasso(h[1] as ModalidadeId, h[2]);
   else if (h[0] === 'bale' || h[0] === 'jazz' || h[0] === 'contemporaneo') await telaModalidade(h[0]);
