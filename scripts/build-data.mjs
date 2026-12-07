@@ -9,6 +9,8 @@ const out = path.join(raiz, 'public/data');
 fs.mkdirSync(out, { recursive: true });
 
 const videos = JSON.parse(fs.readFileSync(path.join(raiz, 'data/videos.json'), 'utf8'));
+// Revisão visual humana/IA: só é publicado o vídeo com veredito 'ok'. Sem veredito → não publica.
+const auditoria = JSON.parse(fs.readFileSync(path.join(raiz, 'data/auditoria-visual.json'), 'utf8'));
 
 const FONTES = {
   bale: {
@@ -44,7 +46,16 @@ for (const id of Object.keys(META)) {
   for (const f of arquivos) passos = passos.concat((await import(url.pathToFileURL(path.join(srcDir, f)))).default);
   for (const p of passos) {
     const v = videos[`${id}/${p.id}`];
-    if (v) { const { escola, ...yt } = v; p.video = yt.yt ? yt : null; if (escola) p.video_escola = escola; }
+    const a = auditoria[`${id}/${p.id}`];
+    let yt = v ? (({ escola, ...r }) => r)(v) : null;
+    if (v?.escola) p.video_escola = v.escola;
+    if (a?.yt) yt = { yt: a.yt, titulo: a.titulo, canal: a.canal };
+    if (yt?.yt) {
+      yt.status = a?.v === 'ok' ? 'ok' : 'pendente';
+      yt.verificacao = a ? `visual-quadros: ${a.v} — ${a.nota}` : 'aguardando revisão visual';
+      delete yt.dur;
+      p.video = yt;
+    } else p.video = null;
   }
   const doc = { id, ...META[id], fontes: FONTES[id], passos };
   fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify(doc));

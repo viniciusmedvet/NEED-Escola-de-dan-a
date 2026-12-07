@@ -1,0 +1,795 @@
+{
+ "bale/bras-bas": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/croise": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/efface": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/en-face": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/sur-le-cou-de-pied": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/retire": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/demi-pointe": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/demi-plie": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/battement-degage": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/rond-de-jambe-en-l-air": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/battement-fondu": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/battement-frappe": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/grand-battement": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/releve": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/eleve": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/battement-soutenu": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/cambre": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/ecarte": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/grand-plie": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/battement-tendu": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/double-frappe": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/developpe": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/temps-lie": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/arabesque": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/arabesque-penchee": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/attitude": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/a-la-quatrieme": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/promenade": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/renverse": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/grand-rond-de-jambe": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/reverence": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pirouette-en-dehors": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pirouette-en-dedans": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pirouette-en-attitude": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pique-turn-en-dedans": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/detourne": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/tour-en-l-air": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/manege": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/saute": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/changement": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/soubresaut": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/sous-sus": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/assemble": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/sissonne-simple": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/sissonne-ouverte": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/glissade": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/jete": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/jete-battu": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pas-de-chat": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/ballonne": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/ballotte": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/brise": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/brise-vole": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/entrechat-quatre": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/entrechat-six": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/emboite": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/coupe": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pas-de-bourree": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pas-de-bourree-couru": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pas-de-valse": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pas-marche": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pique-en-dehors": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/echappe-releve": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/sissonne-fermee": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/releve-pointes": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/echappe-pointes": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/soutenu-en-tournant": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/pirouette-en-arabesque": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/sissonne-tombee": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "bale/rond-de-jambe-a-terre": {
+  "v": "duvidoso",
+  "nota": "quadros mostram principalmente a professora falando"
+ },
+ "bale/port-de-bras": {
+  "v": "duvidoso",
+  "nota": "combinação com pas de bourrée, não isola o port de bras"
+ },
+ "bale/a-la-seconde": {
+  "v": "errado",
+  "nota": "vídeo mostra giros à la seconde (outro passo), não a posição/direção à la seconde"
+ },
+ "bale/fouette-adagio": {
+  "v": "duvidoso",
+  "nota": "variante italiana; não confirma o fouetté de adágio descrito"
+ },
+ "bale/balancoire": {
+  "v": "duvidoso",
+  "nota": "movimento não identificável nos quadros"
+ },
+ "bale/chaines": {
+  "v": "duvidoso",
+  "nota": "quadros mostram apenas apresentador falando"
+ },
+ "bale/echappe-saute": {
+  "v": "duvidoso",
+  "nota": "versão battu; não é o échappé sauté simples"
+ },
+ "bale/entrechat-trois": {
+  "v": "errado",
+  "nota": "vídeo é de entrechat quatre"
+ },
+ "bale/grand-pas-de-chat": {
+  "v": "duvidoso",
+  "nota": "quadros só mostram explicação falada"
+ },
+ "bale/chasse": {
+  "v": "duvidoso",
+  "nota": "pouca demonstração, maior parte falada"
+ },
+ "bale/pas-de-basque": {
+  "v": "duvidoso",
+  "nota": "maior parte vinheta/entrevista"
+ },
+ "bale/balance": {
+  "v": "duvidoso",
+  "nota": "vídeo de condicionamento (Ballet Beautiful), não didático do balancé"
+ },
+ "bale/temps-leve": {
+  "v": "duvidoso",
+  "nota": "quadros mostram apresentador falando"
+ },
+ "bale/failli": {
+  "v": "duvidoso",
+  "nota": "quadros mostram apenas explicação falada"
+ },
+ "bale/pique-arabesque": {
+  "v": "duvidoso",
+  "nota": "aula em grupo, demonstração pouco clara"
+ },
+ "bale/petit-battement": {
+  "v": "duvidoso",
+  "nota": "combinado com rond de jambe en l'air"
+ },
+ "bale/battement-releve-lent": {
+  "v": "duvidoso",
+  "nota": "maior parte falada"
+ },
+ "bale/enveloppe": {
+  "v": "duvidoso",
+  "nota": "correção curta, não demonstra o passo completo"
+ },
+ "bale/temps-leve-arabesque": {
+  "v": "duvidoso",
+  "nota": "vídeo mostra tipos de arabesque, não o temps levé"
+ },
+ "bale/primeira-posicao": {
+  "v": "ok",
+  "nota": "Royal Ballet: glossário das posições dos pés (todas as 5, rotuladas)",
+  "yt": "1fSa3ESmA1s",
+  "titulo": "Insight: Ballet glossary – feet positions",
+  "canal": "Royal Ballet and Opera"
+ },
+ "bale/segunda-posicao": {
+  "v": "ok",
+  "nota": "Royal Ballet: glossário das posições dos pés (todas as 5, rotuladas)",
+  "yt": "1fSa3ESmA1s",
+  "titulo": "Insight: Ballet glossary – feet positions",
+  "canal": "Royal Ballet and Opera"
+ },
+ "bale/terceira-posicao": {
+  "v": "ok",
+  "nota": "Royal Ballet: glossário das posições dos pés (todas as 5, rotuladas)",
+  "yt": "1fSa3ESmA1s",
+  "titulo": "Insight: Ballet glossary – feet positions",
+  "canal": "Royal Ballet and Opera"
+ },
+ "bale/quarta-posicao": {
+  "v": "ok",
+  "nota": "Royal Ballet: glossário das posições dos pés (todas as 5, rotuladas)",
+  "yt": "1fSa3ESmA1s",
+  "titulo": "Insight: Ballet glossary – feet positions",
+  "canal": "Royal Ballet and Opera"
+ },
+ "bale/quinta-posicao": {
+  "v": "ok",
+  "nota": "Royal Ballet: glossário das posições dos pés (todas as 5, rotuladas)",
+  "yt": "1fSa3ESmA1s",
+  "titulo": "Insight: Ballet glossary – feet positions",
+  "canal": "Royal Ballet and Opera"
+ },
+ "bale/primeira-posicao-bracos": {
+  "v": "ok",
+  "nota": "Royal Ballet: glossário das posições de braços (rotuladas)",
+  "yt": "S5HwZJQ8NuA",
+  "titulo": "Insight: Ballet glossary - arm positions",
+  "canal": "Royal Ballet and Opera"
+ },
+ "bale/segunda-posicao-bracos": {
+  "v": "ok",
+  "nota": "Royal Ballet: glossário das posições de braços (rotuladas)",
+  "yt": "S5HwZJQ8NuA",
+  "titulo": "Insight: Ballet glossary - arm positions",
+  "canal": "Royal Ballet and Opera"
+ },
+ "bale/terceira-posicao-bracos": {
+  "v": "ok",
+  "nota": "Royal Ballet: glossário das posições de braços (rotuladas)",
+  "yt": "S5HwZJQ8NuA",
+  "titulo": "Insight: Ballet glossary - arm positions",
+  "canal": "Royal Ballet and Opera"
+ },
+ "bale/quarta-posicao-bracos": {
+  "v": "ok",
+  "nota": "Royal Ballet: glossário das posições de braços (rotuladas)",
+  "yt": "S5HwZJQ8NuA",
+  "titulo": "Insight: Ballet glossary - arm positions",
+  "canal": "Royal Ballet and Opera"
+ },
+ "bale/quinta-posicao-bracos": {
+  "v": "ok",
+  "nota": "Royal Ballet: glossário das posições de braços (rotuladas)",
+  "yt": "S5HwZJQ8NuA",
+  "titulo": "Insight: Ballet glossary - arm positions",
+  "canal": "Royal Ballet and Opera"
+ },
+ "bale/pirouette-a-la-seconde": {
+  "v": "ok",
+  "nota": "giro com a perna à la seconde confirmado nos quadros",
+  "yt": "3ZkhmoULgNQ",
+  "titulo": "Insight: Ballet Glossary - Turns in second",
+  "canal": "Royal Ballet and Opera"
+ },
+ "jazz/jazz-hands": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/shimmy": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/contracao-jazz": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/jazz-walk": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/jazz-chasse": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/jazz-pas-de-bourree": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/ball-change": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/kick-ball-change": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/step-ball-change": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/jazz-square": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/grapevine": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/pivot-turn": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/pencil-turn": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/barrel-turn": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/illusion-turn": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/attitude-turn-jazz": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/axel-turn": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/fan-kick": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/hitch-kick": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/switch-leap": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/toe-touch": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/c-jump": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/tour-jete-jazz": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/sissonne-jazz": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/charleston": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/suzie-q": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/catch-step": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/shorty-george": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/flick-kick": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/fall-off-the-log": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/hip-roll": {
+  "v": "errado",
+  "nota": "vídeo de bachata, não de jazz"
+ },
+ "jazz/body-roll": {
+  "v": "duvidoso",
+  "nota": "estilo hip-hop e quadros mostram só explicação falada"
+ },
+ "jazz/chest-pop": {
+  "v": "duvidoso",
+  "nota": "tutorial de hip-hop; isolamento parecido, mas não é aula de jazz"
+ },
+ "jazz/triplet-jazz": {
+  "v": "duvidoso",
+  "nota": "quadros mostram principalmente close falando"
+ },
+ "jazz/paddle-turn": {
+  "v": "errado",
+  "nota": "vídeo é de sapateado (tap), não o paddle turn do jazz"
+ },
+ "jazz/fouette-jazz": {
+  "v": "errado",
+  "nota": "vídeo é do fouetté italiano do balé"
+ },
+ "jazz/jazz-kick": {
+  "v": "errado",
+  "nota": "vídeo é de hitch kick, outro passo"
+ },
+ "jazz/layout": {
+  "v": "duvidoso",
+  "nota": "quadros não mostram o layout executado"
+ },
+ "jazz/jazz-split": {
+  "v": "duvidoso",
+  "nota": "estilo de dança urbana; split de jazz não confirmado"
+ },
+ "jazz/hinge": {
+  "v": "duvidoso",
+  "nota": "quadros mostram flat backs, hinge não confirmado"
+ },
+ "jazz/calypso": {
+  "v": "duvidoso",
+  "nota": "quadros mostram alongamento/explicação, salto não confirmado"
+ },
+ "jazz/fosse-walk": {
+  "v": "duvidoso",
+  "nota": "maior parte entrevista"
+ },
+ "jazz/cakewalk": {
+  "v": "errado",
+  "nota": "cakewalk de house dance, diferente do cakewalk do jazz vernacular"
+ },
+ "jazz/knee-slide": {
+  "v": "duvidoso",
+  "nota": "vídeo de dança urbana"
+ },
+ "jazz/isolamento-ombros": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/isolamento-costelas": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/isolamento-quadril": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/jazz-pirouette": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/coupe-turn": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/jazz-run": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/a-la-seconde-turn-jazz": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "jazz/isolamento-cabeca": {
+  "v": "duvidoso",
+  "nota": "neck wave de dança urbana"
+ },
+ "jazz/jazz-leap": {
+  "v": "duvidoso",
+  "nota": "quadros mostram principalmente explicação falada"
+ },
+ "jazz/jazz-paralela": {
+  "v": "duvidoso",
+  "nota": "vídeo de passé, braços em destaque; paralela não confirmada"
+ },
+ "jazz/jazz-plie": {
+  "v": "errado",
+  "nota": "vídeo mostra progressão de ball change/kick, não plié"
+ },
+ "contemporaneo/release": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/spiral-graham": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/drop-swing": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/tilt": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/flat-back": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/lateral-t": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/coccyx-balance": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/fortification": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/roll-down": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/contraction": {
+  "v": "duvidoso",
+  "nota": "vídeo da contração no estilo jazz (já usado no Jazz); falta referência Graham"
+ },
+ "contemporaneo/swing": {
+  "v": "errado",
+  "nota": "vídeo de swing dance social, não o swing do contemporâneo"
+ },
+ "contemporaneo/arch": {
+  "v": "duvidoso",
+  "nota": "arch up acrobático no chão; não confirma o arch da ficha"
+ },
+ "contemporaneo/hinge-contemp": {
+  "v": "duvidoso",
+  "nota": "vídeo mostra flat backs; hinge não confirmado"
+ },
+ "contemporaneo/roll-up": {
+  "v": "errado",
+  "nota": "vídeo de elevação na ponta dos pés (toe rises), outro movimento"
+ },
+ "contemporaneo/body-wave": {
+  "v": "duvidoso",
+  "nota": "estilo de dança urbana"
+ },
+ "contemporaneo/collapse": {
+  "v": "duvidoso",
+  "nota": "quadros só mostram explicação falada"
+ },
+ "contemporaneo/spiral-turn": {
+  "v": "errado",
+  "nota": "spiral turn de dança de salão"
+ },
+ "contemporaneo/tilt-jump": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/shoulder-roll": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/shoulder-stand": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/coffee-grinder": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/triplet-contemp": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/floor-roll": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/off-balance": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/floor-slide": {
+  "v": "ok",
+  "nota": "demonstração do passo confirmada nos quadros"
+ },
+ "contemporaneo/knee-drop": {
+  "v": "duvidoso",
+  "nota": "vídeo de salto (butterfly jump), não a queda de joelhos da ficha"
+ },
+ "contemporaneo/pendulum": {
+  "v": "errado",
+  "nota": "shuffle de dança urbana, não o pêndulo do contemporâneo"
+ },
+ "contemporaneo/x-roll": {
+  "v": "duvidoso",
+  "nota": "quadros não mostram o rolamento"
+ },
+ "contemporaneo/graham-fall": {
+  "v": "duvidoso",
+  "nota": "aula geral de técnica Graham; queda não isolada"
+ },
+ "contemporaneo/fall-recovery": {
+  "v": "duvidoso",
+  "nota": "montagem curta, sem demonstração didática"
+ },
+ "contemporaneo/spiral-fall": {
+  "v": "duvidoso",
+  "nota": "mostra a espiral sentada, não a queda em espiral"
+ },
+ "contemporaneo/rebound": {
+  "v": "duvidoso",
+  "nota": "aula em grupo, rebound não identificável"
+ },
+ "contemporaneo/weight-shift": {
+  "v": "errado",
+  "nota": "vídeo de dança latina"
+ },
+ "contemporaneo/parallel-turn-contemp": {
+  "v": "duvidoso",
+  "nota": "quadros mostram só explicação falada"
+ },
+ "contemporaneo/head-tail": {
+  "v": "duvidoso",
+  "nota": "transição de chão; conexão cabeça–cóccix não confirmada"
+ },
+ "contemporaneo/curve": {
+  "v": "duvidoso",
+  "nota": "mesmo vídeo do release; curve não isolado"
+ }
+}

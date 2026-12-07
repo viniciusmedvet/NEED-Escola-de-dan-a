@@ -29,7 +29,7 @@ export function htmlPlayer(p: Passo): string {
     return `<div class="player"><video src="${esc(p.video_escola)}" controls playsinline ${config.repetir ? 'loop' : ''} preload="none"></video></div>`;
   }
   const v = p.video;
-  if (!v?.yt || v.status === 'pendente') {
+  if (!v?.yt || v.status !== 'ok') {
     return `<div class="player vazio"><div><b>Vídeo em breve</b><p>Este passo ainda está em curadoria pela equipe da escola. Enquanto isso, siga a explicação por fases abaixo.</p></div></div>`;
   }
   const trecho = v.ini != null ? `<span class="chip">trecho ${fmt(v.ini)}–${fmt(v.fim ?? v.ini + 15)}</span>` : '';

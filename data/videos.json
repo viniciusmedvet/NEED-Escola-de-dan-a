@@ -1278,5 +1278,589 @@
   "dur": 65,
   "status": "ok",
   "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/layout": {
+  "yt": "WHMV8bUTHxo",
+  "titulo": "How to Do the Jazz Layout | Jazz Dance",
+  "canal": "Howcast",
+  "dur": 104,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/jazz-split": {
+  "yt": "J5AGpeEASis",
+  "titulo": "Jazz Split Tutorial 📚 #dance #dancemoves #tutorial #dancer #dancevideo #breakdance",
+  "canal": "Beast Boogie",
+  "dur": 17,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/hinge": {
+  "yt": "--b3AfBeRzM",
+  "titulo": "Flat Backs Series Variation with Hinges (Horton Technique) Choreography for Modern Dance Class",
+  "canal": "HortonTechnique",
+  "dur": 288,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/jazz-lunge": {
+  "yt": "mnjNUb8_r1g",
+  "titulo": "ABBY LEE DANCE SECRETS : JAZZ DANCE COMPLETE LESSONS",
+  "canal": "Abby Lee Miller",
+  "dur": 206,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "jazz/jazz-leap": {
+  "yt": "u_MFTpx-Vw4",
+  "titulo": "How to Do the Stag Leap | Jazz Dance",
+  "canal": "Howcast",
+  "dur": 80,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "jazz/stag-leap": {
+  "yt": "kaqwOWXbcxU",
+  "titulo": "How to execute a correct calypso or single stag jump #dancevideo #dancer",
+  "canal": "Kaitlyn&Presley",
+  "dur": 26,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "jazz/switch-leap": {
+  "yt": "M5SOoBMZzwM",
+  "titulo": "Switch Leap Tutorial",
+  "canal": "Dance Labs",
+  "dur": 40,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/toe-touch": {
+  "yt": "imo6VcYhybk",
+  "titulo": "#jazzdance Toe Touch | #dancetutorial",
+  "canal": "Attitude Dance Project",
+  "dur": 91,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/c-jump": {
+  "yt": "TMUoAYz0lYU",
+  "titulo": "C Jump Tutorial",
+  "canal": "Dance Labs",
+  "dur": 83,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/calypso": {
+  "yt": "QFJU5yU2Qqk",
+  "titulo": "How to Do Calypso Leaps | Jazz Dance",
+  "canal": "Howcast",
+  "dur": 106,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/tour-jete-jazz": {
+  "yt": "U0AWFx1ycV0",
+  "titulo": "ENTRELACÉ/TOUR JETÉ #ballet #ballettips #vaganova #beginnerballet #balletdancer #balletclass #dance",
+  "canal": "Ballet With Isabella",
+  "dur": 61,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/sissonne-jazz": {
+  "yt": "mPssqAm6pvI",
+  "titulo": "Sissonne Fermeé #ballettips #balletdancer #ballet #beginnerballet #vaganova",
+  "canal": "Ballet With Isabella",
+  "dur": 60,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/fosse-walk": {
+  "yt": "TBi_0gwXr-o",
+  "titulo": "Commercial Techniques 1- Instructional video| The Fosse Walk",
+  "canal": "eleanor lofthouse",
+  "dur": 97,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/charleston": {
+  "yt": "W_g8rZHJEEY",
+  "titulo": "How to Dance the Charleston",
+  "canal": "CBC",
+  "dur": 108,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/suzie-q": {
+  "yt": "0rUlUYuEGSU",
+  "titulo": "Suzie Q - Vernacular Jazz Explained for Lindy Hop and Swing Dance",
+  "canal": "Laura Glaess",
+  "dur": 172,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/cakewalk": {
+  "yt": "wP9j0TsbU-k",
+  "titulo": "Learn to Groove | How to do Cakewalk | House Dance tutorial | social Dance #backtobasics",
+  "canal": "vikkivikkivin",
+  "dur": 24,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/knee-slide": {
+  "yt": "E2cWuoM7XdE",
+  "titulo": "Dance Move: Knee Slide #dance #shorts #tutorial #tips",
+  "canal": "STEEZY",
+  "dur": 50,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/jazz-fall": {
+  "yt": "5B7STqOkPWc",
+  "titulo": "“A Little Party Never Killed Nobody ” by Fergie | Liana Blackburn Jazz Dance Class | CLI Studios",
+  "canal": "CLI Conservatory Online",
+  "dur": 71,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "jazz/catch-step": {
+  "yt": "JPZylPfiEzo",
+  "titulo": "PROGRESSÃO DO CATCH STEP #jazzforfun #dance #tutorial #profacaroldanni #jazzdance",
+  "canal": "JAZZ FOR FUN",
+  "dur": 31,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/shorty-george": {
+  "yt": "fAcBBxrpx-4",
+  "titulo": "How to Do the Shorty George | Swing Dance",
+  "canal": "Howcast",
+  "dur": 166,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/coupe-turn": {
+  "yt": "EJunxtnGtB8",
+  "titulo": "Double Coupe Turn",
+  "canal": "SOUTH TEXAS STRUTTERS",
+  "dur": 5,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "jazz/flick-kick": {
+  "yt": "KIsZFN0FoWA",
+  "titulo": "How To Do A Flick Kick Jump",
+  "canal": "The Rockettes",
+  "dur": 26,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "jazz/fall-off-the-log": {
+  "yt": "BEeIGksjKVA",
+  "titulo": "Charleston & Fall Off The Log QUICKSTART - Oldschool Jazz Dance Tutorial w/ Alexandre McCormack",
+  "canal": "Alexandre McCormack",
+  "dur": 70,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/contraction": {
+  "yt": "hIlEb4gkIs4",
+  "titulo": "How to Do the Contraction | Jazz Dance",
+  "canal": "Howcast",
+  "dur": 108,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/release": {
+  "yt": "B6khbMaghyY",
+  "titulo": "CONTEMPORARY DANCE CLASS (Release Technique Exercise)",
+  "canal": "Nadia Tomazenko (Official)",
+  "dur": 47,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/spiral-graham": {
+  "yt": "E8p9Fpyv4ng",
+  "titulo": "Martha Graham Technique    Spiral",
+  "canal": "BBNOS",
+  "dur": 144,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/bounces": {
+  "yt": "qwQqqaaMhC0",
+  "titulo": "Knee Drop Jump Tutorial for Dance (Butterfly Jump)",
+  "canal": "Kayleen Babel",
+  "dur": 249,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/breathings": {
+  "yt": "i9isCQumafY",
+  "titulo": "Contemporary Dance: How To Get Started | STEEZY.CO",
+  "canal": "STEEZY",
+  "dur": 300,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/graham-fourth": {
+  "yt": "_VxhDcjLOvM",
+  "titulo": "3 contemporary/lyrical turns for beginner-intermediate dancers",
+  "canal": "Kayleen Babel",
+  "dur": 12,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/pleadings": {
+  "yt": "i9isCQumafY",
+  "titulo": "Contemporary Dance: How To Get Started | STEEZY.CO",
+  "canal": "STEEZY",
+  "dur": 300,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/graham-fall": {
+  "yt": "cZ2tG5TPANA",
+  "titulo": "Martha Graham Dance Technique   Beginning Level",
+  "canal": "Martha Graham Dance Company",
+  "dur": 123,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/prances": {
+  "yt": "i9isCQumafY",
+  "titulo": "Contemporary Dance: How To Get Started | STEEZY.CO",
+  "canal": "STEEZY",
+  "dur": 300,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/fall-recovery": {
+  "yt": "UYKG72un5dA",
+  "titulo": "CONTEMPORARY FLOOR TECHNIQUES. FALLING AND ROLLING TECHNIQUES",
+  "canal": "Moving bodies ",
+  "dur": 27,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/suspension": {
+  "yt": "i9isCQumafY",
+  "titulo": "Contemporary Dance: How To Get Started | STEEZY.CO",
+  "canal": "STEEZY",
+  "dur": 300,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/rebound": {
+  "yt": "vbagLWqqRxA",
+  "titulo": "Fall & Rebound • Lunges",
+  "canal": "PerformingArts Juliet",
+  "dur": 41,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/swing": {
+  "yt": "OH_gOXKg-e4",
+  "titulo": "🤔 How to dance swing? - step by Elina Danilova",
+  "canal": "Oleg Astakhov",
+  "dur": 18,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/drop-swing": {
+  "yt": "nxD-ls7_0g0",
+  "titulo": "Contemporary class drop swing combo #contemporarydance #dancetechnique",
+  "canal": "Bria Adom",
+  "dur": 50,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/successional": {
+  "yt": "i9isCQumafY",
+  "titulo": "Contemporary Dance: How To Get Started | STEEZY.CO",
+  "canal": "STEEZY",
+  "dur": 300,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/curve": {
+  "yt": "B6khbMaghyY",
+  "titulo": "CONTEMPORARY DANCE CLASS (Release Technique Exercise)",
+  "canal": "Nadia Tomazenko (Official)",
+  "dur": 47,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/arch": {
+  "yt": "jeRuBE-zWMI",
+  "titulo": "Tips for an Arch Up! #dance #dancer #dancevideo #fypage #dancelife",
+  "canal": "Abby Sue Hauer ",
+  "dur": 20,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/tilt": {
+  "yt": "JJDwKpZ1HwQ",
+  "titulo": "Tilt Tutorial",
+  "canal": "Dance Labs",
+  "dur": 56,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/flat-back": {
+  "yt": "--b3AfBeRzM",
+  "titulo": "Flat Backs Series Variation with Hinges (Horton Technique) Choreography for Modern Dance Class",
+  "canal": "HortonTechnique",
+  "dur": 288,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/lateral-t": {
+  "yt": "t-Th8shR0bg",
+  "titulo": "Mastering the Lateral T. #hortontechnique #moderndance",
+  "canal": "First City School of Dance Inc.",
+  "dur": 6,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/coccyx-balance": {
+  "yt": "fJuZkvMHJfY",
+  "titulo": "Coccyx balance & floor work  Horton Technique Class (Dance Class Choreography)",
+  "canal": "HortonTechnique",
+  "dur": 49,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/hinge-contemp": {
+  "yt": "--b3AfBeRzM",
+  "titulo": "Flat Backs Series Variation with Hinges (Horton Technique) Choreography for Modern Dance Class",
+  "canal": "HortonTechnique",
+  "dur": 288,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/fortification": {
+  "yt": "JXFdJqkTVGI",
+  "titulo": "Fortification#1 Modern Dance Technique of Lester Horton",
+  "canal": "HortonTechnique",
+  "dur": 95,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/deep-lunge": {
+  "yt": "i9isCQumafY",
+  "titulo": "Contemporary Dance: How To Get Started | STEEZY.CO",
+  "canal": "STEEZY",
+  "dur": 300,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/roll-down": {
+  "yt": "oYW5fqp1F7M",
+  "titulo": "Dance circle. Lesson 1. Roll down and roll up. Contemporary dance technique, variations, combinat...",
+  "canal": "liza.training",
+  "dur": 815,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/roll-up": {
+  "yt": "wJgFMJHT7Zw",
+  "titulo": "How to do Toe Rises or Roll ups",
+  "canal": "THESPACETV",
+  "dur": 155,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/body-wave": {
+  "yt": "9ROMC5dG8LU",
+  "titulo": "Simple Body Wave Tutorial 🌊  #youtubeshorts #dancetutorial",
+  "canal": "Lakshita jetawat",
+  "dur": 19,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/collapse": {
+  "yt": "AX8h45FcfnI",
+  "titulo": "Beginner Contemporary Dance - Head Collapse | YouDance.com",
+  "canal": "YouDance — Homeschool Dance Curriculum",
+  "dur": 71,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/inversao": {
+  "yt": "ohr16CQMHFk",
+  "titulo": "Try out these. Beginner friendly contemporary dance moves 🥰 #beginnerdance #dance #dancevideo",
+  "canal": "Jessica Felix Dance",
+  "dur": 13,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/off-balance": {
+  "yt": "2lgtUJlI_RE",
+  "titulo": "Balance & Off-Balance",
+  "canal": "Janine Booysens",
+  "dur": 127,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/parallel-turn-contemp": {
+  "yt": "yoz_tF_DP7Y",
+  "titulo": "How to do 360º TURN in Contemporary Dance - Lesson",
+  "canal": "OneHowto",
+  "dur": 139,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/spiral-turn": {
+  "yt": "0WUrLXagwlY",
+  "titulo": "SPIRAL TURN TUTORIAL",
+  "canal": "Dance with Artemi",
+  "dur": 47,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/tilt-jump": {
+  "yt": "29Mg9hlPx9U",
+  "titulo": "How to do a Tilt Jump",
+  "canal": "Anna McNulty",
+  "dur": 109,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/sautes-paralelos": {
+  "yt": "9fQKqY8Vf14",
+  "titulo": "*EASIER* 540 Jump Tutorial ⭐️ #contemporarydance #540 #acrobatics #dancetricks",
+  "canal": "Ashley Jade",
+  "dur": 18,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/floor-roll": {
+  "yt": "RVEtdPvbQe8",
+  "titulo": "HOW TO DO A FLOOR ROLL? - SUPER EASY Tutorial!",
+  "canal": "Jubaloo",
+  "dur": 567,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/shoulder-roll": {
+  "yt": "Cu0wW062AIk",
+  "titulo": "Shoulder Roll Tutorial  #dance #floorwork #contemporary",
+  "canal": "Kylie Thompson Creative",
+  "dur": 27,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/spiral-fall": {
+  "yt": "E8p9Fpyv4ng",
+  "titulo": "Martha Graham Technique    Spiral",
+  "canal": "BBNOS",
+  "dur": 144,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/side-fall": {
+  "yt": "bSYmImC99O4",
+  "titulo": "[Contemporary Lyrical Jazz] Before You Go -Lewis Capaldi  |  Dance Tutorial",
+  "canal": "GNI Dance Company[지니댄스 컴퍼니]",
+  "dur": 165,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/forward-fall": {
+  "yt": "bSYmImC99O4",
+  "titulo": "[Contemporary Lyrical Jazz] Before You Go -Lewis Capaldi  |  Dance Tutorial",
+  "canal": "GNI Dance Company[지니댄스 컴퍼니]",
+  "dur": 165,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/knee-drop": {
+  "yt": "qwQqqaaMhC0",
+  "titulo": "Knee Drop Jump Tutorial for Dance (Butterfly Jump)",
+  "canal": "Kayleen Babel",
+  "dur": 249,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/shoulder-stand": {
+  "yt": "VA3GeoNypeY",
+  "titulo": "Shoulder Stand Part 2 | Contemporary Dance Tutorial | Fun Moves | Unleash Dance",
+  "canal": "Unleash Dance",
+  "dur": 269,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/coffee-grinder": {
+  "yt": "4HJ5DX_HaSM",
+  "titulo": "Coffee Grinder tutorial",
+  "canal": "WNDR Studios",
+  "dur": 39,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/peso-contato": {
+  "yt": "k3OsdrOtDRs",
+  "titulo": "EXERCÍCIO DE DESLOCAMENTO E TRANSFERÊNCIA DE PESO NA DANÇA",
+  "canal": "Natália Rembold",
+  "dur": 283,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/triplet-contemp": {
+  "yt": "FZ69sSZqMjg",
+  "titulo": "Graham Technique with MIU: Triplets Study!",
+  "canal": "M-Intensive University ",
+  "dur": 70,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/pendulum": {
+  "yt": "fTgSUw_RrE4",
+  "titulo": "Shuffle Pendulum Tutorial",
+  "canal": "shufflewithbrian",
+  "dur": 16,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/cartwheel-contemp": {
+  "yt": "YsVQTwzAJTs",
+  "titulo": "Kizomba Estrela Swing Step",
+  "canal": "Dame Más Dance",
+  "dur": 362,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/weight-shift": {
+  "yt": "De2pMMkK478",
+  "titulo": "Weight Shift Fundamentals - Brenda Liew's Free Tips & Techniques",
+  "canal": "Brenda Liew Online",
+  "dur": 34,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/head-tail": {
+  "yt": "d4rj96yvTWA",
+  "titulo": "Contemporary Floor Transition: Dance Tutorial",
+  "canal": "Dance with Becca",
+  "dur": 168,
+  "status": "pendente",
+  "verificacao": "revisar"
+ },
+ "contemporaneo/x-roll": {
+  "yt": "pQUCR5ww4yY",
+  "titulo": "Modern Dance: \"X\" Roll Tutorial",
+  "canal": "Cassandra Duffy",
+  "dur": 94,
+  "status": "ok",
+  "verificacao": "titulo+canal+incorporavel"
+ },
+ "contemporaneo/floor-slide": {
+  "yt": "oAJGY_Kk8lU",
+  "titulo": "EASY Floorwork Dance Trick Tutorial [Knee Slides] ❤️‍🔥 #contemporarydance #dancer #dancetricks",
+  "canal": "Ashley Jade",
+  "dur": 19,
+  "status": "pendente",
+  "verificacao": "revisar"
  }
 }
