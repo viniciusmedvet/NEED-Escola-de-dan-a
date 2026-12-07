@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" role="img" aria-label="Professor de Jazz">
+  <circle cx="100" cy="150" r="96" fill="#efe7fc"/>
+  <!-- braços em "jazz hands" -->
+  <path d="M82 92 L50 72" stroke="#a8714d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M118 92 L152 74" stroke="#a8714d" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#a8714d"><circle cx="46" cy="69" r="7"/><circle cx="156" cy="71" r="7"/></g>
+  <g stroke="#a8714d" stroke-width="2.4" stroke-linecap="round">
+    <path d="M42 64 L36 56 M46 62 L44 52 M50 63 L52 54"/>
+    <path d="M152 66 L148 57 M157 64 L158 54 M161 67 L167 59"/>
+  </g>
+  <!-- cabeça -->
+  <circle cx="100" cy="54" r="15" fill="#b57a52"/>
+  <path d="M85 52 C85 36 115 36 115 52 C110 44 90 44 85 52Z" fill="#1f1a17"/>
+  <path d="M94 59 Q100 64 106 59" fill="none" stroke="#5c2f1d" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="96" y="68" width="8" height="10" rx="3" fill="#b57a52"/>
+  <!-- regata -->
+  <path d="M82 80 Q100 72 118 80 L116 134 L84 134Z" fill="#7b3fe4"/>
+  <path d="M90 80 Q100 92 110 80" fill="none" stroke="#b9f27e" stroke-width="3"/>
+  <!-- calça jazz preta (flare) -->
+  <path d="M84 134 L116 134 L130 238 L108 238 L100 160 L92 238 L70 238Z" fill="#1e1b26"/>
+  <!-- tênis de jazz -->
+  <path d="M66 238 L94 238 L96 248 L64 248Z" fill="#141414"/>
+  <path d="M106 238 L134 238 L136 248 L104 248Z" fill="#141414"/>
+  <path d="M64 248 L96 248 M104 248 L136 248" stroke="#6aa326" stroke-width="2"/>
+  <path d="M60 268 Q100 258 140 268" fill="none" stroke="#6aa326" stroke-width="3" stroke-linecap="round"/>
+</svg>

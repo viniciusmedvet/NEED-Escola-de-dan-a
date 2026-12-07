@@ -1,0 +1,63 @@
+/* Tokens extraídos de nadiaessadaescoladedanca.com.br (dez/2026) */
+:root {
+  --green: #6aa326;          /* verde da marca (--green no site) */
+  --green-dark: #4f7b1c;     /* títulos / links */
+  --green-light: #8cd635;    /* realces */
+  --green-pale: #eff6e8;     /* fundos de seção */
+  --green-mist: #f6f9f3;
+  --ink: #1e241b;            /* títulos */
+  --text: #4a5546;           /* texto corrido */
+  --muted: #7d8a79;
+  --footer: #141e11;
+  --show-purple: #7b3fe4;    /* cartaz "Venha ser NEED!" */
+  --show-magenta: #e0329a;
+  --tulle: #f4c9d6;          /* tule rosa do herói */
+
+  /* cores por modalidade */
+  --bale: #e48aa6;
+  --jazz: #7b3fe4;
+  --contemporaneo: #2f9e8f;
+
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: var(--green-mist);
+  --border: #e2eadf;
+  --accent: var(--green);
+  --accent-ink: var(--green-dark);
+
+  --font-title: 'Montserrat', system-ui, sans-serif;
+  --font-body: 'Poppins', system-ui, sans-serif;
+  --radius: 18px;
+  --radius-pill: 999px;
+  --shadow: 0 6px 24px rgba(30, 36, 27, .08);
+  --fs: 16px;
+}
+
+:root[data-theme='escuro'] {
+  --bg: #0f150d;
+  --surface: #182214;
+  --surface-2: #1d2a18;
+  --border: #2b3a25;
+  --ink: #f1f6ec;
+  --text: #cfdac9;
+  --muted: #94a38e;
+  --green-pale: #1d2a18;
+  --green-mist: #141d11;
+  --accent-ink: var(--green-light);
+  --shadow: 0 6px 24px rgba(0, 0, 0, .4);
+}
+
+:root[data-theme='espetaculo'] {
+  --bg: #170b2e;
+  --surface: #23123f;
+  --surface-2: #2c1750;
+  --border: #3d2468;
+  --ink: #ffffff;
+  --text: #e3d8f7;
+  --muted: #b3a3d4;
+  --green-pale: #2c1750;
+  --green-mist: #1d0f38;
+  --accent: var(--show-magenta);
+  --accent-ink: #ff9bd3;
+  --shadow: 0 6px 24px rgba(0, 0, 0, .45);
+}

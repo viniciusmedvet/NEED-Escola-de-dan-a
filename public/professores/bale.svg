@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" role="img" aria-label="Professora de Balé">
+  <defs>
+    <linearGradient id="tule" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe3ea"/><stop offset="1" stop-color="#f0b6c8"/></linearGradient>
+    <linearGradient id="collant" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e48aa6"/><stop offset="1" stop-color="#c9627f"/></linearGradient>
+  </defs>
+  <circle cx="100" cy="150" r="96" fill="#eff6e8"/>
+  <!-- braço erguido (5ª posição) -->
+  <path d="M86 92 C70 70 74 44 92 30" fill="none" stroke="#e9c2a6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M114 92 C130 70 126 44 108 30" fill="none" stroke="#e9c2a6" stroke-width="7" stroke-linecap="round"/>
+  <!-- cabeça + coque -->
+  <circle cx="100" cy="40" r="9" fill="#4a2e22"/>
+  <circle cx="100" cy="56" r="14" fill="#f1cfb4"/>
+  <path d="M86 54 C86 42 114 42 114 54 C110 48 90 48 86 54Z" fill="#4a2e22"/>
+  <path d="M95 60 Q100 63 105 60" fill="none" stroke="#b5655a" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- pescoço / tronco -->
+  <rect x="96" y="68" width="8" height="10" rx="3" fill="#f1cfb4"/>
+  <path d="M84 80 Q100 74 116 80 L112 128 Q100 132 88 128Z" fill="url(#collant)"/>
+  <!-- tutu -->
+  <ellipse cx="100" cy="130" rx="52" ry="12" fill="url(#tule)"/>
+  <ellipse cx="100" cy="126" rx="44" ry="8" fill="#fbe3ea" opacity=".9"/>
+  <!-- pernas (meia-ponta, en dehors) -->
+  <path d="M93 136 L88 236" stroke="#f7d7de" stroke-width="10" stroke-linecap="round"/>
+  <path d="M107 136 L112 236" stroke="#f7d7de" stroke-width="10" stroke-linecap="round"/>
+  <!-- sapatilhas de ponta -->
+  <path d="M82 240 Q88 232 94 240 L92 252 Q87 256 82 252Z" fill="#f0b6c8"/>
+  <path d="M106 240 Q112 232 118 240 L118 252 Q113 256 108 252Z" fill="#f0b6c8"/>
+  <path d="M84 234 L94 246 M116 234 L106 246" stroke="#e48aa6" stroke-width="1.5"/>
+  <!-- detalhe verde da escola -->
+  <path d="M60 268 Q100 258 140 268" fill="none" stroke="#6aa326" stroke-width="3" stroke-linecap="round"/>
+</svg>
