@@ -37,7 +37,13 @@ jobs:
           java-version: 21
           cache: gradle
 
-      - uses: android-actions/setup-android@v3
+      # O runner já traz o Android SDK; só aceitamos as licenças
+      # (o Gradle baixa sozinho a plataforma que faltar).
+      - name: Android SDK (licenças)
+        run: |
+          SDKM=$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | sort -V | tail -1)
+          echo "usando $SDKM"
+          yes | "$SDKM" --licenses > /dev/null || true
 
       - name: Versão
         id: v
