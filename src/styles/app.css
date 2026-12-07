@@ -109,3 +109,15 @@ main{max-width:720px;margin:0 auto;padding:0 16px 24px;outline:none}
 
 @media (min-width:700px){.mods{grid-template-columns:repeat(3,1fr)}.mod-card{flex-direction:column;text-align:center;padding:16px}.mod-card img{width:100px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* logo oficial da escola (obrigatório) */
+.logo-topo{height:44px;width:auto;display:block}
+.brand span{border-left:1px solid var(--border);padding-left:8px}
+.logo-hero{display:block;width:min(220px,60vw);height:auto;margin:0 auto 10px}
+.logo-rodape{width:120px;height:auto;margin-bottom:6px}
+.logo-sobre{display:block;width:180px;height:auto;margin:4px 0 10px}
+/* em temas escuros o texto do logo é cinza-escuro: aplicar placa clara */
+[data-theme="escuro"] .logo-topo,[data-theme="espetaculo"] .logo-topo,
+[data-theme="escuro"] .logo-hero,[data-theme="espetaculo"] .logo-hero,
+[data-theme="escuro"] .logo-sobre,[data-theme="espetaculo"] .logo-sobre,
+.logo-rodape{background:#fff;border-radius:10px;padding:4px 8px}

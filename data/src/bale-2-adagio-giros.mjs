@@ -168,7 +168,7 @@ export default [
     ['Preparação: demi-plié em quinta, braços em preparação.', 'Execução: salte verticalmente fechando os braços e gire no ar com as pernas juntas, em quinta bem cruzada.', 'Finalização: aterrisse em demi-plié em quinta (pé trocado) ou em pose (joelho, arabesque).'],
     ['Saltar primeiro, depois girar.', 'Corpo totalmente vertical.'],
     ['Abrir as pernas no ar.', 'Girar antes de sair do chão.'],
-    { sin: ["tour en l'air", 'tour en lair', 'double tour'], f: F }),
+    { sin: ["tour en l'air", "tours en l'air", 'tour en lair', 'double tour'], f: F }),
 
   P('fouette-a-la-seconde', 'Fouetté à la seconde (giros à la seconde)', 'chicote na segunda', 'fuetê a la segônd', 'A', 'Giros',
     'Série de giros com a perna esticada à seconde, com subida e descida do calcanhar de apoio a cada volta. Variante masculina dos fouettés.',

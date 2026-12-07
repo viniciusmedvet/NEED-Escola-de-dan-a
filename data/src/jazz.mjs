@@ -9,14 +9,14 @@ export default [
     ['Preparação: pés paralelos na largura do quadril.', 'Execução: solte levemente os joelhos e ative o abdômen.', 'Finalização: peso sobre o meio dos pés, pronto para mover em qualquer direção.'],
     ['Joelhos alinhados com o segundo dedo.', 'Postura vertical, mas não rígida.'],
     ['Travar os joelhos.', 'Joelhos virando para dentro.'],
-    { sin: ['parallel', 'paralela', 'jazz first'], f: F }),
+    { sin: ['parallel', 'paralela', 'jazz first', 'parallel first'], f: F }),
 
   P('jazz-plie', 'Plié de jazz (paralelo)', 'dobrar', '', 'I', 'Posições e base',
     'Flexão dos joelhos com os pés paralelos (ou en dehors), muito usada como base: o jazz é dançado com os joelhos "vivos" e o corpo próximo do chão.',
     ['Preparação: pés paralelos.', 'Execução: dobre os joelhos para a frente sobre os dedos, mantendo os calcanhares no chão e o tronco vertical.', 'Finalização: estique sem travar.'],
     ['Peso distribuído; quadril encaixado.'],
     ['Inclinar o tronco à frente.'],
-    { sin: ['plie paralelo', 'jazz plie'], f: F }),
+    { sin: ['plie paralelo', 'jazz plie', 'second position plie', 'plié em segunda'], f: F }),
 
   P('jazz-hands', 'Jazz hands', 'mãos de jazz', 'djés rends', 'I', 'Posições e base',
     'Mãos abertas com os dedos totalmente esticados e separados, palmas para a frente, muitas vezes tremulando (shake). Marca registrada do jazz de musical.',
@@ -156,7 +156,7 @@ export default [
     'Três passos em valsa (baixo, alto, alto): o primeiro em plié e os dois seguintes na meia-ponta, deslocando-se.',
     ['Preparação: em pé.', 'Execução: passo em plié (1), passo na meia-ponta (2), passo na meia-ponta (3).', 'Finalização: repita com a outra perna.'],
     ['Ondulação "baixo-alto-alto".'], [],
-    { sin: ['triplet', 'triplets', 'step triplet'], f: F }),
+    { sin: ['triplet', 'triplets', 'step triplet', 'tercina'], f: F }),
 
   P('pivot-turn', 'Pivot turn', 'giro pivô', 'pívot târn', 'I', 'Giros',
     'Meia-volta sobre as duas meias-pontas: passo à frente, giro de meia volta em direção ao pé de trás e transferência do peso.',
@@ -365,4 +365,35 @@ export default [
     ['Sempre amortecer com músculos, nunca com as articulações.'],
     [],
     { sin: ['jazz fall', 'queda'], f: F }),
+
+  // ---------------- ADIÇÕES DA AUDITORIA ----------------
+  P('catch-step', 'Catch step', 'passo de captura', 'kétch step', 'I', 'Deslocamentos',
+    'Troca rápida de peso em que o pé de trás "alcança" o da frente (como um ball change para a frente), usada para mudar o ritmo ou a perna de saída.',
+    ['Preparação: peso no pé da frente.', 'Execução: traga o pé de trás para junto (ou atrás) do da frente e transfira o peso rapidamente ("e").', 'Finalização: saia com o pé da frente para o próximo passo (1).'],
+    ['Rápido e leve, na contagem "e".'], [],
+    { sin: ['catch step', 'catch-step'], f: F }),
+
+  P('shorty-george', 'Shorty George', '', 'chórti djórdj', 'M', 'Estilo e clássicos',
+    'Passo clássico do jazz/swing: joelhos dobrados e juntos, o corpo baixo anda para a frente balançando os joelhos de um lado para o outro, com os braços apontando para baixo.',
+    ['Preparação: plié profundo, joelhos unidos.', 'Execução: ande com passos curtos, deslocando os dois joelhos juntos para o lado do pé que pisa.', 'Finalização: mantenha o nível baixo e o ritmo swingado.'],
+    [], [],
+    { sin: ['shorty george'], f: ['wiki-jazz'] }),
+
+  P('coupe-turn', 'Coupé turn', 'giro em coupé', 'cupê târn', 'M', 'Giros',
+    'Pirueta com o pé de trabalho em coupé (no tornozelo) em vez de passé, comum em combinações rápidas de jazz.',
+    ['Preparação: quarta posição em plié.', 'Execução: suba à meia-ponta com o pé de trabalho no tornozelo e gire.', 'Finalização: desça em plié.'],
+    [], [],
+    { sin: ['coupe turn', 'coupé turn'], f: F }),
+
+  P('flick-kick', 'Flick kick', 'chute chicote', 'flik kik', 'M', 'Chutes e extensões',
+    'Chute rápido em que a perna estica a partir do joelho dobrado com um "chicote" do pé, voltando logo em seguida.',
+    ['Preparação: joelho dobrado à frente, pé perto da outra perna.', 'Execução: estique a perna rapidamente a partir do joelho, com o pé apontado.', 'Finalização: recolha a perna para o próximo passo.'],
+    [], [],
+    { sin: ['flick kick', 'flick'], f: F }),
+
+  P('fall-off-the-log', 'Fall off the log', 'cair do tronco', 'fól óf dê lóg', 'M', 'Estilo e clássicos',
+    'Passo de jazz de musical: o corpo cai para o lado sobre a perna, como quem escorrega de um tronco, cruzando os pés e recuperando com ritmo.',
+    ['Preparação: em pé, peso em uma perna.', 'Execução: cruze a outra perna e deixe o corpo cair para o lado, transferindo o peso.', 'Finalização: recupere com um passo e repita para o outro lado.'],
+    [], [],
+    { sin: ['fall off the log'], f: F }),
 ];

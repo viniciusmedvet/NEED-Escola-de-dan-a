@@ -138,7 +138,7 @@ export default [
     ['Preparação: em pé, pés paralelos, braços para cima.', 'Execução: incline o tronco à frente a partir do quadril, mantendo as costas retas, até ficar paralelo ao chão.', 'Finalização: volte à vertical com as costas retas.'],
     ['Coluna alongada da cabeça ao cóccix.'],
     ['Arredondar as costas.'],
-    { sin: ['flat back', 'costas retas'], f: H }),
+    { sin: ['flat back', 'costas retas', 'table top'], f: H }),
 
   P('lateral-t', 'Lateral T', 'T lateral', '', 'A', 'Técnica Horton',
     'Equilíbrio em uma perna com o tronco e a outra perna formando uma linha horizontal para o lado (a letra "T" deitada), braços estendidos.',
@@ -295,4 +295,47 @@ export default [
     ['Comunicação e segurança acima de tudo.'],
     [],
     { sin: ['contact improvisation', 'contato improvisação', 'weight sharing'], f: ['wiki-ci'] }),
+
+  // ---------------- ADIÇÕES DA AUDITORIA ----------------
+  P('triplet-contemp', 'Triplet (contemporâneo)', 'tercina', '', 'I', 'Giros e saltos',
+    'Deslocamento em três passos (baixo-alto-alto) em compasso ternário, base das travessias de dança moderna (Graham, Limón).',
+    ['Preparação: em pé, paralelo.', 'Execução: passo em plié (1), dois passos na meia-ponta (2, 3), avançando.', 'Finalização: repita alternando a perna, com ondulação contínua.'],
+    ['Ondulação "baixo-alto-alto".'], [],
+    { sin: ['triplet', 'triplets'], f: L }),
+
+  P('pendulum', 'Pendulum (pêndulo)', 'pêndulo', '', 'M', 'Técnica Limón',
+    'Balanço da perna (ou do corpo) para a frente e para trás como um pêndulo, usando a gravidade, com suspensão nos extremos.',
+    ['Preparação: em pé, peso em uma perna.', 'Execução: solte a outra perna para a frente e para trás, deixando o peso conduzir.', 'Finalização: suspenda no alto e pare com controle.'],
+    [], [],
+    { sin: ['pendulum', 'leg swing', 'balanço de perna'], f: L }),
+
+  P('cartwheel-contemp', 'Estrela (cartwheel)', 'cartwheel', '', 'M', 'Trabalho de chão',
+    'Estrela (roda) usada no contemporâneo, muitas vezes fora do eixo ou com uma mão, passando o peso pelas mãos com as pernas abertas no alto.',
+    ['Preparação: em pé, de lado para a direção.', 'Execução: apoie uma mão e depois a outra, lançando as pernas por cima em sequência.', 'Finalização: aterrisse em um pé e depois no outro.'],
+    ['Somente sob orientação do professor.'], [],
+    { sin: ['cartwheel', 'estrela', 'roda'], f: B }),
+
+  P('weight-shift', 'Transferência de peso', 'weight shift', '', 'I', 'Coluna e qualidades',
+    'Passagem consciente do peso de uma perna para a outra (ou do corpo para o chão), base de toda a dança contemporânea.',
+    ['Preparação: em pé, peso igual nas duas pernas.', 'Execução: desloque o centro do corpo para uma perna, sentindo o pé receber o peso.', 'Finalização: volte ao centro ou transfira para o outro lado.'],
+    [], [],
+    { sin: ['weight shift', 'transferência de peso'], f: B }),
+
+  P('head-tail', 'Conexão cabeça–cóccix', 'head-tail connection', '', 'I', 'Coluna e qualidades',
+    'Princípio (Bartenieff) de que a cabeça e o cóccix estão ligados pela coluna: movimentos de uma extremidade se refletem na outra.',
+    ['Preparação: em quatro apoios ou em pé.', 'Execução: mova a cabeça e o cóccix juntos (arredondar e arquear a coluna).', 'Finalização: sinta a coluna como uma corrente contínua.'],
+    [], [],
+    { sin: ['head tail connection', 'head-tail'], f: B }),
+
+  P('x-roll', 'X roll', 'rolamento em X', '', 'M', 'Trabalho de chão',
+    'Rolamento no chão com o corpo em "X" (braços e pernas abertos), iniciado por um membro (mão ou pé) que conduz o resto do corpo.',
+    ['Preparação: deitado de costas em X.', 'Execução: inicie o rolamento pela mão, cruzando o braço sobre o corpo e deixando o resto seguir.', 'Finalização: termine de bruços em X e volte pela perna.'],
+    [], [],
+    { sin: ['x roll', 'rolamento em x'], f: B }),
+
+  P('floor-slide', 'Deslize no chão (floor slide)', 'floor slide', '', 'M', 'Trabalho de chão',
+    'Deslizamento pelo chão usando o impulso de uma perna ou dos braços, sobre o quadril, as costas ou as mãos.',
+    ['Preparação: no chão, com um apoio firme.', 'Execução: empurre o chão e deslize mantendo o centro ativo.', 'Finalização: pare com controle e siga para o próximo movimento.'],
+    [], [],
+    { sin: ['floor slide', 'slide', 'deslize'], f: B }),
 ];

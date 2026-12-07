@@ -8,7 +8,7 @@ export default [
     ['Preparação: demi-plié na primeira posição.', 'Execução: empurre o chão e salte verticalmente, esticando pernas e pés no ar.', 'Finalização: aterrisse pela ponta, meio do pé e calcanhar, em demi-plié na mesma posição.'],
     ['Aterrissagem macia, sempre em demi-plié.', 'Corpo vertical; abdômen firme.'],
     ['Aterrissar com o calcanhar primeiro.', 'Pés soltos no ar.'],
-    { sin: ['saute', 'sauté', 'temps leve saute'], f: F }),
+    { sin: ['saute', 'sauté', 'temps leve saute', 'petit saut', 'pulo'], f: F }),
 
   P('changement', 'Changement de pieds', 'troca de pés', 'chãjmã dê piê', 'I', 'Pequenos saltos',
     'Salto a partir da quinta posição em que os pés trocam de lugar no ar: o pé da frente aterrissa atrás.',

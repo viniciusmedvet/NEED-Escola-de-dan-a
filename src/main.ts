@@ -64,6 +64,7 @@ async function telaInicio(): Promise<void> {
   const recentes = config.recentes.map(r => r.split('/') as [ModalidadeId, string]);
   app.innerHTML = `
   <section class="hero">
+    <img class="logo-hero" src="logo-nadia-essada.png" alt="Nadia Essada Escola de Dança" width="267" height="150" />
     <p class="kicker">Arte • Disciplina • Movimento • Transformação</p>
     <h1>Qual passo você<br/><span>quer ver hoje?</span></h1>
     <label class="busca"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
@@ -76,7 +77,7 @@ async function telaInicio(): Promise<void> {
       <span><b>${m.nome}</b><small>${m.frase}</small><em id="n-${m.id}">ver passos →</em></span></a>`).join('')}
   </section>
   ${recentes.length ? `<section class="bloco"><h2>Vistos recentemente</h2><ul class="lista" id="recentes"></ul></section>` : ''}
-  <footer class="rodape"><b>Nadia Essada Escola de Dança</b><br/>Dance. Viva. Transforme.</footer>`;
+  <footer class="rodape"><img class="logo-rodape" src="logo-nadia-essada.png" alt="" width="134" height="75" /><br/><b>Nadia Essada Escola de Dança</b><br/>Dance. Viva. Transforme.</footer>`;
 
   const q = app.querySelector<HTMLInputElement>('#q')!;
   const res = app.querySelector('#res')!;
@@ -198,6 +199,7 @@ function telaConfig(): void {
   </form>
   <section class="bloco sobre">
     <h2>Sobre a escola</h2>
+    <img class="logo-sobre" src="logo-nadia-essada.png" alt="Nadia Essada Escola de Dança" width="200" height="112" />
     <p><b>Nadia Essada Escola de Dança</b> — 37 anos formando bailarinos em Londrina/PR. Balé Clássico, Jazz e Dança Contemporânea para todas as idades.</p>
     <p>Rua Pia XII, 888 — Centro, Londrina/PR<br/>(43) 99633-4928 · nadiaessadaballet@gmail.com</p>
     <p class="links"><a href="https://www.nadiaessadaescoladedanca.com.br/" target="_blank" rel="noopener">Site</a>

@@ -57,7 +57,7 @@ export default [
     ['Preparação: parta do bras bas.', 'Execução: eleve os braços arredondados até a altura do estômago.', 'Finalização: mãos na linha do esterno, separadas por um palmo, cotovelos sustentados.'],
     ['Ombros baixos, escápulas largas.'],
     ['Levantar os ombros junto com os braços.', 'Deixar os cotovelos caírem.'],
-    { sin: ['1ª posição de braços', 'first position arms'], f: F }),
+    { sin: ['1ª posição de braços', 'first position arms', 'positions des bras', 'posições dos braços'], f: F }),
 
   P('segunda-posicao-bracos', 'Segunda posição de braços', 'seconde bras', 'segônd brá', 'I', 'Posições e fundamentos',
     'Braços abertos para os lados, levemente arredondados e um pouco à frente do corpo, com as mãos um pouco abaixo da linha dos ombros.',

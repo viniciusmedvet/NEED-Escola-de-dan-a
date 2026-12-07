@@ -64,7 +64,7 @@ export function ligarPlayer(raiz: HTMLElement): void {
     player = new YT.Player(alvo, {
       host: 'https://www.youtube-nocookie.com',
       videoId: box.dataset.yt,
-      playerVars: { start: ini, end: fim || undefined, autoplay: 1, playsinline: 1, rel: 0, modestbranding: 1, mute: 1 },
+      playerVars: { start: ini, end: fim || undefined, autoplay: 1, playsinline: 1, rel: 0, mute: 1, origin: location.origin },
       events: {
         onReady: (e: any) => { e.target.setPlaybackRate(config.velocidade); e.target.playVideo(); },
         onStateChange: (e: any) => {
