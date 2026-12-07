@@ -1,10 +1,11 @@
 # NEED – Passos de Dança
 
-App (PWA) da **Nadia Essada Escola de Dança** (Londrina/PR) para consulta de passos de **Balé Clássico, Jazz e Dança Contemporânea** pelo nome, com **demonstração animada do professor da modalidade** (gerada no aparelho, gratuita e offline), explicação didática por fases e legenda sincronizada com o movimento. O app não mostra vídeos do YouTube: os vídeos servem só como **gabarito interno** para conferir as animações.
+App (PWA) da **Nadia Essada Escola de Dança** (Londrina/PR) para consulta de passos de **Balé Clássico, Jazz e Dança Contemporânea** pelo nome, com **demonstração animada do professor da modalidade** (gerada no aparelho, gratuita e offline), explicação didática por fases e legenda sincronizada com o movimento. Repositório: https://github.com/viniciusmedvet/NEED-Escola-de-dan-a (até a v0.4.1 o app ficava na pasta `need/` do repositório canalespecialistas, mantida como backup).
+
+O app não mostra vídeos do YouTube: os vídeos servem só como **gabarito interno** para conferir as animações.
 
 ## Rodar
 ```bash
-cd need
 npm install
 npm run data      # monta public/data/*.json a partir de data/src (fichas + animações)
 npm run auditar   # auditoria dos 234 passos (roda também dentro do build e no CI)
@@ -52,3 +53,8 @@ npm run auditar -- --isentar bale/en-dehors:giro --motivo "verbete de direção,
 Uma isenção só vale para a regra citada, exige motivo e fica registrada em `data/auditoria-animacoes.json`.
 
 Outros relatórios em `audit/`: cobertura do catálogo e vídeos de referência.
+
+## Deploy (Vercel, plano gratuito)
+`vercel.json` já traz tudo: `npm ci`, `npm run build` (dados → auditoria → tsc → vite) e saída em `dist/`, com `sw.js` sem cache para as atualizações do app chegarem.
+- Pelo painel: vercel.com → Add New → Project → importar `viniciusmedvet/NEED-Escola-de-dan-a` (Framework: Vite). Cada push na `main` publica uma versão nova.
+- Pela CLI: `npx vercel deploy --prod`.

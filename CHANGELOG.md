@@ -1,6 +1,11 @@
 # Histórico de versões – NEED Passos de Dança
 
-Cada versão tem uma tag git (`need-vX.Y.Z`). Para voltar a uma versão: `git checkout need-v0.1.0 -- need/`.
+Cada versão tem uma tag git (`need-vX.Y.Z`). Para voltar a uma versão: `git checkout need-v0.1.0 -- .` (até a v0.4.1 o app ficava em `need/` no repositório canalespecialistas, que segue como backup).
+
+## v0.4.2 — repositório próprio
+- O app foi migrado para `viniciusmedvet/NEED-Escola-de-dan-a`, com todo o histórico de versões preservado (os commits e as tags `need-v*` vêm do repositório antigo).
+- Os arquivos agora ficam na raiz do repositório. O CI da auditoria (`.github/workflows/auditoria.yml`) roda em todo push e pull request.
+- Deploy na Vercel (`vercel.json`). O workflow do GitHub Pages não foi trazido.
 
 ## v0.4.1 — descrições técnicas completas e fontes verificadas
 - **Pesquisa de material técnico:** glossários de escolas e universidades, apostila de educação estadual (Connecticut, NSW), glossário clínico de dança (APTA), livro didático aberto (LibreTexts), livros de referência (Gail Grant, Kraines & Pryor, *The Dance Technique of Lester Horton*) e páginas de técnica.

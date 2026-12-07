@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import pkg from './package.json' with { type: 'json' };
 
-// base relativa: funciona no GitHub Pages (/canalespecialistas/) e em domínio próprio
+// base relativa: funciona na Vercel, em subpasta (GitHub Pages) e em domínio próprio
 export default defineConfig({
   base: './',
   define: { __APP_VERSION__: JSON.stringify(pkg.version) },

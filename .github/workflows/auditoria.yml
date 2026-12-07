@@ -1,0 +1,36 @@
+name: NEED – auditoria dos passos
+
+# Confere, a cada mudança no app, se cada passo é real, está completo,
+# se a animação bate com a descrição (fases), se a física é plausível
+# e se a conferência visual carimbada ainda vale (hash da animação).
+# Qualquer ❌ faz o job falhar.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  auditoria:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - run: npm ci
+      - run: npm run data
+      - run: npm run auditar -- --avisos
+      - name: Resumo no job
+        if: always()
+        run: cat audit/passos.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: auditoria-passos
+          path: audit/passos.md
