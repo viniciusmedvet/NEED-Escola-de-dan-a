@@ -57,9 +57,12 @@ for (const id of Object.keys(META)) {
       p.video = yt;
     } else p.video = null;
   }
+  const animPath = path.join(srcDir, 'anim', id + '.mjs');
+  const anims = fs.existsSync(animPath) ? (await import(url.pathToFileURL(animPath) + '?v=' + Date.now())).default : {};
+  for (const p of passos) if (anims[p.id]) p.anim = anims[p.id];
   const doc = { id, ...META[id], fontes: FONTES[id], passos };
   fs.writeFileSync(path.join(out, `${id}.json`), JSON.stringify(doc));
   total += passos.length;
-  console.log(`${id}: ${passos.length} passos (${passos.filter(p => p.video?.status === 'ok').length} com vídeo aprovado)`);
+  console.log(`${id}: ${passos.length} passos (${passos.filter(p => p.video?.status === 'ok').length} com vídeo aprovado, ${passos.filter(p => p.anim).length} animados)`);
 }
 console.log('total', total);
