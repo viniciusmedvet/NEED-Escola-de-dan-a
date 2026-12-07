@@ -29,7 +29,7 @@ const carimbos = fs.existsSync(path.join(raiz, ARQ_CARIMBO)) ? ler(ARQ_CARIMBO) 
 const videos = ler('data/videos.json'), visual = ler('data/auditoria-visual.json');
 
 const REFS = {
-  bale: [...ler('audit/referencias/bale-wikipedia.json').termos, ...ler('audit/referencias/bale-abt.json').termos],
+  bale: [...ler('audit/referencias/bale-wikipedia.json').termos, ...ler('audit/referencias/bale-abt.json').termos, ...ler('audit/referencias/bale-complementar.json').termos],
   jazz: ler('audit/referencias/jazz-checklist.json').termos,
   contemporaneo: ler('audit/referencias/contemporaneo-checklist.json').termos
 };
@@ -213,6 +213,12 @@ for (const m of MODS) {
   for (const r of res.filter(r => r.mod === m)) md += `| ${icone(r)} | ${r.nome} \`${r.id}\` | ${r.conferencia} | ${[...r.erros.map(e => '❌ ' + e), ...r.avisos.map(a => '⚠️ ' + a)].join('<br>') || '—'} |\n`;
 }
 fs.mkdirSync(path.join(raiz, 'audit'), { recursive: true });
+// fontes de referência: quantos passos citam cada uma
+md += '\n## Fontes de referência\n\n| Modalidade | Fonte | Passos que citam |\n|---|---|---|\n';
+for (const m of MODS) {
+  const doc = ler(`public/data/${m}.json`);
+  for (const [k, f] of Object.entries(doc.fontes)) md += `| ${NOME_MOD[m]} | [${f.titulo}](${f.url}) | ${doc.passos.filter(p => (p.fontes || []).includes(k)).length} |\n`;
+}
 fs.writeFileSync(path.join(raiz, 'audit/passos.md'), md);
 const nErr = conta(res, r => r.erros.length > 0);
 console.log(`auditoria: ${res.length} passos · ✅ ${conta(res, r => icone(r) === '✅')} · ⚠️ ${conta(res, r => icone(r) === '⚠️')} · ❌ ${nErr} · relatório em audit/passos.md`);

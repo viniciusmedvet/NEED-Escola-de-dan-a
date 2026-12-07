@@ -1,7 +1,7 @@
 {
   "name": "need-passos-de-danca",
   "private": true,
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "NEED – Passos de Dança: app da Nadia Essada Escola de Dança (Balé, Jazz, Contemporâneo)",
   "type": "module",
   "scripts": {

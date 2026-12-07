@@ -19,6 +19,8 @@ npm run build     # produção (pasta dist/)
 | Animações | `data/src/anim/*.mjs` |
 | Vídeos de referência (internos, não publicados) | `data/videos.json` + vereditos em `data/auditoria-visual.json` |
 | Carimbos da conferência das animações | `data/auditoria-animacoes.json` |
+| Pontos técnicos e erros comuns complementares | `data/src/complementos.mjs` (só preenchem campos vazios) |
+| Fontes cruzadas verificadas por passo | `data/fontes-cruzadas.json` (chaves definidas em `scripts/build-data.mjs`) |
 | Cores e fontes | `src/styles/tokens.css` |
 | Professores | `public/professores/*.svg` |
 

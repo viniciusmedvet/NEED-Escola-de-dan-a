@@ -1,0 +1,599 @@
+{
+ "bale/a-la-quatrieme": [
+  "grant"
+ ],
+ "bale/a-la-seconde": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/arabesque": [
+  "wikt",
+  "lbcc",
+  "ct",
+  "pos-pes",
+  "pos-bracos"
+ ],
+ "bale/arabesque-penchee": [
+  "lbcc"
+ ],
+ "bale/assemble": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/attitude": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/balance": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/balancoire": [
+  "jorgen"
+ ],
+ "bale/battement-degage": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/battement-fondu": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/battement-frappe": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/battement-soutenu": [
+  "lbcc"
+ ],
+ "bale/battement-tendu": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/bras-bas": [
+  "wikt",
+  "pos-bracos"
+ ],
+ "bale/brise": [
+  "wikt"
+ ],
+ "bale/brise-vole": [
+  "jorgen"
+ ],
+ "bale/cambre": [
+  "lbcc"
+ ],
+ "bale/chaines": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/changement": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/chasse": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/coupe": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/coupe-jete-en-tournant": [
+  "grant"
+ ],
+ "bale/croise": [
+  "wikt",
+  "lbcc",
+  "pos-pes"
+ ],
+ "bale/demi-plie": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/demi-pointe": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/developpe": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/ecarte": [
+  "lbcc"
+ ],
+ "bale/echappe-pointes": [
+  "grant"
+ ],
+ "bale/echappe-saute": [
+  "lbcc"
+ ],
+ "bale/efface": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/eleve": [
+  "wikt"
+ ],
+ "bale/en-dedans": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/en-dehors": [
+  "wikt",
+  "lbcc",
+  "pos-pes"
+ ],
+ "bale/en-face": [
+  "lbcc"
+ ],
+ "bale/entrechat-quatre": [
+  "wikt"
+ ],
+ "bale/epaulement": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/failli": [
+  "lbcc"
+ ],
+ "bale/fish-dive": [
+  "jorgen"
+ ],
+ "bale/fouette-a-la-seconde": [
+  "wiki-giros"
+ ],
+ "bale/fouette-adagio": [
+  "wikt"
+ ],
+ "bale/fouette-en-tournant": [
+  "wikt",
+  "wiki-giros"
+ ],
+ "bale/glissade": [
+  "wikt",
+  "lbcc",
+  "ct"
+ ],
+ "bale/grand-assemble-en-tournant": [
+  "grant"
+ ],
+ "bale/grand-battement": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/grand-battement-en-cloche": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/grand-ecart": [
+  "wikt"
+ ],
+ "bale/grand-jete": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/grand-jete-en-tournant": [
+  "lbcc"
+ ],
+ "bale/grand-pas-de-chat": [
+  "grant"
+ ],
+ "bale/grand-plie": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/grand-rond-de-jambe": [
+  "wikt"
+ ],
+ "bale/jete": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/jete-battu": [
+  "grant"
+ ],
+ "bale/pas-couru": [
+  "lbcc"
+ ],
+ "bale/pas-de-basque": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/pas-de-bourree": [
+  "wikt",
+  "lbcc",
+  "ct"
+ ],
+ "bale/pas-de-bourree-couru": [
+  "wikt",
+  "lbcc",
+  "ct"
+ ],
+ "bale/pas-de-chat": [
+  "wikt",
+  "lbcc",
+  "ct"
+ ],
+ "bale/pas-de-valse": [
+  "wikt"
+ ],
+ "bale/pas-marche": [
+  "grant"
+ ],
+ "bale/petit-battement": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/pique-arabesque": [
+  "lbcc"
+ ],
+ "bale/pique-en-dehors": [
+  "wiki-giros"
+ ],
+ "bale/pique-turn-en-dedans": [
+  "lbcc"
+ ],
+ "bale/pirouette-a-la-seconde": [
+  "jorgen",
+  "wikt",
+  "wiki-giros"
+ ],
+ "bale/pirouette-en-arabesque": [
+  "wiki-giros"
+ ],
+ "bale/pirouette-en-attitude": [
+  "wikt",
+  "wiki-giros"
+ ],
+ "bale/pirouette-en-dehors": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/port-de-bras": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/pose": [
+  "grant"
+ ],
+ "bale/primeira-posicao": [
+  "wikt",
+  "pos-pes",
+  "pos-bracos"
+ ],
+ "bale/promenade": [
+  "lbcc"
+ ],
+ "bale/quarta-posicao": [
+  "wikt",
+  "pos-pes",
+  "pos-bracos"
+ ],
+ "bale/quinta-posicao": [
+  "wikt",
+  "lbcc",
+  "pos-pes",
+  "pos-bracos"
+ ],
+ "bale/quinta-posicao-bracos": [
+  "wikt",
+  "pos-bracos"
+ ],
+ "bale/releve": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/releve-pointes": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/retire": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/reverence": [
+  "lbcc"
+ ],
+ "bale/revoltade": [
+  "grant"
+ ],
+ "bale/rond-de-jambe-a-terre": [
+  "wikt"
+ ],
+ "bale/rond-de-jambe-en-l-air": [
+  "wikt"
+ ],
+ "bale/saut-de-basque": [
+  "lbcc"
+ ],
+ "bale/saut-de-chat": [
+  "wikt"
+ ],
+ "bale/saute": [
+  "wikt",
+  "lbcc"
+ ],
+ "bale/segunda-posicao": [
+  "wikt",
+  "lbcc",
+  "pos-pes",
+  "pos-bracos"
+ ],
+ "bale/segunda-posicao-bracos": [
+  "pos-bracos"
+ ],
+ "bale/sexta-posicao": [
+  "pos-pes",
+  "apta"
+ ],
+ "bale/sissonne-simple": [
+  "lbcc"
+ ],
+ "bale/sissonne-tombee": [
+  "grant"
+ ],
+ "bale/soubresaut": [
+  "lbcc"
+ ],
+ "bale/sous-sus": [
+  "lbcc"
+ ],
+ "bale/soutenu-en-tournant": [
+  "lbcc"
+ ],
+ "bale/sur-le-cou-de-pied": [
+  "lbcc"
+ ],
+ "bale/temps-de-cuisse": [
+  "balletwebb"
+ ],
+ "bale/temps-leve-arabesque": [
+  "jorgen"
+ ],
+ "bale/terceira-posicao": [
+  "wikt",
+  "pos-pes",
+  "pos-bracos"
+ ],
+ "bale/terceira-posicao-bracos": [
+  "pos-bracos"
+ ],
+ "bale/tombe": [
+  "lbcc"
+ ],
+ "bale/tour-en-l-air": [
+  "wikt"
+ ],
+ "contemporaneo/arch": [
+  "stolaf"
+ ],
+ "contemporaneo/body-wave": [
+  "wiki-moves"
+ ],
+ "contemporaneo/cartwheel-contemp": [
+  "wiki-cartwheel"
+ ],
+ "contemporaneo/coccyx-balance": [
+  "apta"
+ ],
+ "contemporaneo/coffee-grinder": [
+  "thebreaks"
+ ],
+ "contemporaneo/collapse": [
+  "libretexts"
+ ],
+ "contemporaneo/contraction": [
+  "ct",
+  "libretexts",
+  "apta"
+ ],
+ "contemporaneo/curve": [
+  "stolaf"
+ ],
+ "contemporaneo/deep-lunge": [
+  "nsw"
+ ],
+ "contemporaneo/fall-recovery": [
+  "libretexts",
+  "apta"
+ ],
+ "contemporaneo/flat-back": [
+  "stolaf",
+  "apta",
+  "nsw"
+ ],
+ "contemporaneo/floor-roll": [
+  "letsdance",
+  "mozaik",
+  "nantes"
+ ],
+ "contemporaneo/floor-slide": [
+  "letsdance",
+  "mozaik"
+ ],
+ "contemporaneo/forward-fall": [
+  "mozaik"
+ ],
+ "contemporaneo/head-tail": [
+  "ct"
+ ],
+ "contemporaneo/hinge-contemp": [
+  "apta"
+ ],
+ "contemporaneo/inversao": [
+  "stolaf"
+ ],
+ "contemporaneo/off-balance": [
+  "nantes"
+ ],
+ "contemporaneo/parallel-turn-contemp": [
+  "wiki-giros"
+ ],
+ "contemporaneo/peso-contato": [
+  "libretexts",
+  "wiki-release"
+ ],
+ "contemporaneo/rebound": [
+  "apta"
+ ],
+ "contemporaneo/release": [
+  "libretexts",
+  "wiki-release",
+  "apta"
+ ],
+ "contemporaneo/roll-down": [
+  "pbt"
+ ],
+ "contemporaneo/roll-up": [
+  "pbt"
+ ],
+ "contemporaneo/sautes-paralelos": [
+  "nantes"
+ ],
+ "contemporaneo/shoulder-roll": [
+  "letsdance"
+ ],
+ "contemporaneo/shoulder-stand": [
+  "wiki-sarvangasana",
+  "letsdance"
+ ],
+ "contemporaneo/side-fall": [
+  "mozaik"
+ ],
+ "contemporaneo/spiral-fall": [
+  "letsdance"
+ ],
+ "contemporaneo/spiral-graham": [
+  "ct",
+  "stolaf",
+  "apta"
+ ],
+ "contemporaneo/spiral-turn": [
+  "mozaik"
+ ],
+ "contemporaneo/suspension": [
+  "stolaf"
+ ],
+ "contemporaneo/swing": [
+  "stolaf"
+ ],
+ "contemporaneo/tilt": [
+  "stolaf"
+ ],
+ "contemporaneo/tilt-jump": [
+  "stolaf"
+ ],
+ "contemporaneo/triplet-contemp": [
+  "ct",
+  "stolaf"
+ ],
+ "contemporaneo/weight-shift": [
+  "ct",
+  "stolaf"
+ ],
+ "contemporaneo/x-roll": [
+  "stolaf"
+ ],
+ "jazz/ball-change": [
+  "ct",
+  "apta"
+ ],
+ "jazz/body-roll": [
+  "apta"
+ ],
+ "jazz/cakewalk": [
+  "libretexts",
+  "wiki-cakewalk"
+ ],
+ "jazz/charleston": [
+  "libretexts",
+  "wiki-charleston"
+ ],
+ "jazz/contracao-jazz": [
+  "ct",
+  "apta"
+ ],
+ "jazz/fan-kick": [
+  "apta"
+ ],
+ "jazz/fosse-walk": [
+  "wiki-fosse"
+ ],
+ "jazz/fouette-jazz": [
+  "apta"
+ ],
+ "jazz/grapevine": [
+  "wiki-grapevine"
+ ],
+ "jazz/hinge": [
+  "apta"
+ ],
+ "jazz/isolamento-cabeca": [
+  "wiki-moves"
+ ],
+ "jazz/jazz-chaine": [
+  "apta"
+ ],
+ "jazz/jazz-chasse": [
+  "apta"
+ ],
+ "jazz/jazz-hands": [
+  "wiki-jazzhands",
+  "apta"
+ ],
+ "jazz/jazz-kick": [
+  "ct",
+  "apta"
+ ],
+ "jazz/jazz-leap": [
+  "apta"
+ ],
+ "jazz/jazz-lunge": [
+  "apta"
+ ],
+ "jazz/jazz-pas-de-bourree": [
+  "ct",
+  "apta"
+ ],
+ "jazz/jazz-run": [
+  "ct"
+ ],
+ "jazz/jazz-walk": [
+  "ct"
+ ],
+ "jazz/kick-ball-change": [
+  "ct"
+ ],
+ "jazz/pencil-turn": [
+  "ct"
+ ],
+ "jazz/pivot-turn": [
+  "ct"
+ ],
+ "jazz/shimmy": [
+  "wiki-shimmy",
+  "apta"
+ ],
+ "jazz/shorty-george": [
+  "wiki-shorty"
+ ],
+ "jazz/sissonne-jazz": [
+  "apta"
+ ],
+ "jazz/stag-leap": [
+  "apta"
+ ],
+ "jazz/suzie-q": [
+  "wiki-suzieq"
+ ],
+ "jazz/toe-touch": [
+  "apta"
+ ],
+ "jazz/tour-jete-jazz": [
+  "apta"
+ ],
+ "jazz/triplet-jazz": [
+  "ct"
+ ]
+}

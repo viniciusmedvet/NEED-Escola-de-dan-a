@@ -43,7 +43,7 @@ export default [
     ['Preparação: fique em pé com os pés juntos.', 'Execução: alinhe dedos e calcanhares apontando para a frente.', 'Finalização: joelhos apontando para a frente, sobre o segundo dedo.'],
     ['Peso distribuído nos três apoios do pé.'],
     ['Deixar os joelhos virarem para dentro.'],
-    { sin: ['paralela', 'parallel', '6ª posição'], f: ['wiki'] }),
+    { sin: ['paralela', 'parallel', '6ª posição', 'sixth position'], f: ['wiki'] }),
 
   P('bras-bas', 'Bras bas (posição preparatória)', 'braços baixos', 'brá bá', 'I', 'Posições e fundamentos',
     'Posição preparatória dos braços: braços arredondados baixos, à frente das coxas, mãos próximas sem se tocar, cotovelos levemente afastados do corpo.',

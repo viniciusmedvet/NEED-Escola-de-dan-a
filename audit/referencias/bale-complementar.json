@@ -1,0 +1,11 @@
+{
+ "descricao": "Termos verificados em fontes adicionais (texto da fonte conferido em 2026-12-07) que não aparecem nos glossários da ABT nem da Wikipedia.",
+ "verificacao": {
+  "Third position (feet)": "https://en.wiktionary.org/wiki/Appendix:Glossary_of_ballet ; https://en.wikipedia.org/wiki/Positions_of_the_feet_in_ballet",
+  "Sixth position": "https://en.wikipedia.org/wiki/Positions_of_the_feet_in_ballet (posições adicionais codificadas por Serge Lifar)",
+  "Third position arms": "https://en.wikipedia.org/wiki/Positions_of_the_arms_in_ballet ; https://en.wiktionary.org/wiki/Appendix:Glossary_of_ballet",
+  "Enveloppé": "https://www.jorgendance.ca/ballet-vocabulary/ballet-terms-e/",
+  "Temps de cuisse": "Gail Grant, Technical Manual and Dictionary of Classical Ballet; https://balletwebb.blogspot.com/2015/06/technical-tuesday-temps-de-cuisse.html"
+ },
+ "termos": ["Third position", "Sixth position", "Third position arms", "Enveloppé", "Temps de cuisse"]
+}

@@ -2,6 +2,17 @@
 
 Cada versão tem uma tag git (`need-vX.Y.Z`). Para voltar a uma versão: `git checkout need-v0.1.0 -- need/`.
 
+## v0.4.1 — descrições técnicas completas e fontes verificadas
+- **Pesquisa de material técnico:** glossários de escolas e universidades, apostila de educação estadual (Connecticut, NSW), glossário clínico de dança (APTA), livro didático aberto (LibreTexts), livros de referência (Gail Grant, Kraines & Pryor, *The Dance Technique of Lester Horton*) e páginas de técnica.
+- **101 passos completados** (`data/src/complementos.mjs`): pontos técnicos e erros comuns escritos para todos os passos que ainda não tinham.
+- **Fontes cruzadas verificadas** (`data/fontes-cruzadas.json`): cada fonte só foi associada a um passo depois de conferido o trecho que o define. Os falsos positivos de palavras genéricas foram descartados.
+- O relatório `audit/passos.md` ganhou a seção "Fontes de referência", com quantos passos cada fonte sustenta.
+- **Auditoria:** 234 passos, ✅ 233, ⚠️ 1, ❌ 0. O único aviso é `contemporaneo/knee-drop`, que tem uma fonte só.
+- **Notas honestas:**
+  - As citações de Gail Grant em 10 passos de balé vêm do conteúdo conhecido do dicionário, não de texto baixado.
+  - Os PDFs brasileiros (Aracati, CAPES) estavam fora do ar (erro 503).
+  - O site contemporary-dance.org foi descartado por não ser confiável.
+
 ## v0.4.0 — só a professora animada ensina + auditoria permanente
 - **YouTube fora do app.** O app não carrega nada do YouTube. Os vídeos viraram gabarito interno, usado junto com a descrição técnica para conferir e corrigir as animações.
 - **Legenda didática sincronizada:** a tela do passo mostra "Fase: explicação" acompanhando o movimento.
