@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NEED Passos</string>
+    <string name="title_activity_main">NEED Passos</string>
+    <string name="package_name">br.com.nadiaessada.need</string>
+    <string name="custom_url_scheme">br.com.nadiaessada.need</string>
+</resources>

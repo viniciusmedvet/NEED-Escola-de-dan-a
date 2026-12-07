@@ -54,6 +54,15 @@ Uma isenção só vale para a regra citada, exige motivo e fica registrada em `d
 
 Outros relatórios em `audit/`: cobertura do catálogo e vídeos de referência.
 
+## App Android (APK, roda inteiro no celular)
+
+O app é empacotado com [Capacitor](https://capacitorjs.com) e não precisa de internet nem de servidor.
+
+- **Baixar:** página *Releases* do repositório, arquivo `NEED-Passos-vX.Y.Z.apk`. Abra o arquivo no celular e permita "instalar apps desta fonte".
+- **Gerar uma versão nova:** suba a versão no `package.json`, registre no `CHANGELOG.md` e faça push na `main`. O workflow `android.yml` roda a auditoria, compila e publica a release `need-vX.Y.Z` com o APK.
+- **Local** (precisa de Android SDK e Node 24): `npm run android`, depois `cd android && ./gradlew assembleRelease`.
+- **Assinatura:** segredos do GitHub `NEED_KEYSTORE_BASE64` (o arquivo `.jks` em base64) e `NEED_KEYSTORE_PASSWORD`, com o alias `need`. Guarde a chave com cuidado: sem ela, as atualizações exigem desinstalar o app antes.
+
 ## Deploy (Vercel, plano gratuito)
 `vercel.json` já traz tudo: `npm ci`, `npm run build` (dados → auditoria → tsc → vite) e saída em `dist/`, com `sw.js` sem cache para as atualizações do app chegarem.
 - Pelo painel: vercel.com → Add New → Project → importar `viniciusmedvet/NEED-Escola-de-dan-a` (Framework: Vite). Cada push na `main` publica uma versão nova.

@@ -1,0 +1,109 @@
+name: NEED – APK Android
+
+# Gera o aplicativo Android (APK) que roda inteiro no celular, sem internet.
+# - Todo push na main: compila, passa pela auditoria (npm run build) e guarda o APK.
+# - Se a versão do package.json ainda não tem release, cria a release need-vX.Y.Z
+#   com o APK anexado, para baixar direto no celular.
+# Assinatura: segredos NEED_KEYSTORE_BASE64 e NEED_KEYSTORE_PASSWORD.
+# Sem eles o APK sai com chave de teste (funciona, mas cada build tem chave diferente).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Versão
+        id: v
+        run: echo "versao=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
+
+      - name: Build web + auditoria dos passos
+        run: |
+          npm ci
+          npm run build
+
+      - name: Copiar o app para o projeto Android
+        run: npx cap sync android
+
+      - name: Chave de assinatura
+        env:
+          KS: ${{ secrets.NEED_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KS" ]; then
+            echo "$KS" | base64 -d > "$RUNNER_TEMP/need-release.jks"
+            echo "NEED_KEYSTORE_PATH=$RUNNER_TEMP/need-release.jks" >> "$GITHUB_ENV"
+            echo "Assinando com a chave oficial do NEED."
+          else
+            echo "::warning::Sem o segredo NEED_KEYSTORE_BASE64: APK assinado com chave de teste."
+          fi
+
+      - name: Compilar APK
+        working-directory: android
+        env:
+          NEED_KEYSTORE_PASSWORD: ${{ secrets.NEED_KEYSTORE_PASSWORD }}
+          NEED_KEY_PASSWORD: ${{ secrets.NEED_KEYSTORE_PASSWORD }}
+          NEED_KEY_ALIAS: need
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon
+          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/NEED-Passos-v${{ steps.v.outputs.versao }}.apk"
+          ls -lh "$GITHUB_WORKSPACE"/NEED-Passos-*.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NEED-Passos-v${{ steps.v.outputs.versao }}
+          path: NEED-Passos-*.apk
+
+      - name: Já existe release desta versão?
+        id: rel
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "need-v${{ steps.v.outputs.versao }}" >/dev/null 2>&1; then
+            echo "existe=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "existe=0" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publicar release com o APK
+        if: github.ref == 'refs/heads/main' && steps.rel.outputs.existe == '0'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: need-v${{ steps.v.outputs.versao }}
+          name: NEED Passos de Dança v${{ steps.v.outputs.versao }}
+          target_commitish: ${{ github.sha }}
+          files: NEED-Passos-*.apk
+          body: |
+            **Como instalar no Android**
+            1. No celular, toque em `NEED-Passos-v${{ steps.v.outputs.versao }}.apk` (abaixo, em Assets) para baixar.
+            2. Abra o arquivo baixado. Se o Android pedir, permita "instalar apps desta fonte".
+            3. Pronto: o app roda inteiro no celular, sem internet.
+
+            Novidades: veja o CHANGELOG.md.

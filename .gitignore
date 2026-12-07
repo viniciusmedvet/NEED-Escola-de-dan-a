@@ -2,3 +2,8 @@ node_modules
 dist
 public/data
 .DS_Store
+
+# chave de assinatura do APK (nunca no repositório)
+*.jks
+*.keystore
+chave-assinatura/

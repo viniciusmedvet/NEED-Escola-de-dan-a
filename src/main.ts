@@ -1,12 +1,34 @@
+// fontes embutidas no app (só o subconjunto latino, que cobre o português): nada vem da internet
+import '@fontsource/montserrat/latin-700.css';
+import '@fontsource/montserrat/latin-800.css';
+import '@fontsource/poppins/latin-400.css';
+import '@fontsource/poppins/latin-500.css';
+import '@fontsource/poppins/latin-600.css';
 import './styles/tokens.css';
 import './styles/app.css';
 import Fuse from 'fuse.js';
+import { Capacitor } from '@capacitor/core';
 import type { Modalidade, ModalidadeId, Passo } from './types';
 import { config, salvar, aplicar, alternarFavorito, registrarRecente, limparDados } from './settings';
 import { htmlDemo, ligarDemo } from './demo';
 import { registerSW } from 'virtual:pwa-register';
 
-registerSW({ immediate: true });
+const NATIVO = Capacitor.isNativePlatform();
+
+// No app instalado (APK) os arquivos já estão no aparelho: não precisa de service worker.
+// Na versão web ele continua guardando o app para uso offline.
+if (!NATIVO) registerSW({ immediate: true });
+
+// No app nativo, os links externos (site, Instagram, WhatsApp) abrem fora do app,
+// no navegador ou no aplicativo correspondente.
+if (NATIVO) {
+  document.addEventListener('click', ev => {
+    const a = (ev.target as HTMLElement | null)?.closest?.('a[href^="http"]') as HTMLAnchorElement | null;
+    if (!a) return;
+    ev.preventDefault();
+    window.location.href = a.href;
+  });
+}
 aplicar();
 
 const MODS: { id: ModalidadeId; nome: string; frase: string }[] = [

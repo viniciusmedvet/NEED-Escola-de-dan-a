@@ -29,16 +29,9 @@ export default defineConfig({
         ]
       },
       workbox: {
-        // só o "casco" e os dados ficam no aparelho; vídeos são sempre online
+        // tudo fica no aparelho: casco, dados, fontes e ilustrações
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
-        navigateFallback: 'index.html',
-        runtimeCaching: [
-          {
-            urlPattern: /^https:\/\/fonts\.(googleapis|gstatic)\.com\//,
-            handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'fonts', expiration: { maxEntries: 20 } }
-          }
-        ]
+        navigateFallback: 'index.html'
       }
     })
   ]

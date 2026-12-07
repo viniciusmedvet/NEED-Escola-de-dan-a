@@ -2,6 +2,16 @@
 
 Cada versão tem uma tag git (`need-vX.Y.Z`). Para voltar a uma versão: `git checkout need-v0.1.0 -- .` (até a v0.4.1 o app ficava em `need/` no repositório canalespecialistas, que segue como backup).
 
+## v0.5.0 — aplicativo Android que roda inteiro no celular
+- **App nativo (APK) com Capacitor 9.** O build web vai empacotado dentro do APK (`android/`). Os 234 passos, as animações, as ilustrações e as fontes ficam no aparelho. Não usa servidor nem internet.
+- **Fontes embutidas** (Montserrat e Poppins via `@fontsource`, só o subconjunto latino). O Google Fonts saiu, então nem a versão web depende mais da internet.
+- No APK o service worker fica desligado, porque os arquivos já estão no aparelho. Os links externos (site, Instagram, WhatsApp) abrem fora do app.
+- **Ícones e tela de abertura** do Android gerados a partir do ícone e do logo da escola (`assets/`, `@capacitor/assets`).
+- **Versão única:** o `versionName` e o `versionCode` do APK vêm do `package.json` (0.5.0 → 500).
+- **Compilação automática** (`.github/workflows/android.yml`): todo push na main roda o build com a auditoria e compila o APK. Se a versão é nova, cria a release `need-vX.Y.Z` com o APK anexado.
+- **Assinatura:** a chave oficial fica fora do repositório (segredos `NEED_KEYSTORE_BASE64` e `NEED_KEYSTORE_PASSWORD`). Sem ela, o APK sai assinado com uma chave de teste.
+- A versão web (PWA) continua existindo, para iPhone ou para uso pelo navegador.
+
 ## v0.4.2 — repositório próprio
 - O app foi migrado para `viniciusmedvet/NEED-Escola-de-dan-a`, com todo o histórico de versões preservado (os commits e as tags `need-v*` vêm do repositório antigo).
 - Os arquivos agora ficam na raiz do repositório. O CI da auditoria (`.github/workflows/auditoria.yml`) roda em todo push e pull request.
