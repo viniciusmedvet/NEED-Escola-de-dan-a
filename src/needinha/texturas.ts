@@ -35,14 +35,23 @@ export function texturaRosto(): THREE.CanvasTexture {
   g.fillStyle = sq; g.fillRect(0, H * 0.74, W, H * 0.26);
   // bochechas bem rosadas, como na ilustração
   for (const s of [-1, 1]) {
-    const [x, y] = P(s * 0.62, 0.36);
-    const rg = g.createRadialGradient(x, y, 2, x, y, 50);
-    rg.addColorStop(0, 'rgba(246,128,146,.62)'); rg.addColorStop(1, 'rgba(246,128,146,0)');
-    g.fillStyle = rg; g.beginPath(); g.ellipse(x, y, 58, 38, 0, 0, Math.PI * 2); g.fill();
+    const [x, y] = P(s * 0.6, 0.38);
+    const rg = g.createRadialGradient(x, y, 4, x, y, 72);
+    rg.addColorStop(0, 'rgba(245,118,138,.72)'); rg.addColorStop(0.55, 'rgba(245,118,138,.35)'); rg.addColorStop(1, 'rgba(245,118,138,0)');
+    g.fillStyle = rg; g.beginPath(); g.ellipse(x, y, 80, 58, 0, 0, Math.PI * 2); g.fill();
   }
+  { const [x, y] = P(0, 0.29); const rg = g.createRadialGradient(x, y, 1, x, y, 16); rg.addColorStop(0, 'rgba(245,130,140,.45)'); rg.addColorStop(1, 'rgba(245,130,140,0)'); g.fillStyle = rg; g.beginPath(); g.arc(x, y, 18, 0, Math.PI * 2); g.fill(); }
+  // sombreado suave na raiz do nariz, entre os olhos (profundidade)
+  for (const s of [-1, 1]) { const [x, y] = P(s * 0.17, 0.02); const rg = g.createRadialGradient(x, y, 2, x, y, 24); rg.addColorStop(0, 'rgba(205,140,120,.22)'); rg.addColorStop(1, 'rgba(205,140,120,0)'); g.fillStyle = rg; g.beginPath(); g.ellipse(x, y, 16, 28, 0, 0, Math.PI * 2); g.fill(); }
+  // sombra suave sob o nariz e no sulco até a boca
+  { const [x, y] = P(0, 0.36); const rg = g.createRadialGradient(x, y, 2, x, y, 26); rg.addColorStop(0, 'rgba(205,130,110,.35)'); rg.addColorStop(1, 'rgba(205,130,110,0)'); g.fillStyle = rg; g.beginPath(); g.ellipse(x, y, 30, 18, 0, 0, Math.PI * 2); g.fill(); }
+  // sombra suave em arco marcando o queixinho
+  { const [x, y] = P(0, 0.76); const rg = g.createRadialGradient(x, y, 4, x, y, 26); rg.addColorStop(0, 'rgba(215,150,130,.16)'); rg.addColorStop(1, 'rgba(215,150,130,0)'); g.fillStyle = rg; g.beginPath(); g.ellipse(x, y, 30, 10, 0, 0, Math.PI * 2); g.fill(); }
+  // queixo levemente rosado
+  { const [x, y] = P(0, 0.88); const rg = g.createRadialGradient(x, y, 2, x, y, 40); rg.addColorStop(0, 'rgba(245,140,140,.25)'); rg.addColorStop(1, 'rgba(245,140,140,0)'); g.fillStyle = rg; g.beginPath(); g.ellipse(x, y, 44, 30, 0, 0, Math.PI * 2); g.fill(); }
   // sombra suave em volta dos olhos (dá profundidade às órbitas)
   for (const s of [-1, 1]) {
-    const [x, y] = P(s * 0.37, 0.1);
+    const [x, y] = P(s * 0.43, 0.03);
     const rg = g.createRadialGradient(x, y, 30, x, y, 70);
     rg.addColorStop(0, 'rgba(200,130,110,.18)'); rg.addColorStop(1, 'rgba(200,130,110,0)');
     g.fillStyle = rg; g.beginPath(); g.ellipse(x, y, 74, 74, 0, 0, Math.PI * 2); g.fill();
@@ -55,44 +64,73 @@ export function texturaIris(): THREE.CanvasTexture {
   const w = 512, h = 256, { c, g } = tela(w, h);
   const cx = w * 0.25, cy = h * 0.5, px = w / (2 * Math.PI);
   g.fillStyle = '#fbfbfd'; g.fillRect(0, 0, w, h);
-  const ri = 1.05 * px, rp = 0.5 * px;
+  const ri = 1.02 * px, rix = 0.94 * px, rp = 0.52 * px;
   const ir = g.createLinearGradient(0, cy - ri, 0, cy + ri);
   ir.addColorStop(0, '#2a140a'); ir.addColorStop(0.5, '#5b331c'); ir.addColorStop(0.85, '#a8703f'); ir.addColorStop(1, '#c08850');
-  g.fillStyle = ir; g.beginPath(); g.ellipse(cx, cy, ri, ri, 0, 0, Math.PI * 2); g.fill();
+  g.fillStyle = ir; g.beginPath(); g.ellipse(cx, cy, rix, ri, 0, 0, Math.PI * 2); g.fill();
   g.strokeStyle = '#24110a'; g.lineWidth = 5; g.stroke();
-  g.fillStyle = '#140804'; g.beginPath(); g.ellipse(cx, cy + 4, rp, rp * 1.05, 0, 0, Math.PI * 2); g.fill();
+  g.fillStyle = '#140804'; g.beginPath(); g.ellipse(cx, cy + 4, rp * 0.9, rp * 1.05, 0, 0, Math.PI * 2); g.fill();
   // raios da íris
   g.strokeStyle = 'rgba(210,150,90,.35)'; g.lineWidth = 2;
   for (let a = 0; a < Math.PI * 2; a += 0.35) { g.beginPath(); g.moveTo(cx + Math.cos(a) * rp * 1.1, cy + Math.sin(a) * rp * 1.1); g.lineTo(cx + Math.cos(a) * ri * 0.92, cy + Math.sin(a) * ri * 0.92); g.stroke(); }
   g.fillStyle = '#ffffff';
-  g.beginPath(); g.ellipse(cx - ri * 0.32, cy - ri * 0.36, ri * 0.3, ri * 0.33, 0, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.ellipse(cx - ri * 0.3, cy - ri * 0.34, ri * 0.34, ri * 0.36, 0, 0, Math.PI * 2); g.fill();
   g.beginPath(); g.ellipse(cx + ri * 0.36, cy + ri * 0.42, ri * 0.13, ri * 0.13, 0, 0, Math.PI * 2); g.fill();
   g.fillStyle = 'rgba(255,255,255,.6)'; g.beginPath(); g.ellipse(cx + ri * 0.15, cy - ri * 0.5, ri * 0.07, ri * 0.07, 0, 0, Math.PI * 2); g.fill();
   return textura(c);
 }
 
-/** expressão da boca: sorriso (-1 triste … +1 sorrindo) e abertura (0 fechada … 1 gritando) */
+/** expressão da boca: sorriso (-1 triste … +1 sorrindo) e abertura (0 fechada … 1 bem aberta).
+    Aberta, segue a ilustração: sorriso largo com a fileira de dentes de cima, língua e lábio inferior rosado. */
 export function desenharBoca(g: CanvasRenderingContext2D, sorriso: number, abertura: number) {
   const w = g.canvas.width, h = g.canvas.height;
   g.clearRect(0, 0, w, h);
-  const cx = w / 2, cy = h * 0.42;
-  const larg = w * (0.2 + 0.12 * Math.max(0, sorriso) - 0.03 * abertura);
-  const canto = -sorriso * h * 0.12;               // cantos sobem quando sorri
-  const centroSup = cy + (sorriso > 0 ? h * 0.02 : -h * 0.01) - abertura * h * 0.05;
-  const centroInf = cy + h * 0.04 + abertura * h * 0.42;
+  const cx = w / 2, cy = h * 0.2;
+  const larg = w * (0.2 + 0.16 * Math.max(0, sorriso) + 0.03 * abertura);
+  const canto = -sorriso * h * 0.1;                       // cantos sobem quando sorri
   if (abertura < 0.08) {
-    g.strokeStyle = '#7a2c30'; g.lineWidth = h * 0.045; g.lineCap = 'round';
-    g.beginPath(); g.moveTo(cx - larg, cy + canto); g.quadraticCurveTo(cx, cy + (sorriso * h * 0.2), cx + larg, cy + canto); g.stroke();
+    g.strokeStyle = '#a5464c'; g.lineWidth = h * 0.05; g.lineCap = 'round';
+    g.beginPath(); g.moveTo(cx - larg * 0.85, cy + canto); g.quadraticCurveTo(cx, cy + sorriso * h * 0.18, cx + larg * 0.85, cy + canto); g.stroke();
+    // covinhas nos cantos
+    g.lineWidth = h * 0.025; g.strokeStyle = 'rgba(190,110,100,.6)';
+    for (const s of [-1, 1]) { g.beginPath(); g.arc(cx + s * larg * 0.9, cy + canto - h * 0.02, h * 0.05, s > 0 ? -0.6 : Math.PI - 0.4, s > 0 ? 0.6 : Math.PI + 0.6); g.stroke(); }
     return;
   }
-  // boca aberta: lábios, dentes de cima e língua
-  const forma = () => { g.beginPath(); g.moveTo(cx - larg, cy + canto); g.quadraticCurveTo(cx, centroSup - Math.max(0, -sorriso) * h * 0.1, cx + larg, cy + canto); g.bezierCurveTo(cx + larg * 0.7, centroInf + h * 0.1, cx - larg * 0.7, centroInf + h * 0.1, cx - larg, cy + canto); g.closePath(); };
-  forma(); g.fillStyle = '#8e2f36'; g.fill();
-  g.save(); forma(); g.clip();
-  g.fillStyle = '#ffffff'; g.fillRect(cx - larg, centroSup - h * 0.2, larg * 2, h * 0.08 + h * 0.2 * Math.min(1, abertura * 2) * 0.35);
-  g.fillStyle = '#e57c86'; g.beginPath(); g.ellipse(cx, centroInf + h * 0.12, larg * 0.6, h * 0.16, 0, 0, Math.PI * 2); g.fill();
+  const topo = cy + Math.max(0, sorriso) * h * 0.02;      // lábio de cima quase reto
+  const fundo = cy + h * (0.12 + 0.62 * abertura);        // lábio de baixo em "D"
+  const contorno = () => {
+    g.beginPath();
+    g.moveTo(cx - larg, cy + canto);
+    g.bezierCurveTo(cx - larg * 0.5, topo - h * 0.02, cx + larg * 0.5, topo - h * 0.02, cx + larg, cy + canto);
+    g.bezierCurveTo(cx + larg * 0.85, fundo, cx - larg * 0.85, fundo, cx - larg, cy + canto);
+    g.closePath();
+  };
+  contorno();
+  const fundoBoca = g.createLinearGradient(0, topo, 0, fundo);
+  fundoBoca.addColorStop(0, '#5a1418'); fundoBoca.addColorStop(1, '#8e2a33');
+  g.fillStyle = fundoBoca; g.fill();
+  g.save(); contorno(); g.clip();
+  // língua
+  g.fillStyle = '#ec8c95'; g.beginPath(); g.ellipse(cx + larg * 0.05, fundo - h * 0.04, larg * 0.5, h * 0.17 * Math.min(1, abertura * 2), 0, 0, Math.PI * 2); g.fill();
+  // fileira de dentes de cima (branca, levemente sombreada)
+  const alturaDentes = h * (0.1 + 0.12 * Math.min(1, abertura * 1.6));
+  const dentes = g.createLinearGradient(0, topo, 0, topo + alturaDentes);
+  dentes.addColorStop(0, '#ffffff'); dentes.addColorStop(1, '#eef0f3');
+  g.fillStyle = dentes;
+  g.beginPath();
+  g.moveTo(cx - larg, cy + canto - h * 0.02);
+  g.bezierCurveTo(cx - larg * 0.5, topo - h * 0.04, cx + larg * 0.5, topo - h * 0.04, cx + larg, cy + canto - h * 0.02);
+  g.lineTo(cx + larg * 0.8, cy + canto + alturaDentes * 0.6);
+  g.bezierCurveTo(cx + larg * 0.4, topo + alturaDentes * 1.05, cx - larg * 0.4, topo + alturaDentes * 1.05, cx - larg * 0.8, cy + canto + alturaDentes * 0.6);
+  g.closePath(); g.fill();
+  g.strokeStyle = 'rgba(180,180,190,.35)'; g.lineWidth = 1.5;
+  for (let k = -2; k <= 2; k++) { const x = cx + k * larg * 0.24; g.beginPath(); g.moveTo(x, topo + h * 0.01); g.lineTo(x, topo + alturaDentes * 0.85); g.stroke(); }
   g.restore();
-  forma(); g.strokeStyle = '#6e2228'; g.lineWidth = h * 0.03; g.stroke();
+  // lábio de baixo rosado e linha do lábio de cima
+  g.strokeStyle = '#e48a91'; g.lineWidth = h * 0.06; g.lineCap = 'round';
+  g.beginPath(); g.moveTo(cx - larg * 0.8, cy + canto + h * 0.06); g.bezierCurveTo(cx - larg * 0.5, fundo + h * 0.035, cx + larg * 0.5, fundo + h * 0.035, cx + larg * 0.8, cy + canto + h * 0.06); g.stroke();
+  g.strokeStyle = '#b5545b'; g.lineWidth = h * 0.028;
+  contorno(); g.stroke();
 }
 
 /** linha do cabelo (latitude em rad a partir do topo) para cada longitude a partir da frente */

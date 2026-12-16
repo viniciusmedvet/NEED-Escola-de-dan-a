@@ -2,6 +2,18 @@
 
 Cada versão tem uma tag git (`need-vX.Y.Z`). Para voltar a uma versão: `git checkout need-v0.1.0 -- .` (até a v0.4.1 o app ficava em `need/` no repositório canalespecialistas, que segue como backup).
 
+## v0.7.1 — rosto da Needinha fiel à ilustração
+- **Formato do rosto** (`formaRosto`, em `src/needinha/personagem.ts`): rosto redondo com bochechas cheias, maxilar que afina um pouco e testa levemente abaulada.
+  - Queixinho com pequena saliência e uma depressão suave acima dele.
+  - Entrada entre os olhos (raiz do nariz) e ponte nasal discreta, para dar profundidade.
+- **Proporções medidas na ilustração:** olhos na altura do meio do rosto, maiores, afastados e virados para a frente. O nariz e a boca ficaram mais abaixo.
+- **Olhos:** cílios pretos grossos com "asinha" e cílios inferiores. A pálpebra não "pesa" mais sobre a íris e a íris mostra um pouco de branco nos cantos.
+- **Sem cara de brava:** sobrancelhas em arco suave e simétrico. A expressão "séria" agora é concentrada e serena.
+- **Sorriso da ilustração:** largo, mostrando a fileira de dentes de cima, com língua e lábio inferior rosado, nas expressões alegre e muito feliz.
+- **Bochechas e nariz:** bochechas maiores e mais rosadas, narizinho delicado com a ponta rosada.
+- Cabelo, roupas, orelhas, braços, mãos e corpo foram mantidos, como pedido.
+- Auditoria 3D: rodadas 1 a 8 sem problemas (89.856 quadros).
+
 ## v0.7.0 — Needinha refeita: corpo de criança, rosto expressivo e auditoria 3D
 - **Movimentos idênticos ao protótipo.** A Needinha é o esqueleto do protótipo em escala de criança (`CRIANCA = emEscala(ADULTO, 0,62)`, em `src/boneco.ts`), com a cabeça grande da ilustração (raio de 11,5 cm, o maior que ainda deixa os braços em quinta passarem). Os ângulos de pés, pernas, tronco, braços e cabeça são os mesmos.
 - O salto, o deslocamento, os deslizes em cm (costelas, cabeça, ombros) e os volumes de contato com o chão passaram a ser proporcionais ao corpo.

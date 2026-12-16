@@ -1,6 +1,6 @@
 # Auditoria 3D da Needinha
 
-Gerado por `scripts/auditar-3d.mjs` em 2026-12-16 08:59.
+Gerado por `scripts/auditar-3d.mjs` em 2026-12-16 16:34.
 Regras: mesmos ângulos do protótipo, chão, flutuação, colisões (mão/braço × cabeça, mão × tronco, perna × perna), enquadramento e expressões (séria, alegre, muito feliz).
 
 ## Rodada 1 — vista frente

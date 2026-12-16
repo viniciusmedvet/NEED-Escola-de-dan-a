@@ -22,9 +22,9 @@ export interface Expressao {
   /** 0 = boca fechada … 1 = bem aberta (grito) */ abre: number;
 }
 export const EXPRESSOES: Record<string, Expressao> = {
-  seria:      { olho: 0.1, sobr: 0.55, ergue: -0.25, sorriso: 0.12, abre: 0 },    // concentrada, foco na técnica
-  alegre:     { olho: 0.08, sobr: 0, ergue: 0.2, sorriso: 0.85, abre: 0 },        // sorriso de boca fechada
-  muitoFeliz: { olho: 0.02, sobr: -0.1, ergue: 0.5, sorriso: 1, abre: 0.85 },     // sorriso aberto (como na ilustração)
+  seria:      { olho: 0.06, sobr: 0.05, ergue: 0.05, sorriso: 0.4, abre: 0 },    // concentrada, mas serena (nunca brava)    // concentrada, foco na técnica
+  alegre:     { olho: 0.03, sobr: 0, ergue: 0.25, sorriso: 0.95, abre: 0.55 },      // sorriso mostrando os dentes (como na ilustração)
+  muitoFeliz: { olho: 0.02, sobr: 0, ergue: 0.45, sorriso: 1, abre: 0.85 },     // sorriso bem aberto
   serena:     { olho: 0.92, sobr: -0.2, ergue: 0.1, sorriso: 0.5, abre: 0 },
   triste:     { olho: 0.35, sobr: -1, ergue: 0.3, sorriso: -0.8, abre: 0 },
   brava:      { olho: 0.25, sobr: 1, ergue: -0.4, sorriso: -0.5, abre: 0.12 },
@@ -72,6 +72,46 @@ function base(xAprox: THREE.Vector3, y: THREE.Vector3, alvo: THREE.Quaternion) {
 }
 /** ponto na superfície da cabeça unitária: lon (+ = esquerda da personagem), lat (+ = abaixo do equador) */
 const naCabeca = (lon: number, lat: number, r = 1) => new THREE.Vector3(Math.sin(lon) * Math.cos(lat) * r, -Math.sin(lat) * r, Math.cos(lon) * Math.cos(lat) * r);
+/** formato do rosto da Needinha (ilustração): testa ampla, bochechas cheias e arredondadas,
+    maxilar estreitando para um queixo pequeno. Recebe um ponto da esfera unitária. */
+export function formaRosto(x: number, y: number, z: number): [number, number, number] {
+  let X = x, Y = y * 0.97, Z = z * 0.95;
+  const t = THREE.MathUtils.clamp((-y - 0.2) / 0.8, 0, 1), sm = t * t * (3 - 2 * t);
+  X *= 1.03 * (1 - 0.13 * sm);                         // rosto redondo; maxilar afina pouco até o queixo
+  if (z < 0) Z *= 1 - 0.12 * sm;
+  const frente = Math.max(0, z);
+  // queixinho: pequena saliência arredondada na frente, embaixo…
+  const queixo = Math.exp(-((x / 0.22) ** 2 + ((y + 0.82) / 0.15) ** 2)) * frente;
+  Z += 0.085 * queixo; Y -= 0.035 * queixo;
+  // …e uma leve depressão logo acima, que separa o queixo da boca (como na ilustração)
+  const sulco = Math.exp(-((x / 0.3) ** 2 + ((y + 0.64) / 0.07) ** 2)) * frente;
+  Z -= 0.025 * sulco;
+  for (const s of [-1, 1]) {                           // bochechas fofas
+    const g = Math.exp(-(((x - s * 0.58) / 0.34) ** 2 + ((y + 0.42) / 0.32) ** 2)) * frente;
+    X += s * 0.09 * g; Z += 0.06 * g; Y -= 0.02 * g;
+  }
+  const testa = Math.exp(-((x / 0.6) ** 2 + ((y - 0.35) / 0.35) ** 2)) * frente;
+  Z += 0.03 * testa;                                   // testa levemente abaulada
+  // entrada suave entre os olhos (raiz do nariz) e ponte nasal discreta logo abaixo:
+  // dá a profundidade do rosto da ilustração (olhos levemente encaixados, nariz projetado)
+  const raiz = Math.exp(-((x / 0.15) ** 2 + ((y - 0.0) / 0.13) ** 2)) * frente;
+  Z -= 0.06 * raiz;
+  const ponte = Math.exp(-((x / 0.07) ** 2 + ((y + 0.2) / 0.1) ** 2)) * frente;
+  Z += 0.025 * ponte;
+  return [X, Y, Z];
+}
+/** ponto na superfície do rosto (já com o formato) a partir de lon/lat */
+const naFace = (lon: number, lat: number, r = 1) => { const p = naCabeca(lon, lat, 1); return new THREE.Vector3(...formaRosto(p.x, p.y, p.z)).multiplyScalar(r); };
+function deformar(geo: THREE.BufferGeometry, escala = 1) {
+  const p = geo.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i) / escala, y = p.getY(i) / escala, z = p.getZ(i) / escala;
+    const [X, Y, Z] = formaRosto(x, y, z);
+    p.setXYZ(i, X * escala, Y * escala, Z * escala);
+  }
+  geo.computeVertexNormals();
+}
+
 /** orienta um objeto para "olhar" para fora da cabeça no ponto dado */
 function naSuperficie(o: THREE.Object3D, p: THREE.Vector3) {
   const Z = p.clone().normalize();
@@ -346,16 +386,9 @@ export class Needinha {
     _cabelo[estilo] ??= texturaCabelo(estilo);
     this.rosto.scale.setScalar(R);
     this.cabeca.add(this.rosto);
-    // crânio com bochechas mais cheias embaixo
-    const geo = new THREE.SphereGeometry(1, 56, 36);
-    const p = geo.attributes.position;
-    for (let i = 0; i < p.count; i++) {
-      const x = p.getX(i), y = p.getY(i), z = p.getZ(i);
-      const bochecha = y < 0 ? 1 + 0.05 * Math.sin(-y * Math.PI) * Math.max(0, z) : 1;
-      const queixo = y < -0.6 ? 1 - 0.1 * (-y - 0.6) : 1;
-      p.setXYZ(i, x * bochecha * queixo, y * 0.95, z * 0.97 * bochecha);
-    }
-    geo.computeVertexNormals();
+    // cabeça no formato do rosto da ilustração
+    const geo = new THREE.SphereGeometry(1, 72, 48);
+    deformar(geo);
     const cranio = new THREE.Mesh(geo, mat(_rosto, { roughness: 0.55 }));
     this.rosto.add(cranio);
     const cab = new THREE.Mesh(ESFERA, new THREE.MeshStandardMaterial({ map: _cabelo[estilo]!, alphaTest: 0.5, roughness: 0.42 }));
@@ -367,44 +400,49 @@ export class Needinha {
     const cilio = mat('#1b0f0a', { roughness: 0.5 });
     for (const s of [-1, 1]) {
       const g = new THREE.Group();
-      naSuperficie(g, naCabeca(s * 0.37, 0.12, 0.88));
-      const globo = new THREE.Mesh(ESFERA, mat(_iris, { roughness: 0.15 }));
-      globo.scale.set(0.24, 0.33, 0.2); // a frente (+z) da esfera é u = 0,25 da textura: centro da íris
+      // proporções medidas na ilustração: olhos na altura do meio do rosto, afastados e virados para a frente
+      naSuperficie(g, naFace(s * 0.43, 0.03, 0.86));
+      g.rotateY(-s * 0.22);
+      const globo = new THREE.Mesh(ESFERA, mat(_iris, { roughness: 0.12 }));
+      globo.scale.set(0.255, 0.29, 0.19); // a frente (+z) da esfera é u = 0,25 da textura: centro da íris
       g.add(globo);
       const palp = new THREE.Group();
       const casca = new THREE.Mesh(new THREE.SphereGeometry(1, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2), peleClara);
-      casca.scale.set(0.255, 0.345, 0.215); palp.add(casca);
-      const linha = new THREE.Mesh(new THREE.TorusGeometry(1, 0.11, 8, 28, Math.PI), cilio);
-      linha.scale.set(0.258, 0.215, 0.3); linha.rotation.x = Math.PI / 2; palp.add(linha);
-      for (const k of [0, 1]) {
-        const c = new THREE.Mesh(new THREE.ConeGeometry(0.022, 0.12, 6), cilio);
-        c.position.set(s * (0.25 + k * 0.03), 0.03 + k * 0.05, 0.02); c.rotation.z = -s * (1.1 + k * 0.4);
+      casca.scale.set(0.268, 0.302, 0.2); palp.add(casca);
+      const linha = new THREE.Mesh(new THREE.TorusGeometry(1, 0.17, 8, 32, Math.PI), cilio);
+      linha.scale.set(0.272, 0.205, 0.26); linha.rotation.x = Math.PI / 2; palp.add(linha);
+      // "asinha" dos cílios no canto de fora
+      for (const k of [0, 1, 2]) {
+        const c = new THREE.Mesh(new THREE.ConeGeometry(0.03 - k * 0.006, 0.16 - k * 0.025, 6), cilio);
+        c.position.set(s * (0.26 + k * 0.012), 0.05 + k * 0.045, 0.03 - k * 0.02); c.rotation.z = -s * (1.0 + k * 0.35);
         palp.add(c);
       }
       g.add(palp);
+      // cílios inferiores, finos e castanhos
+      const inf = new THREE.Mesh(new THREE.TorusGeometry(1, 0.05, 6, 24, Math.PI * 0.8), mat('#6b3a26', { roughness: 0.6 }));
+      inf.scale.set(0.245, 0.28, 0.2); inf.rotation.z = Math.PI * 1.1; inf.position.z = 0.06; g.add(inf);
       this.rosto.add(g);
       this.olhos.push({ grupo: g, palpebra: palp, lado: s });
       // sobrancelha: tubo fino arqueado
-      const curva = new THREE.CatmullRomCurve3([new THREE.Vector3(-0.17, -0.02, 0), new THREE.Vector3(0, 0.03, 0.01), new THREE.Vector3(0.17, -0.01, 0)]);
+      const curva = new THREE.CatmullRomCurve3([new THREE.Vector3(-0.17, -0.02, 0), new THREE.Vector3(0, 0.035, 0.01), new THREE.Vector3(0.18, -0.025, 0)]);
       const sob = new THREE.Group();
       const incl = new THREE.Group(); incl.name = 'incl'; sob.add(incl);
-      const tubo = new THREE.Mesh(new THREE.TubeGeometry(curva, 12, 0.028, 6), mat('#4e2a18', { roughness: 0.7 }));
+      const tubo = new THREE.Mesh(new THREE.TubeGeometry(curva, 14, 0.022, 6), mat('#6a3a22', { roughness: 0.7 }));
       tubo.scale.x = s; incl.add(tubo);
-      naSuperficie(sob, naCabeca(s * 0.37, -0.31, 1.005));
+      naSuperficie(sob, naFace(s * 0.42, -0.42, 1.005));
       sob.userData.base = sob.position.clone();
       this.rosto.add(sob);
       this.sobrancelhas.push(sob);
     }
     // narizinho
-    const nariz = bola(1, mat('#f2c2ac', { roughness: 0.6 }), ESFERA); nariz.scale.set(0.07, 0.05, 0.05);
-    nariz.position.copy(naCabeca(0, 0.3, 0.985)); this.rosto.add(nariz);
+    // narizinho arredondado com a ponta rosada (como na ilustração)
+    const nariz = bola(1, mat('#f7c3ae', { roughness: 0.45 }), ESFERA); nariz.scale.set(0.07, 0.05, 0.045);
+    nariz.position.copy(naFace(0, 0.3, 0.99)); this.rosto.add(nariz);
     // boca: retalho da superfície com textura redesenhada quando a expressão muda
     const cv = document.createElement('canvas'); cv.width = 256; cv.height = 128;
     const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
-    const bocaGeo = new THREE.SphereGeometry(1.004, 24, 12, Math.PI / 2 - 0.42, 0.84, Math.PI / 2 + 0.3, 0.42);
-    // retalho com a mesma deformação das bochechas
-    const bp = bocaGeo.attributes.position;
-    for (let i = 0; i < bp.count; i++) { const x = bp.getX(i), y = bp.getY(i), z = bp.getZ(i); const b = 1 + 0.05 * Math.sin(-y * Math.PI) * Math.max(0, z); bp.setXYZ(i, x * b, y * 0.95, z * 0.97 * b); }
+    const bocaGeo = new THREE.SphereGeometry(1.005, 32, 16, Math.PI / 2 - 0.5, 1.0, Math.PI / 2 + 0.46, 0.44);
+    deformar(bocaGeo, 1.005); // segue o formato do rosto
     const boca = new THREE.Mesh(bocaGeo, new THREE.MeshStandardMaterial({ map: tex, transparent: true, roughness: 0.5, polygonOffset: true, polygonOffsetFactor: -2 }));
     this.rosto.add(boca);
     this.boca = { g: cv.getContext('2d')!, tex, chave: '' };
@@ -462,7 +500,7 @@ export class Needinha {
       const pis = this.piscadinha && Math.sign(this.piscadinha) === o.lado ? 1 : 0;
       const fecha = Math.min(1, Math.max(e.olho, pisc, pis));
       // pálpebra: aberta fica recolhida para cima; fechada cobre o globo
-      o.palpebra.rotation.x = THREE.MathUtils.lerp(-0.78, 0.42, fecha);
+      o.palpebra.rotation.x = THREE.MathUtils.lerp(-1.12, 0.42, fecha);
     }
     for (let i = 0; i < 2; i++) {
       const s = this.sobrancelhas[i], lado = this.olhos[i].lado;
