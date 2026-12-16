@@ -2,6 +2,32 @@
 
 Cada versão tem uma tag git (`need-vX.Y.Z`). Para voltar a uma versão: `git checkout need-v0.1.0 -- .` (até a v0.4.1 o app ficava em `need/` no repositório canalespecialistas, que segue como backup).
 
+## v0.6.0 — Needinha em 3D apresentando os passos dentro da escola
+- **A Needinha, mascote da NEED, agora apresenta os 234 passos em 3D** (three.js/WebGL). Ela usa o mesmo esqueleto e os mesmos quadros-chave auditados (`src/boneco.ts`), então todas as animações continuam valendo.
+- **Personagem** (`src/needinha/personagem.ts`, `texturas.ts`), modelada a partir das ilustrações da escola (`referencias/needinha/`):
+  - rosto com olhos grandes castanhos com brilho, cílios, bochechas rosadas e sorriso;
+  - cabelo com risca no meio e linha do cabelo recortada acima das orelhas;
+  - tronco contínuo que acompanha a pelve e o peito.
+- **Figurinos:**
+  - balé: coque com laço rosa, collant, tutu de tule em 3 camadas, meia e sapatilhas com fitas;
+  - jazz: rabo de cavalo com elástico roxo que balança com o movimento, top preto, jogger e tênis;
+  - contemporâneo: coque baixo, collant verde-água, saia fluida e pés descalços.
+- **Salas da escola** (`src/needinha/salas.ts`), recriadas a partir das fotos (`referencias/escola/`):
+  - **Consagro** (balé): frase "Senhor! A ti consagro a minha dança", certificados, porta de madeira, treliça com refletores;
+  - **Rosa** (jazz): parede rosa com barras duplas, piso de madeira, cortinas, relógio;
+  - **Grande** (contemporâneo): logo NEED com a bailarina, faixa rosa, barras móveis, placas "NEED" e "DANCA".
+  - Em todas: piso, ventiladores e espelho de verdade, em que a Needinha aparece refletida.
+- **Câmera 360°:** arrastar gira em volta dela e olha de cima ou de baixo; dois dedos aproximam; botões Frente, 3/4, Lado e Costas. Nos passos na barra, a câmera fica do lado livre.
+- **Tela "Conheça a Needinha"** (`#/needinha`): giro 360°, troca de figurino e de sala, giro automático e vistas de cima e de baixo.
+- **Folha de modelo 3D** (`referencias/needinha/folha-de-modelo-3d.png`): os 3 figurinos em 8 ângulos do corpo e 5 do rosto.
+- Os retratos da Needinha substituem os bonecos antigos nos cartões das modalidades.
+- **Economia:**
+  - o 3D carrega só na tela do passo, em módulo separado;
+  - um único contexto WebGL é reaproveitado;
+  - em aparelhos modestos, menos pixels e espelho mais leve;
+  - a animação para fora da tela;
+  - opção nas Configurações para voltar ao desenho em SVG, que também é usado automaticamente sem WebGL.
+
 ## v0.5.0 — aplicativo Android que roda inteiro no celular
 - **App nativo (APK) com Capacitor 9.** O build web vai empacotado dentro do APK (`android/`). Os 234 passos, as animações, as ilustrações e as fontes ficam no aparelho. Não usa servidor nem internet.
 - **Fontes embutidas** (Montserrat e Poppins via `@fontsource`, só o subconjunto latino). O Google Fonts saiu, então nem a versão web depende mais da internet.

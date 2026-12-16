@@ -70,9 +70,9 @@ const FONTES = {
 };
 
 const META = {
-  bale: { nome: 'Balé Clássico', slogan: 'Técnica, postura e leveza para todas as idades.', professor: { nome: 'Professora de Balé', figurino: 'collant rosa, saia de tule, meia-calça e sapatilhas de ponta, coque' } },
-  jazz: { nome: 'Jazz', slogan: 'Energia, estilo e movimento.', professor: { nome: 'Professor de Jazz', figurino: 'regata roxa, calça jazz preta e tênis de jazz' } },
-  contemporaneo: { nome: 'Dança Contemporânea', slogan: 'Expressão, liberdade e conexão.', professor: { nome: 'Professora de Contemporâneo', figurino: 'vestido fluido verde-água e pés descalços' } }
+  bale: { nome: 'Balé Clássico', slogan: 'Técnica, postura e leveza para todas as idades.', professor: { nome: 'Needinha', figurino: 'coque com laço rosa, collant rosa, tutu de tule, meia-calça e sapatilhas' } },
+  jazz: { nome: 'Jazz', slogan: 'Energia, estilo e movimento.', professor: { nome: 'Needinha', figurino: 'rabo de cavalo com elástico roxo, top preto, calça jogger preta e tênis' } },
+  contemporaneo: { nome: 'Dança Contemporânea', slogan: 'Expressão, liberdade e conexão.', professor: { nome: 'Needinha', figurino: 'coque baixo, collant verde-água, saia fluida e pés descalços' } }
 };
 
 let total = 0;

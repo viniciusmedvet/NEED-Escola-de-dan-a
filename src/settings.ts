@@ -3,6 +3,7 @@ export interface Config {
   fonte: number;          // px
   velocidade: number;     // 0.5 | 0.75 | 1
   repetir: boolean;
+  demo3d: boolean;       // Needinha em 3D (false = desenho esquemático, mais econômico)
   idioma: 'original' | 'pt';
   inicial: '' | 'bale' | 'jazz' | 'contemporaneo';
   favoritos: string[];
@@ -11,7 +12,7 @@ export interface Config {
 
 const KEY = 'need-config-v1';
 const padrao: Config = {
-  tema: 'claro', fonte: 16, velocidade: 1, repetir: true,
+  tema: 'claro', fonte: 16, velocidade: 1, repetir: true, demo3d: true,
   idioma: 'original', inicial: '', favoritos: [], recentes: []
 };
 

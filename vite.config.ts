@@ -10,7 +10,7 @@ export default defineConfig({
   plugins: [
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icons/*.png', 'icons/*.svg', 'professores/*.svg'],
+      includeAssets: ['icons/*.png', 'icons/*.svg', 'needinha/*.png'],
       manifest: {
         name: 'NEED – Passos de Dança',
         short_name: 'NEED Passos',

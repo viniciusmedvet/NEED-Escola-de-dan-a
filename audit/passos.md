@@ -1,4 +1,4 @@
-# Auditoria dos passos — 2026-12-07
+# Auditoria dos passos — 2026-12-16
 
 Gerado por `npm run auditar` (roda em todo build e no CI). Para cada passo confere: **é real** (glossários + fontes), **está completo** (descrição, fases, técnica, erros), **a animação faz o que a descrição diz** (medido no motor do app), **física plausível** e **conferência visual carimbada** (animação × vídeo de referência × fases; volta a pendente se a animação mudar).
 

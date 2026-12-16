@@ -43,7 +43,7 @@ const indices = new Map<ModalidadeId, Fuse<{ p: Passo }>>();
 
 const esc = (s = '') => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const sem = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-const img = (id: ModalidadeId) => `${import.meta.env.BASE_URL}professores/${id}.svg`;
+const img = (id: ModalidadeId) => `${import.meta.env.BASE_URL}needinha/${id}.png`;
 
 function carregar(id: ModalidadeId): Promise<Modalidade> {
   if (!cache.has(id)) {
@@ -97,6 +97,7 @@ async function telaInicio(): Promise<void> {
       <img src="${img(m.id)}" alt="" width="96" height="144" />
       <span><b>${m.nome}</b><small>${m.frase}</small><em id="n-${m.id}">ver passos →</em></span></a>`).join('')}
   </section>
+  <a class="needinha-card" href="#/needinha"><img src="${import.meta.env.BASE_URL}needinha/bale.png" alt="" width="90" height="120" /><span><b>Conheça a Needinha</b><small>A mascote da NEED em 3D: gire 360° e veja os figurinos.</small><em>abrir →</em></span></a>
   ${recentes.length ? `<section class="bloco"><h2>Vistos recentemente</h2><ul class="lista" id="recentes"></ul></section>` : ''}
   <footer class="rodape"><img class="logo-rodape" src="logo-nadia-essada.png" alt="" width="134" height="75" /><br/><b>Nadia Essada Escola de Dança</b><br/>Dance. Viva. Transforme.</footer>`;
 
@@ -215,6 +216,7 @@ function telaConfig(): void {
     <label>Tamanho do texto<input type="range" name="fonte" min="14" max="22" step="1" value="${config.fonte}" /></label>
     <label>Velocidade inicial da demonstração<select name="velocidade">${['0.5', '0.75', '1'].map(v => opt(v, String(config.velocidade), v + 'x')).join('')}</select></label>
     <label class="linha"><input type="checkbox" name="repetir" ${config.repetir ? 'checked' : ''} /> Repetir o passo automaticamente</label>
+    <label class="linha"><input type="checkbox" name="demo3d" ${config.demo3d ? 'checked' : ''} /> Needinha em 3D nas salas da escola (desligue para economizar bateria)</label>
     <label>Nome dos passos<select name="idioma">${opt('original', config.idioma, 'Original (francês / inglês)')}${opt('pt', config.idioma, 'Tradução em português primeiro')}</select></label>
     <label>Abrir o app em<select name="inicial">${opt('', config.inicial, 'Início')}${MODS.map(m => opt(m.id, config.inicial, m.nome)).join('')}</select></label>
     <button type="button" class="btn-sec" id="limpar">Limpar favoritos e histórico</button>
@@ -237,6 +239,7 @@ function telaConfig(): void {
     config.fonte = Number(d.get('fonte'));
     config.velocidade = Number(d.get('velocidade'));
     config.repetir = d.get('repetir') === 'on';
+    config.demo3d = d.get('demo3d') === 'on';
     config.idioma = d.get('idioma') as any;
     config.inicial = d.get('inicial') as any;
     salvar();
@@ -262,6 +265,7 @@ async function rota(): Promise<void> {
   else if (h[0] === 'bale' || h[0] === 'jazz' || h[0] === 'contemporaneo') await telaModalidade(h[0]);
   else if (h[0] === 'favoritos') await telaFavoritos();
   else if (h[0] === 'config') telaConfig();
+  else if (h[0] === 'needinha') { marcarTab('inicio'); app.innerHTML = '<div class="carregando-tela">Chamando a Needinha…</div>'; const { telaNeedinha } = await import('./needinha/pagina'); pararDemo = telaNeedinha(app); }
   else await telaInicio();
   app.focus({ preventScroll: true });
 }
