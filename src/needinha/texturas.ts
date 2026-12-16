@@ -25,73 +25,74 @@ const P = (lon: number, lat: number): [number, number] => [FRENTE + lon * PX, H 
 export const PELE = '#f7d3bf';
 export const CABELO = '#5b3322';
 
-/** rosto no estilo da ilustração: olhos grandes castanhos com brilho, cílios, bochechas rosadas, sorriso aberto */
+/** pele do rosto: bochechas rosadas e sombreados suaves. Olhos, sobrancelhas e boca são peças à parte (expressões). */
 export function texturaRosto(): THREE.CanvasTexture {
   const { c, g } = tela();
   g.fillStyle = PELE;
   g.fillRect(0, 0, W, H);
-  // leve sombreado no queixo/pescoço
-  const sq = g.createLinearGradient(0, H * 0.72, 0, H);
+  const sq = g.createLinearGradient(0, H * 0.74, 0, H);
   sq.addColorStop(0, 'rgba(214,150,120,0)'); sq.addColorStop(1, 'rgba(214,150,120,.35)');
-  g.fillStyle = sq; g.fillRect(0, H * 0.72, W, H * 0.28);
-
-  // bochechas
+  g.fillStyle = sq; g.fillRect(0, H * 0.74, W, H * 0.26);
+  // bochechas bem rosadas, como na ilustração
   for (const s of [-1, 1]) {
-    const [x, y] = P(s * 0.6, 0.36);
-    const rg = g.createRadialGradient(x, y, 2, x, y, 46);
-    rg.addColorStop(0, 'rgba(244,135,150,.55)'); rg.addColorStop(1, 'rgba(244,135,150,0)');
-    g.fillStyle = rg; g.beginPath(); g.ellipse(x, y, 52, 34, 0, 0, Math.PI * 2); g.fill();
+    const [x, y] = P(s * 0.62, 0.36);
+    const rg = g.createRadialGradient(x, y, 2, x, y, 50);
+    rg.addColorStop(0, 'rgba(246,128,146,.62)'); rg.addColorStop(1, 'rgba(246,128,146,0)');
+    g.fillStyle = rg; g.beginPath(); g.ellipse(x, y, 58, 38, 0, 0, Math.PI * 2); g.fill();
   }
-  // olhos
+  // sombra suave em volta dos olhos (dá profundidade às órbitas)
   for (const s of [-1, 1]) {
-    const [x, y] = P(s * 0.37, 0.12);
-    const rx = 42, ry = 52;
-    // esclera discreta
-    g.fillStyle = '#ffffff';
-    g.beginPath(); g.ellipse(x, y + 1, rx + 4, ry + 2, 0, 0, Math.PI * 2); g.fill();
-    // íris castanha com degradê
-    const ir = g.createLinearGradient(x, y - ry, x, y + ry);
-    ir.addColorStop(0, '#2a150c'); ir.addColorStop(0.55, '#5a3520'); ir.addColorStop(1, '#a06a3e');
-    g.fillStyle = ir; g.beginPath(); g.ellipse(x, y + 2, rx, ry, 0, 0, Math.PI * 2); g.fill();
-    // pupila
-    g.fillStyle = '#1a0c06'; g.beginPath(); g.ellipse(x, y + 4, rx * 0.5, ry * 0.52, 0, 0, Math.PI * 2); g.fill();
-    // brilhos
-    g.fillStyle = '#ffffff';
-    g.beginPath(); g.ellipse(x - s * 2 - 14, y - 19, 15, 17, 0, 0, Math.PI * 2); g.fill();
-    g.beginPath(); g.ellipse(x + 15, y + 22, 7, 7, 0, 0, Math.PI * 2); g.fill();
-    g.fillStyle = 'rgba(255,255,255,.55)';
-    g.beginPath(); g.ellipse(x + 8, y - 16, 3, 3, 0, 0, Math.PI * 2); g.fill();
-    // pálpebra superior e cílios
-    g.strokeStyle = '#1b0f0a'; g.lineCap = 'round';
-    g.lineWidth = 9;
-    g.beginPath(); g.ellipse(x, y + 4, rx + 6, ry + 3, 0, Math.PI * 1.08, Math.PI * 1.92); g.stroke();
-    g.lineWidth = 4;
-    const ext = x + s * (rx + 4);
-    g.beginPath(); g.moveTo(ext, y - 22); g.quadraticCurveTo(ext + s * 12, y - 32, ext + s * 20, y - 30); g.stroke();
-    g.beginPath(); g.moveTo(ext - s * 8, y - 33); g.quadraticCurveTo(ext + s * 2, y - 45, ext + s * 11, y - 45); g.stroke();
-    // linha inferior suave
-    g.strokeStyle = 'rgba(120,70,50,.45)'; g.lineWidth = 2;
-    g.beginPath(); g.ellipse(x, y + 3, rx + 1, ry + 2, 0, Math.PI * 0.2, Math.PI * 0.8); g.stroke();
-    // sobrancelha
-    const [bx, by] = P(s * 0.38, -0.3);
-    g.strokeStyle = '#6b3d26'; g.lineWidth = 5;
-    g.beginPath(); g.moveTo(bx - s * 26, by + 6); g.quadraticCurveTo(bx, by - 8, bx + s * 26, by + 2); g.stroke();
+    const [x, y] = P(s * 0.37, 0.1);
+    const rg = g.createRadialGradient(x, y, 30, x, y, 70);
+    rg.addColorStop(0, 'rgba(200,130,110,.18)'); rg.addColorStop(1, 'rgba(200,130,110,0)');
+    g.fillStyle = rg; g.beginPath(); g.ellipse(x, y, 74, 74, 0, 0, Math.PI * 2); g.fill();
   }
-  // nariz
-  const [nx, ny] = P(0, 0.35);
-  g.strokeStyle = 'rgba(200,120,95,.7)'; g.lineWidth = 3;
-  g.beginPath(); g.arc(nx, ny, 7, Math.PI * 0.15, Math.PI * 0.85); g.stroke();
-  // sorriso aberto
-  const [mx, my] = P(0, 0.5);
-  g.fillStyle = '#9c3b3f';
-  g.beginPath(); g.moveTo(mx - 30, my - 4); g.quadraticCurveTo(mx, my + 34, mx + 30, my - 4); g.quadraticCurveTo(mx, my + 4, mx - 30, my - 4); g.fill();
-  g.fillStyle = '#ffffff';
-  g.beginPath(); g.moveTo(mx - 24, my - 2); g.quadraticCurveTo(mx, my + 8, mx + 24, my - 2); g.quadraticCurveTo(mx, my + 3, mx - 24, my - 2); g.fill();
-  g.fillStyle = '#e8838b';
-  g.beginPath(); g.ellipse(mx, my + 17, 12, 6, 0, 0, Math.PI * 2); g.fill();
-  g.strokeStyle = '#7a2c30'; g.lineWidth = 3;
-  g.beginPath(); g.moveTo(mx - 30, my - 4); g.quadraticCurveTo(mx, my + 34, mx + 30, my - 4); g.stroke();
   return textura(c);
+}
+
+/** íris do olho 3D: grande, castanha, com pupila e dois brilhos (u = 0,25 é o centro do olhar) */
+export function texturaIris(): THREE.CanvasTexture {
+  const w = 512, h = 256, { c, g } = tela(w, h);
+  const cx = w * 0.25, cy = h * 0.5, px = w / (2 * Math.PI);
+  g.fillStyle = '#fbfbfd'; g.fillRect(0, 0, w, h);
+  const ri = 1.05 * px, rp = 0.5 * px;
+  const ir = g.createLinearGradient(0, cy - ri, 0, cy + ri);
+  ir.addColorStop(0, '#2a140a'); ir.addColorStop(0.5, '#5b331c'); ir.addColorStop(0.85, '#a8703f'); ir.addColorStop(1, '#c08850');
+  g.fillStyle = ir; g.beginPath(); g.ellipse(cx, cy, ri, ri, 0, 0, Math.PI * 2); g.fill();
+  g.strokeStyle = '#24110a'; g.lineWidth = 5; g.stroke();
+  g.fillStyle = '#140804'; g.beginPath(); g.ellipse(cx, cy + 4, rp, rp * 1.05, 0, 0, Math.PI * 2); g.fill();
+  // raios da íris
+  g.strokeStyle = 'rgba(210,150,90,.35)'; g.lineWidth = 2;
+  for (let a = 0; a < Math.PI * 2; a += 0.35) { g.beginPath(); g.moveTo(cx + Math.cos(a) * rp * 1.1, cy + Math.sin(a) * rp * 1.1); g.lineTo(cx + Math.cos(a) * ri * 0.92, cy + Math.sin(a) * ri * 0.92); g.stroke(); }
+  g.fillStyle = '#ffffff';
+  g.beginPath(); g.ellipse(cx - ri * 0.32, cy - ri * 0.36, ri * 0.3, ri * 0.33, 0, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.ellipse(cx + ri * 0.36, cy + ri * 0.42, ri * 0.13, ri * 0.13, 0, 0, Math.PI * 2); g.fill();
+  g.fillStyle = 'rgba(255,255,255,.6)'; g.beginPath(); g.ellipse(cx + ri * 0.15, cy - ri * 0.5, ri * 0.07, ri * 0.07, 0, 0, Math.PI * 2); g.fill();
+  return textura(c);
+}
+
+/** expressão da boca: sorriso (-1 triste … +1 sorrindo) e abertura (0 fechada … 1 gritando) */
+export function desenharBoca(g: CanvasRenderingContext2D, sorriso: number, abertura: number) {
+  const w = g.canvas.width, h = g.canvas.height;
+  g.clearRect(0, 0, w, h);
+  const cx = w / 2, cy = h * 0.42;
+  const larg = w * (0.2 + 0.12 * Math.max(0, sorriso) - 0.03 * abertura);
+  const canto = -sorriso * h * 0.12;               // cantos sobem quando sorri
+  const centroSup = cy + (sorriso > 0 ? h * 0.02 : -h * 0.01) - abertura * h * 0.05;
+  const centroInf = cy + h * 0.04 + abertura * h * 0.42;
+  if (abertura < 0.08) {
+    g.strokeStyle = '#7a2c30'; g.lineWidth = h * 0.045; g.lineCap = 'round';
+    g.beginPath(); g.moveTo(cx - larg, cy + canto); g.quadraticCurveTo(cx, cy + (sorriso * h * 0.2), cx + larg, cy + canto); g.stroke();
+    return;
+  }
+  // boca aberta: lábios, dentes de cima e língua
+  const forma = () => { g.beginPath(); g.moveTo(cx - larg, cy + canto); g.quadraticCurveTo(cx, centroSup - Math.max(0, -sorriso) * h * 0.1, cx + larg, cy + canto); g.bezierCurveTo(cx + larg * 0.7, centroInf + h * 0.1, cx - larg * 0.7, centroInf + h * 0.1, cx - larg, cy + canto); g.closePath(); };
+  forma(); g.fillStyle = '#8e2f36'; g.fill();
+  g.save(); forma(); g.clip();
+  g.fillStyle = '#ffffff'; g.fillRect(cx - larg, centroSup - h * 0.2, larg * 2, h * 0.08 + h * 0.2 * Math.min(1, abertura * 2) * 0.35);
+  g.fillStyle = '#e57c86'; g.beginPath(); g.ellipse(cx, centroInf + h * 0.12, larg * 0.6, h * 0.16, 0, 0, Math.PI * 2); g.fill();
+  g.restore();
+  forma(); g.strokeStyle = '#6e2228'; g.lineWidth = h * 0.03; g.stroke();
 }
 
 /** linha do cabelo (latitude em rad a partir do topo) para cada longitude a partir da frente */
@@ -162,43 +163,52 @@ export function texturaFios(): THREE.CanvasTexture {
 }
 
 export type Roupa = 'collant' | 'jazz';
-/** altura (m, a partir da pelve) → linha da textura do tronco */
-export const TRONCO_Y0 = -0.13, TRONCO_Y1 = 0.47;
-/** tronco inteiro: collant (decote em U, alças finas) ou, no jazz, calça + barriga de fora + top cropped */
+/** tronco inteiro (u: 0 frente, 0,25 lado esquerdo, 0,5 costas; v: 0 virilha → 1 base do pescoço).
+    collant: decote em U e alças finas; jazz: calça com cós, barriga de fora e top cropped com tela. */
 export function texturaTronco(tipo: Roupa, cor: string): THREE.CanvasTexture {
   const w = 512, h = 512, { c, g } = tela(w, h);
-  const Y = (alt: number) => h * (1 - (alt - TRONCO_Y0) / (TRONCO_Y1 - TRONCO_Y0));
+  const Y = (f: number) => h * (1 - f);
   g.fillStyle = PELE; g.fillRect(0, 0, w, h);
-  // u: 0 = frente, 0,25 = lado esquerdo, 0,5 = costas, 0,75 = lado direito
   const decote = (u: number) => {
-    const d = Math.min(Math.abs(u), Math.abs(u - 1)); // distância da frente
-    const costas = Math.abs(u - 0.5);
-    if (d < 0.14) return 0.31 + 0.03 * (d / 0.14);   // decote da frente
-    if (costas < 0.14) return 0.33 + 0.02 * (costas / 0.14);
-    return 0.37;
+    const d = Math.min(u, 1 - u), costas = Math.abs(u - 0.5);
+    if (d < 0.14) return 0.8 + 0.06 * (d / 0.14);
+    if (costas < 0.14) return 0.83 + 0.04 * (costas / 0.14);
+    return 0.9;
   };
-  const alca = (u: number) => [0.17, 0.33, 0.67, 0.83].some(a => Math.abs(u - a) < 0.022);
+  const alca = (u: number) => [0.165, 0.335, 0.665, 0.835].some(a => Math.abs(u - a) < 0.02);
   for (let x = 0; x < w; x++) {
     const u = x / w;
     if (tipo === 'jazz') {
-      g.fillStyle = '#1c1c21'; g.fillRect(x, Y(0.09), 1, h - Y(0.09));            // calça
-      g.fillStyle = '#1d1d22'; g.fillRect(x, Y(decote(u) + 0.01), 1, Y(0.25) - Y(decote(u) + 0.01)); // top cropped
-      if (alca(u)) g.fillRect(x, 0, 1, Y(0.25));
+      g.fillStyle = '#1c1c21'; g.fillRect(x, Y(0.44), 1, h - Y(0.44));
+      g.fillStyle = '#1d1d22'; g.fillRect(x, Y(decote(u) - 0.02), 1, Y(0.66) - Y(decote(u) - 0.02));
+      if (alca(u)) g.fillRect(x, 0, 1, Y(0.66));
     } else {
-      g.fillStyle = cor;
-      g.fillRect(x, Y(decote(u)), 1, h - Y(decote(u)));
+      g.fillStyle = cor; g.fillRect(x, Y(decote(u)), 1, h - Y(decote(u)));
       if (alca(u)) g.fillRect(x, 0, 1, Y(decote(u)) + 1);
     }
   }
   if (tipo === 'jazz') {
-    g.fillStyle = '#2d2d34'; g.fillRect(0, Y(0.09), w, 10);                       // cós
-    g.fillStyle = 'rgba(255,220,200,.25)';                                          // tela no peito
-    for (let x = 0; x < w; x += 6) for (let y = Y(0.36); y < Y(0.3); y += 6) g.fillRect(x, y, 2, 2);
+    g.fillStyle = '#30303a'; g.fillRect(0, Y(0.44), w, 12);
+    g.fillStyle = '#d9d9df'; for (const u of [0.02, 0.98]) g.fillRect(u * w - 3, Y(0.44) + 12, 6, 40); // cordão
+    g.fillStyle = 'rgba(255,220,200,.28)';
+    for (let x = 0; x < w; x += 6) for (let y = Y(0.86); y < Y(0.76); y += 6) g.fillRect(x, y, 2, 2);
+    g.fillStyle = '#2e2e36'; g.fillRect(0, Y(0.68), w, 8);
   } else {
-    const lg = g.createLinearGradient(0, Y(0.3), 0, Y(0.1));
-    lg.addColorStop(0, 'rgba(255,255,255,.12)'); lg.addColorStop(1, 'rgba(255,255,255,0)');
-    g.fillStyle = lg; g.fillRect(0, Y(0.3), w, Y(0.1) - Y(0.3));
+    const lg = g.createLinearGradient(0, Y(0.8), 0, Y(0.45));
+    lg.addColorStop(0, 'rgba(255,255,255,.14)'); lg.addColorStop(1, 'rgba(255,255,255,0)');
+    g.fillStyle = lg; g.fillRect(0, Y(0.8), w, Y(0.45) - Y(0.8));
+    g.fillStyle = 'rgba(0,0,0,.08)'; g.fillRect(0, Y(0.12), w, 4); // cava da perna
   }
+  return textura(c);
+}
+
+/** tênis: cabedal preto com cadarços brancos */
+export function texturaTenis(): THREE.CanvasTexture {
+  const { c, g } = tela(256, 128);
+  g.fillStyle = '#17171b'; g.fillRect(0, 0, 256, 128);
+  g.strokeStyle = '#e9e9ee'; g.lineWidth = 4;
+  for (let k = 0; k < 5; k++) { const x = 64 - 14 + (k % 2) * 28, y = 22 + k * 12; g.beginPath(); g.moveTo(52, y); g.lineTo(76, y + 6); g.stroke(); void x; }
+  g.fillStyle = 'rgba(255,255,255,.08)'; g.fillRect(0, 96, 256, 32);
   return textura(c);
 }
 

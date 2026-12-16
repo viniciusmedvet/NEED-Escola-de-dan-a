@@ -2,6 +2,39 @@
 
 Cada versão tem uma tag git (`need-vX.Y.Z`). Para voltar a uma versão: `git checkout need-v0.1.0 -- .` (até a v0.4.1 o app ficava em `need/` no repositório canalespecialistas, que segue como backup).
 
+## v0.7.0 — Needinha refeita: corpo de criança, rosto expressivo e auditoria 3D
+- **Movimentos idênticos ao protótipo.** A Needinha é o esqueleto do protótipo em escala de criança (`CRIANCA = emEscala(ADULTO, 0,62)`, em `src/boneco.ts`), com a cabeça grande da ilustração (raio de 11,5 cm, o maior que ainda deixa os braços em quinta passarem). Os ângulos de pés, pernas, tronco, braços e cabeça são os mesmos.
+- O salto, o deslocamento, os deslizes em cm (costelas, cabeça, ombros) e os volumes de contato com o chão passaram a ser proporcionais ao corpo.
+- **Rosto mais fiel à ilustração:**
+  - olhos 3D com íris castanha grande, pupila, dois brilhos e linha grossa de cílios;
+  - pálpebras que piscam a cada 2 a 5 s e fecham;
+  - sobrancelhas que sobem, descem e inclinam;
+  - narizinho, bochechas rosadas e boca redesenhada a cada expressão, da boca fechada ao sorriso aberto com dentes e língua.
+- **Expressões na dança:** sempre séria (concentrada na execução), alegre (preparação) ou muito feliz (saltos, jazz e finalizações). O motor também tem triste, brava, surpresa e grito, para uso futuro.
+- **Roupas refeitas:**
+  - balé: tutu de 4 camadas com barra ondulada, cós, sapatilhas com sola, elástico e fitas, e laço maior;
+  - jazz: top com tela e alças, calça jogger com cós, cordão e punhos, tênis com cadarço e solado;
+  - contemporâneo: saia de tecido que cai com a gravidade nas inversões.
+  - Corpo: tronco de criança e mãos com polegar.
+- **Correções de física no corpo 3D:**
+  - nas posições cruzadas (5ª, sous-sus, détourné), uma perna passa na frente da outra sem atravessar;
+  - as mãos na cintura encostam na superfície do tronco;
+  - o rabo de cavalo virou uma mola estável.
+- **Correções no próprio protótipo** (também valem para o desenho em SVG):
+  - a perna que ia da frente para trás "varria" por dentro e atravessava a outra; agora segue o arco mais curto, pela vertical. Isso só vale para esse caso, então o rond de jambe para fora continua igual;
+  - o pencil turn agora termina em plié com pés juntos e o charleston começa de pés juntos, como pedem as descrições. Os dois foram reconferidos e carimbados.
+- **Auditoria 3D** (`npm run build && npm run auditar:3d`, relatório em `audit/needinha-3d.md`). Cada rodada confere os 234 passos em 48 instantes por passo:
+  - mesmos ângulos do protótipo;
+  - nada atravessa o chão e nada flutua sem salto;
+  - mão e braço não entram na cabeça; mão não entra no tronco; perna não atravessa a outra;
+  - correção de perna de no máximo 15°;
+  - rabo de cavalo estável e saia caindo com a gravidade;
+  - enquadramento da câmera;
+  - só expressões permitidas.
+  - Rodadas 1 a 4 (frente, 3/4, lado, costas) e 5 a 8 (outros instantes): **0 problemas em 89.856 quadros**. Os problemas encontrados nas rodadas anteriores foram corrigidos e auditados de novo.
+- Auditoria visual: prancha com os 234 passos em 3D. Ela revelou a saia "em pé" nas inversões, que foi corrigida e ganhou uma regra automática.
+- Folha de modelo atualizada com os 3 figurinos, 8 ângulos do corpo, 4 do rosto e as 3 expressões.
+
 ## v0.6.0 — Needinha em 3D apresentando os passos dentro da escola
 - **A Needinha, mascote da NEED, agora apresenta os 234 passos em 3D** (three.js/WebGL). Ela usa o mesmo esqueleto e os mesmos quadros-chave auditados (`src/boneco.ts`), então todas as animações continuam valendo.
 - **Personagem** (`src/needinha/personagem.ts`, `texturas.ts`), modelada a partir das ilustrações da escola (`referencias/needinha/`):

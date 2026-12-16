@@ -2,6 +2,7 @@
    nos três figurinos e nas três salas da escola. */
 import type { Anim, Figurino } from '../boneco';
 import { Palco3D, SALA_PADRAO } from './palco';
+import type { EXPRESSOES } from './personagem';
 import { SALAS, type SalaId } from './salas';
 
 // pernas em 1ª posição (en dehors 62°) — mesmos valores do gerador dos passos (data/src/anim/_dsl.mjs)
@@ -24,6 +25,7 @@ export const APRESENTACAO: Anim = {
   ]
 };
 
+const EXPR: [keyof typeof EXPRESSOES | 'auto', string][] = [['auto', 'Dançando'], ['seria', 'Séria'], ['alegre', 'Alegre'], ['muitoFeliz', 'Muito feliz']];
 const FIGS: [Figurino, string][] = [['bale', 'Balé'], ['jazz', 'Jazz'], ['contemporaneo', 'Contemporâneo']];
 const VISTAS: [string, number, number][] = [['Frente', 0, 8], ['3/4', 35, 10], ['Lado', 90, 6], ['Costas', 180, 8], ['Cima', 20, 70], ['Baixo', 20, -40]];
 
@@ -40,6 +42,7 @@ export function telaNeedinha(app: HTMLElement): () => void {
       <div class="seg" role="group" aria-label="Figurino">${FIGS.map(([f, n]) => `<button type="button" data-fig="${f}" class="${f === fig ? 'on' : ''}">${n}</button>`).join('')}</div>
       <div class="seg" role="group" aria-label="Ângulo">${VISTAS.map(([n, y, e], i) => `<button type="button" data-vista="${i}" class="${i === 1 ? 'on' : ''}" aria-label="Ver ${n}">${n}</button>`).join('')}</div>
       <div class="seg" role="group" aria-label="Sala">${(Object.keys(SALAS) as SalaId[]).map(s => `<button type="button" data-sala="${s}" class="${s === sala ? 'on' : ''}">${SALAS[s]}</button>`).join('')}<button type="button" data-sala="nenhuma">Sem fundo</button></div>
+      <div class="seg" role="group" aria-label="Expressão">${EXPR.map(([k, n]) => `<button type="button" data-expr="${k}" class="${k === 'auto' ? 'on' : ''}">${n}</button>`).join('')}</div>
       <button type="button" class="btn-sec" id="girar" aria-pressed="false">Girar sozinha</button>
     </div>
     <section class="bloco"><h2>Os figurinos</h2>
@@ -71,6 +74,9 @@ export function telaNeedinha(app: HTMLElement): () => void {
   }));
   app.querySelectorAll<HTMLElement>('[data-sala]').forEach(b => b.addEventListener('click', () => {
     sala = b.dataset.sala as SalaId | 'nenhuma'; marcar('[data-sala]', b); palco.setSala(sala);
+  }));
+  app.querySelectorAll<HTMLElement>('[data-expr]').forEach(b => b.addEventListener('click', () => {
+    marcar('[data-expr]', b); palco.expressao = b.dataset.expr as typeof palco.expressao; palco.render();
   }));
   const gb = app.querySelector<HTMLButtonElement>('#girar')!;
   gb.addEventListener('click', () => {

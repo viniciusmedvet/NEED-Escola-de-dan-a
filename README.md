@@ -54,6 +54,10 @@ Uma isenção só vale para a regra citada, exige motivo e fica registrada em `d
 
 Outros relatórios em `audit/`: cobertura do catálogo e vídeos de referência.
 
+## Auditoria 3D da Needinha (`npm run auditar:3d`)
+
+Depois do `npm run build`, roda os 234 passos no corpo 3D da Needinha em rodadas de 4 ângulos (frente, 3/4, lado, costas). Confere ângulos iguais ao protótipo, chão, flutuação, colisões, enquadramento, cabelo, saia e expressões. Relatório em `audit/needinha-3d.md`; para outras rodadas: `node scripts/auditar-3d.mjs 5 4`.
+
 ## App Android (APK, roda inteiro no celular)
 
 O app é empacotado com [Capacitor](https://capacitorjs.com) e não precisa de internet nem de servidor.

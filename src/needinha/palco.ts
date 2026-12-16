@@ -2,9 +2,20 @@
    Mesma interface do player em SVG (Boneco): play/pause, velocidade, ângulo, contagem e fase.
    Um único renderizador WebGL é reaproveitado entre as telas (o celular tem poucos contextos). */
 import * as THREE from 'three';
-import { Linha, type Anim, type Figurino } from '../boneco';
-import { Needinha } from './personagem';
+import { Linha, CRIANCA, type Anim, type Figurino, type Params } from '../boneco';
+import { Needinha, type Expressao, EXPRESSOES } from './personagem';
 import { montarSala, barraMovel, type SalaId, type SalaMontada } from './salas';
+
+/** Expressão do rosto durante a dança — sempre séria (concentrada), alegre ou muito feliz:
+    - saltos e momentos de energia (jazz em execução, finalizações) → muito feliz (sorriso aberto);
+    - execução de passos técnicos (balé, contemporâneo) → séria, concentrada;
+    - preparação e o resto → alegre (sorriso). */
+export function expressaoAuto(fig: Figurino, fase: number, p: Params, fim: boolean): keyof typeof EXPRESSOES {
+  if ((p.air || 0) > 0.03) return 'muitoFeliz';
+  if (fim || fase === 2) return fig === 'contemporaneo' ? 'alegre' : 'muitoFeliz';
+  if (fase === 1) return fig === 'jazz' ? 'muitoFeliz' : 'seria';
+  return 'alegre';
+}
 
 export const SALA_PADRAO: Record<Figurino, SalaId> = { bale: 'consagro', jazz: 'rosa', contemporaneo: 'grande' };
 
@@ -46,7 +57,7 @@ function obterNeedinha(f: Figurino): Needinha {
   return personagens.get(f)!;
 }
 
-export interface OpcoesPalco { fig: Figurino; sala?: SalaId | 'nenhuma'; aviso?: (contagem: string, fase: number) => void; aoTocar?: () => void }
+export interface OpcoesPalco { fig: Figurino; sala?: SalaId | 'nenhuma'; expressao?: keyof typeof EXPRESSOES | Expressao | 'auto'; aviso?: (contagem: string, fase: number) => void; aoTocar?: () => void }
 
 export class Palco3D {
   private l: Linha;
@@ -75,10 +86,12 @@ export class Palco3D {
   private ultDraw = 0;
   private opc: OpcoesPalco;
   private soltar: () => void;
+  private fig: Figurino;
+  expressao: keyof typeof EXPRESSOES | Expressao | 'auto' = 'auto';
 
   constructor(host: HTMLElement, anim: Anim, opc: OpcoesPalco) {
     this.host = host; this.opc = opc;
-    this.l = new Linha(anim);
+    this.l = new Linha(anim, CRIANCA);
     const r = obterRenderer();
     host.appendChild(r.domElement);
 
@@ -97,6 +110,7 @@ export class Palco3D {
     this.cena.add(this.ned.grupo);
     this.setSala(opc.sala ?? SALA_PADRAO[opc.fig]);
     if (anim.barra) { this.barra = barraMovel(); this.cena.add(this.barra); this.lado = -1; }
+    this.fig = opc.fig;
 
     // enquadramento: afasta a câmera quando o passo é alto (saltos, braços em cima)
     let topo = 0, alcance = 0;
@@ -105,10 +119,16 @@ export class Palco3D {
       topo = Math.max(topo, e.cabeca[1] + 0.25, e.mao[0][1], e.mao[1][1]);
       alcance = Math.max(alcance, Math.abs(e.ponta[0][0] - e.raiz[0]), Math.abs(e.ponta[1][0] - e.raiz[0]), Math.abs(e.ponta[0][2] - e.raiz[2]), Math.abs(e.ponta[1][2] - e.raiz[2]));
     }
-    this.distBase = this.dist = Math.max(3.9, topo * 1.75, alcance * 3.4);
-    this.alvo.y = Math.min(1.1, 0.25 + topo * 0.38);
+    this.distBase = this.dist = Math.max(2.9, topo * 1.9, alcance * 3.6);
+    this.alvo.y = Math.min(0.85, 0.15 + topo * 0.4);
     const e0 = this.l.pose(0);
-    if (this.barra) this.barra.position.set(e0.raiz[0] + 0.5, 0, e0.raiz[2]);
+    if (this.barra) {
+      // barra na altura da mão que se apoia nela (mão esquerda, lado +x)
+      const hm = e0.mao[0][1];
+      this.barra.scale.setScalar(Math.max(0.55, (hm - 0.01) / 1.0));
+      this.barra.position.set(e0.mao[0][0] + 0.03, 0, e0.raiz[2]);
+    }
+    if (opc.expressao) this.expressao = opc.expressao;
     this.alvo.x = e0.raiz[0]; this.alvo.z = e0.raiz[2];
 
     this.soltar = this.ligarGestos(r.domElement);
@@ -127,6 +147,7 @@ export class Palco3D {
   }
 
   setFigurino(f: Figurino) {
+    this.fig = f;
     this.cena.remove(this.ned.grupo);
     this.ned = obterNeedinha(f);
     this.cena.add(this.ned.grupo);
@@ -184,6 +205,10 @@ export class Palco3D {
     const r = obterRenderer();
     if (r.domElement.parentElement !== this.host) return; // outra tela assumiu o renderizador
     const e = this.l.pose(this.t);
+    if (this.expressao === 'auto') {
+      const { p } = this.l.params(this.t);
+      this.ned.expressar(expressaoAuto(this.fig, e.fase, p, this.t > this.l.anim.dur - 0.6));
+    } else this.ned.expressar(this.expressao);
     this.ned.pose(e, dt);
     // câmera acompanha a bailarina com suavidade (passos com deslocamento)
     const k = this.tocando ? Math.min(1, dt * 3) : 1;
@@ -266,6 +291,23 @@ export class Palco3D {
     const r = obterRenderer();
     if (r.domElement.parentElement === this.host) this.host.removeChild(r.domElement);
   }
+
+  /** altura do centro da cabeça no quadro atual (para enquadrar o rosto) */
+  /** auditoria: quanto (0…1) o corpo passa da borda da tela no quadro atual */
+  foraDoQuadro(): number {
+    this.render();
+    let pior = 0;
+    for (const { c, r } of this.ned.partes()) {
+      for (const d of [[r, 0, 0], [-r, 0, 0], [0, r, 0], [0, -r, 0]]) {
+        const v = c.clone().add(new THREE.Vector3(d[0], d[1], d[2])).project(this.camera);
+        pior = Math.max(pior, Math.abs(v.x) - 1, Math.abs(v.y) - 1);
+      }
+    }
+    return Math.max(0, pior / 2);
+  }
+
+  set piscar(v: boolean) { this.ned.piscarAtivo = v; }
+  alturaCabeca(): number { return this.l.pose(this.t).cabeca[1]; }
 
   /** para a folha de modelo: posiciona a câmera (altura do foco opcional) e devolve a imagem */
   foto(yaw: number, el: number, dist?: number, focoY?: number): string {

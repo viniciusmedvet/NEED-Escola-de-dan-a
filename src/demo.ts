@@ -126,6 +126,7 @@ export function ligarDemo(raiz: HTMLElement, p: Passo, mid: ModalidadeId): () =>
       b = novo;
       configurar();
       novo.seek(t);
+      (window as unknown as { __palcoAtual?: unknown }).__palcoAtual = novo; // conferência visual automatizada
       host.hidden = false;
       svg.style.visibility = 'hidden';
       palco.classList.add('em3d');

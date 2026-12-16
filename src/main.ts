@@ -265,6 +265,13 @@ async function rota(): Promise<void> {
   else if (h[0] === 'bale' || h[0] === 'jazz' || h[0] === 'contemporaneo') await telaModalidade(h[0]);
   else if (h[0] === 'favoritos') await telaFavoritos();
   else if (h[0] === 'config') telaConfig();
+  else if (h[0] === 'auditoria3d') {
+    // usado só por scripts/auditar-3d.mjs (não há link no app)
+    app.innerHTML = '<div style="width:400px;height:400px;position:relative" id="aud3d"></div>';
+    const { auditar3d } = await import('./needinha/auditoria');
+    if (h[1] === 'foto') { const { fotoPasso } = await import('./needinha/auditoria'); (window as unknown as { __foto?: unknown }).__foto = (m: string, id: string, f: number, y?: number) => fotoPasso(document.getElementById('aud3d')!, m as ModalidadeId, id, f, y); }
+    else (window as unknown as { __aud3d?: unknown }).__aud3d = await auditar3d(Number(h[1] || 1), document.getElementById('aud3d')!);
+  }
   else if (h[0] === 'needinha') { marcarTab('inicio'); app.innerHTML = '<div class="carregando-tela">Chamando a Needinha…</div>'; const { telaNeedinha } = await import('./needinha/pagina'); pararDemo = telaNeedinha(app); }
   else await telaInicio();
   app.focus({ preventScroll: true });

@@ -38,9 +38,31 @@ const sc = (a: V, k: number): V => [a[0] * k, a[1] * k, a[2] * k];
 const lerpV = (a: V, b: V, u: number): V => [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u];
 const S: M = [-1, 0, 0, 0, 1, 0, 0, 0, 1]; // espelho (membros direitos)
 
-// medidas (m) — adulto ~1,65 m
-const QUADRIL = 0.08, COXA = 0.44, CANELA = 0.43, LOMBAR = 0.2, TORAX = 0.24, OMBRO = 0.165, BRACO = 0.28, ANTEB = 0.25, MAO = 0.08;
-const PE = { calc: [0, -0.06, -0.045] as V, meia: [0, -0.065, 0.12] as V, ponta: [0, -0.06, 0.18] as V };
+/** medidas do corpo (m). Os passos são ângulos de articulação: o mesmo passo vale para qualquer proporção. */
+export interface Proporcoes {
+  QUADRIL: number; COXA: number; CANELA: number; LOMBAR: number; TORAX: number; OMBRO: number; OMBRO_Y: number;
+  BRACO: number; ANTEB: number; MAO: number; CABECA: number; RAIO_CABECA: number;
+  PE: { calc: V; meia: V; ponta: V };
+}
+/** professora adulta ~1,65 m (protótipo e auditoria) */
+export const ADULTO: Proporcoes = {
+  QUADRIL: 0.08, COXA: 0.44, CANELA: 0.43, LOMBAR: 0.2, TORAX: 0.24, OMBRO: 0.165, OMBRO_Y: -0.035, BRACO: 0.28, ANTEB: 0.25, MAO: 0.08,
+  CABECA: 0.165, RAIO_CABECA: 0.1,
+  PE: { calc: [0, -0.06, -0.045], meia: [0, -0.065, 0.12], ponta: [0, -0.06, 0.18] }
+};
+/** mesmas proporções do protótipo, em escala (os movimentos ficam geometricamente idênticos) */
+export function emEscala(pr: Proporcoes, k: number, extra: Partial<Proporcoes> = {}): Proporcoes {
+  const e = (v: V): V => [v[0] * k, v[1] * k, v[2] * k];
+  return {
+    QUADRIL: pr.QUADRIL * k, COXA: pr.COXA * k, CANELA: pr.CANELA * k, LOMBAR: pr.LOMBAR * k, TORAX: pr.TORAX * k, OMBRO: pr.OMBRO * k,
+    OMBRO_Y: pr.OMBRO_Y * k, BRACO: pr.BRACO * k, ANTEB: pr.ANTEB * k, MAO: pr.MAO * k, CABECA: pr.CABECA * k, RAIO_CABECA: pr.RAIO_CABECA * k,
+    PE: { calc: e(pr.PE.calc), meia: e(pr.PE.meia), ponta: e(pr.PE.ponta) }, ...extra
+  };
+}
+/** Needinha: o protótipo em escala de criança (~1,05 m) com a cabeça grande da ilustração.
+    Raio 11,5 cm = o maior que ainda deixa os braços em quinta passarem por cima da cabeça
+    em todos os 234 passos (medido por scripts/auditar-3d.mjs). */
+export const CRIANCA: Proporcoes = emEscala(ADULTO, 0.62, { CABECA: 0.14, RAIO_CABECA: 0.115 });
 
 export interface Esqueleto {
   raiz: V; quadril: [V, V]; joelho: [V, V]; tornozelo: [V, V]; calcanhar: [V, V]; meia: [V, V]; ponta: [V, V];
@@ -51,7 +73,9 @@ export interface Esqueleto {
 const g = (p: Params, k: string) => p[k] || 0;
 
 /** cinemática direta, com a raiz na origem (antes de apoiar no chão) */
-function cinematica(p: Params): Esqueleto {
+function cinematica(p: Params, pr: Proporcoes = ADULTO): Esqueleto {
+  const { QUADRIL, COXA, CANELA, LOMBAR, TORAX, OMBRO, BRACO, ANTEB, MAO, PE } = pr;
+  const cm = pr.COXA / ADULTO.COXA / 100; // deslizes em cm, proporcionais ao corpo
   const B = m(ry(g(p, 'yaw')), rx(g(p, 'pit')), rz(-g(p, 'rol')));
   const raiz: V = [0, 0, 0];
   const perna = (lado: 'L' | 'R') => {
@@ -73,11 +97,11 @@ function cinematica(p: Params): Esqueleto {
   const cintura = ap(M1, [0, LOMBAR, 0]);
   const M2 = m(M1, rx(tf * 0.6), rz(-tl * 0.6), ry(tt * 0.6));
   // cs/cf: deslize das costelas (cm, isolamento), em relação à pelve
-  const pescoco = add(add(cintura, ap(M2, [0, TORAX, 0])), ap(B, [g(p, 'cs') / 100, 0, g(p, 'cf') / 100]));
+  const pescoco = add(add(cintura, ap(M2, [0, TORAX, 0])), ap(B, [g(p, 'cs') * cm, 0, g(p, 'cf') * cm]));
   const braco = (lado: 'L' | 'R') => {
     const q = (k: string) => g(p, 'a' + lado + k);
     const sx = lado === 'L' ? 1 : -1;
-    const ombro = add(pescoco, ap(M2, [sx * OMBRO, -0.035 + g(p, 'o' + lado) / 100, 0])); // oL/oR: ombro sobe (cm)
+    const ombro = add(pescoco, ap(M2, [sx * OMBRO, pr.OMBRO_Y + g(p, 'o' + lado) * cm, 0])); // oL/oR: ombro sobe (cm)
     const Mc = m(ry(q('d')), rx(-q('h')), ry(q('r') - q('d')));
     const Ma = lado === 'L' ? mul(M2, Mc) : m(M2, S, Mc, S);
     const cot = add(ombro, ap(Ma, [0, -BRACO, 0]));
@@ -91,18 +115,19 @@ function cinematica(p: Params): Esqueleto {
     raiz, quadril: [L.quad, R.quad], joelho: [L.joelho, R.joelho], tornozelo: [L.torn, R.torn],
     calcanhar: [L.calc, R.calc], meia: [L.meia, R.meia], ponta: [L.ponta, R.ponta],
     cintura, pescoco, ombro: [aL.ombro, aR.ombro], cotovelo: [aL.cot, aR.cot], punho: [aL.punho, aR.punho], mao: [aL.mao, aR.mao],
-    cabeca: add(add(pescoco, ap(Mh, [0, 0.165, 0])), ap(M2, [g(p, 'hs') / 100, 0, g(p, 'hp') / 100])), /* hs/hp: deslize da cabeça (cm) */ frenteCabeca: ap(Mh, [0, 0, 1]), cimaCabeca: ap(Mh, [0, 1, 0]),
+    cabeca: add(add(pescoco, ap(Mh, [0, pr.CABECA, 0])), ap(M2, [g(p, 'hs') * cm, 0, g(p, 'hp') * cm])), /* hs/hp: deslize da cabeça (cm) */ frenteCabeca: ap(Mh, [0, 0, 1]), cimaCabeca: ap(Mh, [0, 1, 0]),
     eixoCintura: ap(M1, [1, 0, 0]), eixoOmbro: ap(M2, [1, 0, 0]), corpo: B, jh: g(p, 'jh')
   };
 }
 
-function todosPontos(e: Esqueleto): [V, number][] {
+function todosPontos(e: Esqueleto, pr: Proporcoes = ADULTO): [V, number][] {
   const r: [V, number][] = [];
+  const k = pr.COXA / ADULTO.COXA; // volumes do corpo proporcionais (k = 1 no adulto)
   for (let i = 0; i < 2; i++) {
-    r.push([e.calcanhar[i], 0], [e.meia[i], 0], [e.ponta[i], 0], [e.joelho[i], 0.045], [e.quadril[i], 0.07],
-      [e.cotovelo[i], 0.03], [e.mao[i], 0.02], [e.ombro[i], 0.06]);
+    r.push([e.calcanhar[i], 0], [e.meia[i], 0], [e.ponta[i], 0], [e.joelho[i], 0.045 * k], [e.quadril[i], 0.07 * k],
+      [e.cotovelo[i], 0.03 * k], [e.mao[i], 0.02 * k], [e.ombro[i], 0.06 * k]);
   }
-  r.push([e.raiz, 0.08], [e.cintura, 0.08], [e.pescoco, 0.06], [e.cabeca, 0.1]);
+  r.push([e.raiz, 0.08 * k], [e.cintura, 0.08 * k], [e.pescoco, 0.06 * k], [e.cabeca, pr.RAIO_CABECA]);
   return r;
 }
 
@@ -119,10 +144,10 @@ function mover(e: Esqueleto, d: V): Esqueleto {
 const ancora = (e: Esqueleto, a: string): V =>
   a === 'L' ? e.meia[0] : a === 'R' ? e.meia[1] : a === 'M' ? lerpV(e.meia[0], e.meia[1], 0.5) : e.raiz;
 
-let _alturaEmPe = 0;
-function alturaEmPe(): number {
-  if (!_alturaEmPe) { let mn = Infinity; for (const [v, r] of todosPontos(cinematica({}))) mn = Math.min(mn, v[1] - r); _alturaEmPe = -mn; }
-  return _alturaEmPe;
+const _alturaEmPe = new Map<Proporcoes, number>();
+function alturaEmPe(pr: Proporcoes): number {
+  if (!_alturaEmPe.has(pr)) { let mn = Infinity; for (const [v, r] of todosPontos(cinematica({}, pr), pr)) mn = Math.min(mn, v[1] - r); _alturaEmPe.set(pr, -mn); }
+  return _alturaEmPe.get(pr)!;
 }
 
 const suave = (u: number) => u * u * (3 - 2 * u);
@@ -133,8 +158,10 @@ export class Linha {
   apoios: string[] = [];
   offsets: V[] = [];
   anim: Anim;
-  constructor(anim: Anim) {
+  readonly pr: Proporcoes;
+  constructor(anim: Anim, pr: Proporcoes = ADULTO) {
     this.anim = anim;
+    this.pr = pr;
     let atual: Params = {};
     let apoio = 'M';
     for (const q of anim.kf) {
@@ -147,7 +174,7 @@ export class Linha {
     let C: V = [0, 0, 0];
     for (let i = 0; i < anim.kf.length; i++) {
       if (i > 0 && this.apoios[i] !== this.apoios[i - 1]) {
-        const e = cinematica(this.estados[i]);
+        const e = cinematica(this.estados[i], pr);
         const a = ancora(e, this.apoios[i - 1]), b = ancora(e, this.apoios[i]);
         C = [C[0] - a[0] + b[0], 0, C[2] - a[2] + b[2]];
       }
@@ -165,22 +192,45 @@ export class Linha {
     const u = kf[i + 1].e === 'l' ? u0 : suave(u0);
     const p: Params = {};
     for (const k of new Set([...Object.keys(A), ...Object.keys(Bp)])) p[k] = (A[k] || 0) + ((Bp[k] || 0) - (A[k] || 0)) * u;
+    // perna que troca de lado (ex.: da frente para trás, d 0 → −180): interpolar d e h separados faria a
+    // perna "varrer" por dentro, atravessando a outra. Nesses casos a coxa segue o arco mais curto no espaço
+    // (passa pela vertical), como no corpo real. Transições menores ficam exatamente como antes.
+    for (const L of ['L', 'R']) {
+      const dA = A['p' + L + 'd'] || 0, dB = Bp['p' + L + 'd'] || 0;
+      // só quando o caminho linear passa por dentro (d ≈ −90°, cruzando a outra perna); rond de jambe para fora fica igual
+      if (Math.abs(dB - dA) <= 120 || !(Math.min(dA, dB) <= -90 && Math.max(dA, dB) >= -90)) continue;
+      const vec = (d: number, h: number): V => [Math.sin(h * RAD) * Math.sin(d * RAD), -Math.cos(h * RAD), Math.sin(h * RAD) * Math.cos(d * RAD)];
+      const a = vec(dA, A['p' + L + 'h'] || 0), b = vec(dB, Bp['p' + L + 'h'] || 0);
+      const cos = Math.max(-1, Math.min(1, a[0] * b[0] + a[1] * b[1] + a[2] * b[2]));
+      const om = Math.acos(cos);
+      if (om < 1e-4) continue;
+      const wa = Math.sin((1 - u) * om) / Math.sin(om), wb = Math.sin(u * om) / Math.sin(om);
+      const v: V = [a[0] * wa + b[0] * wb, a[1] * wa + b[1] * wb, a[2] * wa + b[2] * wb];
+      const h = Math.acos(Math.max(-1, Math.min(1, -v[1] / Math.hypot(v[0], v[1], v[2])))) / RAD;
+      // perto da vertical a direção não importa: troca de d no ponto mais baixo do arco
+      const d = Math.hypot(v[0], v[2]) < 1e-3 ? (u < 0.5 ? dA : dB) : Math.atan2(v[0], v[2]) / RAD;
+      // mantém d no mesmo "ramo" da interpolação original para r (rotação) continuar coerente
+      p['p' + L + 'h'] = h;
+      p['p' + L + 'd'] = d + 360 * Math.round(((u < 0.5 ? dA : dB) - d) / 360);
+    }
     return { p, i };
   }
   /** esqueleto no mundo, já apoiado no chão */
   pose(t: number): Esqueleto & { fase: number } {
     const { p, i } = this.params(t);
-    let e = cinematica(p);
+    let e = cinematica(p, this.pr);
     let min = Infinity;
-    for (const [v, raio] of todosPontos(e)) min = Math.min(min, v[1] - raio);
+    for (const [v, raio] of todosPontos(e, this.pr)) min = Math.min(min, v[1] - raio);
     const a = ancora(e, this.apoios[i]);
     const C = this.offsets[i];
     // fix: pose sustentada (ex.: pelo parceiro no pas de deux) — não procura o chão
-    let y = g(p, 'fix') > 0.5 ? 0.95 : -min;
+    const k = this.pr.COXA / ADULTO.COXA; // escala (criança)
+    let y = g(p, 'fix') > 0.5 ? 0.95 * k : -min;
     // no ar, o quadril nunca fica abaixo da altura em pé (saltos com pernas abertas/dobradas)
-    const air = g(p, 'air');
-    if (air > 0 && g(p, 'fix') <= 0.5) y += Math.min(1, air / 0.15) * Math.max(0, alturaEmPe() - y);
-    e = mover(e, [C[0] - a[0] + g(p, 'tx'), y + air, C[2] - a[2] + g(p, 'tz')]);
+    // salto e deslocamento proporcionais ao corpo (k = 1 no adulto)
+    const air = g(p, 'air') * k;
+    if (air > 0 && g(p, 'fix') <= 0.5) y += Math.min(1, air / (0.15 * k)) * Math.max(0, alturaEmPe(this.pr) - y);
+    e = mover(e, [C[0] - a[0] + g(p, 'tx') * k, y + air, C[2] - a[2] + g(p, 'tz') * k]);
     let fase = -1;
     for (let j = 0; j <= i; j++) if (this.anim.kf[j].f != null) fase = this.anim.kf[j].f!;
     return { ...e, fase };

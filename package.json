@@ -1,7 +1,7 @@
 {
   "name": "need-passos-de-danca",
   "private": true,
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "NEED – Passos de Dança: app da Nadia Essada Escola de Dança (Balé, Jazz, Contemporâneo)",
   "type": "module",
   "scripts": {
@@ -12,7 +12,8 @@
     "preview": "vite preview",
     "validate": "node scripts/validate-videos.mjs",
     "relatorio": "node scripts/relatorio-videos.mjs",
-    "android": "npm run build && npx -y node@24 node_modules/@capacitor/cli/bin/capacitor sync android"
+    "android": "npm run build && npx -y node@24 node_modules/@capacitor/cli/bin/capacitor sync android",
+    "auditar:3d": "node scripts/auditar-3d.mjs"
   },
   "dependencies": {
     "@capacitor/core": "^9.1.1",

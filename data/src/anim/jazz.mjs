@@ -45,7 +45,7 @@ function anda(t0, n, { comp = 0.3, b = 0, cruza = 0, dt = 1, prim = 'R', r = 0, 
   return out;
 }
 /** pirueta: preparação em 4ª paralela, relevé com a perna de trabalho na pose dada, giro e final em 4ª */
-function pirueta(pose, { voltas = 1, bpm = 100, bracosGiro = B1, cam = 30 } = {}) {
+function pirueta(pose, { voltas = 1, bpm = 100, bracosGiro = B1, cam = 30, fim = null } = {}) {
   const g = 1.2 * voltas;
   return A({ bpm, cam, kf: [
     [0, $(I, J2, { ap: 'L', f: 0 })],
@@ -53,7 +53,7 @@ function pirueta(pose, { voltas = 1, bpm = 100, bracosGiro = B1, cam = 30 } = {}
     [2, $(pp('L', 0, 0, { p: MEIA }), pose, bracosGiro, { f: 1 })],
     ...giro(2, g, 0, -360 * voltas),
     [2 + g + 0.6, $(pp('L', 0.12, 0, { b: 40 }), pp('R', -0.22, 0, { b: 25, p: 20 }), J2, { f: 2 })],
-    [2 + g + 1.6, $(PAR, BX)], [2 + g + 2.2, {}]] });
+    [2 + g + 1.6, fim || $(PAR, BX)], [2 + g + 2.2, {}]] });
 }
 
 export default {
@@ -192,7 +192,7 @@ export default {
       [2 + i, $(pp('R', -0.03, -0.2, { p: MEIA, b: 10 }), { yaw: 90 * (i + 1), e: 'l', ...(i === 3 ? { f: 2 } : {}) })]]),
     [6, $(PAR, pl(30), J2, { ap: 'M' })], [7, pl(10)]] }),
   'jazz-pirouette': pirueta(retireParalelo('R')),
-  'pencil-turn': pirueta(perna('R', { d: 0, h: 3, r: 0, k: 0, b: 0, p: 85 }), { bracosGiro: bracos({ d: 5, h: 172, r: 0, e: 0 }) }),
+  'pencil-turn': pirueta(perna('R', { d: 0, h: 3, r: 0, k: 0, b: 0, p: 85 }), { bracosGiro: bracos({ d: 5, h: 172, r: 0, e: 0 }), fim: $(P(6), pl(20), BX) }), // termina em plié com pés juntos, como pede a descrição
   'coupe-turn': pirueta(perna('R', { d: 0, h: 30, r: 0, k: 85, b: 0, p: 75 })),
   'attitude-turn-jazz': pirueta(attitude('R', 't', 80), { bracosGiro: bracos({ d: 70, h: 150, r: 0, e: 15 }, 'jazz2'), bpm: 90 }),
   'jazz-chaine': A({ bpm: 110, cam: 0, kf: [
@@ -322,7 +322,7 @@ export default {
     [5, $(pe('L', 0.02, 0, -18, { b: 15 }), pe('R', 0.02, 0.05, -18, { b: 25, p: 40 }), qd(-0.8), bracos({ d: 40, h: 30, r: 0, e: 10 }), { jh: 1, hf: -5, ht: 20, ap: 'M', f: 2 })],
     [6.5, {}]] }),
   'charleston': A({ bpm: 110, cam: 30, kf: [
-    [0, $(I, pl(12), { ap: 'L', f: 0 })],
+    [0, $(P(6), BX, ZERO, pl(12), { ap: 'L', f: 0 })], // pés juntos, joelhos soltos
     ...[0, 4].flatMap(t0 => [
       [t0 + 1, $(pe('R', 0, 0.18, -30, { b: 15 }), pe('L', 0, -0.05, 30, { b: 10 }), bracos({ d: 0, h: 40, r: 0, e: 20 }, { d: 180, h: 40, r: 0, e: 20 }), { ap: 'R', ...(t0 ? {} : { f: 1 }) })],
       [t0 + 2, $(noAr('L', 0, 45, 30), pe('R', 0, 0, 30, { b: 15 }), bracos({ d: 180, h: 40, r: 0, e: 20 }, { d: 0, h: 40, r: 0, e: 20 }))],

@@ -1347,10 +1347,11 @@
  },
  "jazz/charleston": {
   "v": "ok",
-  "data": "2026-12-07",
-  "por": "revisão visual (quadros de referência + fases)",
-  "hash": "85ee25c7cbc2",
-  "ref": "W_g8rZHJEEY"
+  "data": "2026-12-16",
+  "por": "revisão visual 3D (quadros)",
+  "hash": "00666191a498",
+  "ref": "W_g8rZHJEEY",
+  "nota": "perna não varre mais por dentro; pés juntos como na descrição"
  },
  "jazz/chest-pop": {
   "v": "ok",
@@ -1622,10 +1623,11 @@
  },
  "jazz/pencil-turn": {
   "v": "ok",
-  "data": "2026-12-07",
-  "por": "revisão visual (quadros de referência + fases)",
-  "hash": "ed1ef26c8ca1",
-  "ref": "Jn0558PHSvw"
+  "data": "2026-12-16",
+  "por": "revisão visual 3D (quadros)",
+  "hash": "74ed96089e46",
+  "ref": "Jn0558PHSvw",
+  "nota": "perna não varre mais por dentro; pés juntos como na descrição"
  },
  "jazz/pivot-turn": {
   "v": "ok",
